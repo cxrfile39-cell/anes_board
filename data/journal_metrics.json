@@ -99,10 +99,20 @@
 "if": 3.04,
 "name": "The Annals of Thoracic Surgery"
 },
+"0004-282X": {
+"checked": "2026-11-30",
+"if": 0.37,
+"name": "Arquivos de Neuro-Psiquiatria"
+},
 "0005-0423": {
 "checked": "2026-11-23",
 "if": 1.62,
 "name": "Australian Veterinary Journal"
+},
+"0007-0610": {
+"checked": "2026-11-30",
+"if": 0.77,
+"name": "BDJ"
 },
 "0007-0912": {
 "checked": "2026-11-23",
@@ -149,6 +159,16 @@
 "if": 4.33,
 "name": "European Surgical Research"
 },
+"0014-4886": {
+"checked": "2026-11-30",
+"if": 5.21,
+"name": "Experimental Neurology"
+},
+"0016-2590": {
+"checked": "2026-11-30",
+"if": 1.38,
+"name": "FUKUSHIMA JOURNAL OF MEDICAL SCIENCE"
+},
 "0017-8748": {
 "checked": "2026-11-23",
 "if": 3.26,
@@ -189,6 +209,11 @@
 "if": 7.75,
 "name": "Journal of Dental Research"
 },
+"0022-2151": {
+"checked": "2026-11-30",
+"if": 1.17,
+"name": "The Journal of Laryngology & Otology"
+},
 "0022-2275": {
 "checked": "2026-11-23",
 "if": 4.86,
@@ -203,6 +228,16 @@
 "checked": "2026-11-23",
 "if": 3.67,
 "name": "Journal of neurosurgery"
+},
+"0022-3468": {
+"checked": "2026-11-30",
+"if": 2.22,
+"name": "Journal of Pediatric Surgery"
+},
+"0022-3999": {
+"checked": "2026-11-30",
+"if": 2.86,
+"name": "Journal of Psychosomatic Research"
 },
 "0022-4790": {
 "checked": "2026-11-23",
@@ -248,6 +283,16 @@
 "checked": "2026-11-23",
 "if": 2.99,
 "name": "Medicine"
+},
+"0026-1270": {
+"checked": "2026-11-30",
+"if": 2.87,
+"name": "Methods of Information in Medicine"
+},
+"0026-4075": {
+"checked": "2026-11-30",
+"if": 1.54,
+"name": "Military Medicine"
 },
 "0028-3886": {
 "checked": "2026-11-23",
@@ -319,10 +364,20 @@
 "if": 3.9,
 "name": "Toxicology and Applied Pharmacology"
 },
+"0041-1337": {
+"checked": "2026-11-30",
+"if": 1.13,
+"name": "Transplantation"
+},
 "0041-1345": {
 "checked": "2026-11-23",
 "if": 0.99,
 "name": "Transplantation Proceedings"
+},
+"0042-1138": {
+"checked": "2026-11-30",
+"if": 1.38,
+"name": "Urologia Internationalis"
 },
 "0044-605X": {
 "checked": "2026-11-23",
@@ -379,6 +434,11 @@
 "if": 1.96,
 "name": "Urologic Clinics of North America"
 },
+"0094-6354": {
+"checked": "2026-11-30",
+"if": 0.0,
+"name": "AANA journal"
+},
 "0099-2399": {
 "checked": "2026-11-23",
 "if": 3.95,
@@ -393,6 +453,11 @@
 "checked": "2026-11-23",
 "if": 2.48,
 "name": "Brazilian Journal of Medical and Biological Research"
+},
+"0102-3616": {
+"checked": "2026-11-30",
+"if": 1.13,
+"name": "Revista Brasileira de Ortopedia"
 },
 "0102-7638": {
 "checked": "2026-11-23",
@@ -413,6 +478,11 @@
 "checked": "2026-11-23",
 "if": 2.22,
 "name": "Revista da Associação Médica Brasileira"
+},
+"0141-8955": {
+"checked": "2026-11-30",
+"if": 3.63,
+"name": "Journal of Inherited Metabolic Disease"
 },
 "0143-4179": {
 "checked": "2026-11-23",
@@ -474,10 +544,20 @@
 "if": 5.05,
 "name": "Archives of Gerontology and Geriatrics"
 },
+"0167-8140": {
+"checked": "2026-11-30",
+"if": 0.75,
+"name": "Radiotherapy and Oncology"
+},
 "0168-3659": {
 "checked": "2026-11-23",
 "if": 12.41,
 "name": "Journal of Controlled Release"
+},
+"0171-6425": {
+"checked": "2026-11-30",
+"if": 0.43,
+"name": "The Thoracic and Cardiovascular Surgeon"
 },
 "0172-0643": {
 "checked": "2026-11-23",
@@ -488,6 +568,16 @@
 "checked": "2026-11-23",
 "if": 2.33,
 "name": "Pediatric Surgery International"
+},
+"0179-1958": {
+"checked": "2026-11-30",
+"if": 3.57,
+"name": "International Journal of Colorectal Disease"
+},
+"0189-6725": {
+"checked": "2026-11-30",
+"if": 1.03,
+"name": "African Journal of Paediatric Surgery"
 },
 "0196-0644": {
 "checked": "2026-11-23",
@@ -548,6 +638,11 @@
 "checked": "2026-11-23",
 "if": 1.93,
 "name": "American Journal of Kidney Diseases"
+},
+"0273-2289": {
+"checked": "2026-11-30",
+"if": 4.34,
+"name": "Applied Biochemistry and Biotechnology"
 },
 "0277-2116": {
 "checked": "2026-11-23",
@@ -628,6 +723,11 @@
 "checked": "2026-11-23",
 "if": 4.07,
 "name": "European Journal of Pediatrics"
+},
+"0341-2695": {
+"checked": "2026-11-30",
+"if": 2.93,
+"name": "International Orthopaedics"
 },
 "0342-4642": {
 "checked": "2026-11-23",
@@ -714,6 +814,11 @@
 "if": 1.99,
 "name": "Emergency Medicine Clinics of North America"
 },
+"0735-6757": {
+"checked": "2026-11-30",
+"if": 2.52,
+"name": "The American Journal of Emergency Medicine"
+},
 "0736-0266": {
 "checked": "2026-11-23",
 "if": 2.5,
@@ -724,10 +829,25 @@
 "if": 1.37,
 "name": "Journal of Emergency Medicine"
 },
+"0736-6825": {
+"checked": "2026-11-30",
+"if": 1.84,
+"name": "Facial Plastic Surgery"
+},
 "0741-5214": {
 "checked": "2026-11-23",
 "if": 1.1,
 "name": "Journal of Vascular Surgery"
+},
+"0742-2091": {
+"checked": "2026-11-30",
+"if": 6.33,
+"name": "Cell Biology and Toxicology"
+},
+"0744-6020": {
+"checked": "2026-11-30",
+"if": 0.57,
+"name": "Orthopaedic Nursing"
 },
 "0748-7983": {
 "checked": "2026-11-23",
@@ -784,6 +904,11 @@
 "if": 2.45,
 "name": "Pediatric Neurology"
 },
+"0887-9303": {
+"checked": "2026-11-30",
+"if": 1.57,
+"name": "Critical Care Nursing Quarterly"
+},
 "0889-8545": {
 "checked": "2026-11-23",
 "if": 1.89,
@@ -818,6 +943,11 @@
 "checked": "2026-11-23",
 "if": 2.05,
 "name": "American Journal of Physical Medicine & Rehabilitation"
+},
+"0895-7967": {
+"checked": "2026-11-30",
+"if": 3.77,
+"name": "Seminars in Vascular Surgery"
 },
 "0897-3806": {
 "checked": "2026-11-23",
@@ -884,6 +1014,11 @@
 "if": 2.72,
 "name": "Pediatric Nephrology"
 },
+"0934-8387": {
+"checked": "2026-11-30",
+"if": 0.27,
+"name": "Pneumologie"
+},
 "0936-6768": {
 "checked": "2026-11-23",
 "if": 1.83,
@@ -909,6 +1044,11 @@
 "if": 5.81,
 "name": "European Radiology"
 },
+"0939-7248": {
+"checked": "2026-11-30",
+"if": 2.28,
+"name": "European Journal of Pediatric Surgery"
+},
 "0940-6719": {
 "checked": "2026-11-23",
 "if": 3.58,
@@ -923,6 +1063,11 @@
 "checked": "2026-11-23",
 "if": 2.35,
 "name": "Acta Neurochirurgica"
+},
+"0942-2056": {
+"checked": "2026-11-30",
+"if": 5.77,
+"name": "Knee Surgery Sports Traumatology Arthroscopy"
 },
 "0952-7907": {
 "checked": "2026-11-23",
@@ -948,6 +1093,16 @@
 "checked": "2026-11-23",
 "if": 0.0,
 "name": "BMJ"
+},
+"0959-9851": {
+"checked": "2026-11-30",
+"if": 3.18,
+"name": "Clinical Autonomic Research"
+},
+"0960-7439": {
+"checked": "2026-11-30",
+"if": 2.69,
+"name": "International Journal of Paediatric Dentistry"
 },
 "0960-8923": {
 "checked": "2026-11-23",
@@ -1014,10 +1169,20 @@
 "if": 1.49,
 "name": "Journal of Anaesthesiology Clinical Pharmacology"
 },
+"0972-978X": {
+"checked": "2026-11-30",
+"if": 2.39,
+"name": "Journal of Orthopaedics"
+},
 "0972-9941": {
 "checked": "2026-11-23",
 "if": 1.34,
 "name": "Journal of Minimal Access Surgery"
+},
+"0973-6883": {
+"checked": "2026-11-30",
+"if": 0.85,
+"name": "Journal of Clinical and Experimental Hepatology"
 },
 "0973-7693": {
 "checked": "2026-11-23",
@@ -1028,6 +1193,11 @@
 "checked": "2026-11-23",
 "if": 0.86,
 "name": "Journal of Hand and Microsurgery"
+},
+"0974-5998": {
+"checked": "2026-11-30",
+"if": 1.03,
+"name": "African Journal of Paediatric Surgery"
 },
 "0975-5764": {
 "checked": "2026-11-23",
@@ -1054,15 +1224,35 @@
 "if": 4.62,
 "name": "Medicina"
 },
+"1011-601X": {
+"checked": "2026-11-30",
+"if": 0.94,
+"name": "Pakistan Journal of Pharmaceutical Sciences"
+},
+"1011-7571": {
+"checked": "2026-11-30",
+"if": 3.57,
+"name": "Medical Principles and Practice"
+},
 "1011-8934": {
 "checked": "2026-11-23",
 "if": 3.97,
 "name": "Journal of Korean Medical Science"
 },
+"1015-3837": {
+"checked": "2026-11-30",
+"if": 2.2,
+"name": "Fetal Diagnosis and Therapy"
+},
 "1016-2291": {
 "checked": "2026-11-23",
 "if": 1.53,
 "name": "Pediatric Neurosurgery"
+},
+"1022-5536": {
+"checked": "2026-11-30",
+"if": 2.22,
+"name": "Journal of orthopaedic surgery"
 },
 "1034-4810": {
 "checked": "2026-11-23",
@@ -1088,6 +1278,11 @@
 "checked": "2026-11-23",
 "if": 1.08,
 "name": "Cardiology in the Young"
+},
+"1048-891X": {
+"checked": "2026-11-30",
+"if": 0.82,
+"name": "International Journal of Gynecological Cancer"
 },
 "1049-2275": {
 "checked": "2026-11-23",
@@ -1239,6 +1434,11 @@
 "if": 1.52,
 "name": "Journal of PeriAnesthesia Nursing"
 },
+"1090-2430": {
+"checked": "2026-11-30",
+"if": 5.21,
+"name": "Experimental Neurology"
+},
 "1090-3801": {
 "checked": "2026-11-23",
 "if": 3.88,
@@ -1329,6 +1529,11 @@
 "if": 1.01,
 "name": "Regional Anesthesia & Pain Medicine"
 },
+"1098-8793": {
+"checked": "2026-11-30",
+"if": 1.84,
+"name": "Facial Plastic Surgery"
+},
 "1099-0461": {
 "checked": "2026-11-23",
 "if": 3.71,
@@ -1359,6 +1564,11 @@
 "if": 2.91,
 "name": "Techniques in Coloproctology"
 },
+"1129-7298": {
+"checked": "2026-11-30",
+"if": 1.9,
+"name": "The Journal of Vascular Access"
+},
 "1139-9287": {
 "checked": "2026-11-23",
 "if": 2.26,
@@ -1368,6 +1578,11 @@
 "checked": "2026-11-23",
 "if": 1.22,
 "name": "Pediatric Anesthesia"
+},
+"1174-5878": {
+"checked": "2026-11-30",
+"if": 4.89,
+"name": "Pediatric Drugs"
 },
 "1176-6328": {
 "checked": "2026-11-23",
@@ -1439,10 +1654,20 @@
 "if": 3.44,
 "name": "Orthopedic Research and Reviews"
 },
+"1179-1470": {
+"checked": "2026-11-30",
+"if": 2.43,
+"name": "Medical Devices Evidence and Research"
+},
 "1179-1926": {
 "checked": "2026-11-23",
 "if": 4.66,
 "name": "Clinical Pharmacokinetics"
+},
+"1179-2019": {
+"checked": "2026-11-30",
+"if": 4.89,
+"name": "Pediatric Drugs"
 },
 "1195-9479": {
 "checked": "2026-11-23",
@@ -1544,6 +1769,21 @@
 "if": 1.3,
 "name": "The Journal of Medical Investigation"
 },
+"1351-8216": {
+"checked": "2026-11-30",
+"if": 2.51,
+"name": "Haemophilia"
+},
+"1353-4505": {
+"checked": "2026-11-30",
+"if": 2.85,
+"name": "International Journal for Quality in Health Care"
+},
+"1355-008X": {
+"checked": "2026-11-30",
+"if": 4.09,
+"name": "Endocrine"
+},
 "1360-046X": {
 "checked": "2026-11-23",
 "if": 1.09,
@@ -1588,6 +1828,16 @@
 "checked": "2026-11-23",
 "if": 5.34,
 "name": "European Journal of Anaesthesiology"
+},
+"1365-2516": {
+"checked": "2026-11-30",
+"if": 2.51,
+"name": "Haemophilia"
+},
+"1365-263X": {
+"checked": "2026-11-30",
+"if": 2.69,
+"name": "International Journal of Paediatric Dentistry"
 },
 "1365-2788": {
 "checked": "2026-11-23",
@@ -1659,6 +1909,11 @@
 "if": 4.33,
 "name": "European Surgical Research"
 },
+"1421-9964": {
+"checked": "2026-11-30",
+"if": 2.2,
+"name": "Fetal Diagnosis and Therapy"
+},
 "1422-0067": {
 "checked": "2026-11-23",
 "if": 7.05,
@@ -1669,6 +1924,11 @@
 "if": 3.47,
 "name": "Gerontology"
 },
+"1423-0151": {
+"checked": "2026-11-30",
+"if": 3.57,
+"name": "Medical Principles and Practice"
+},
 "1423-0275": {
 "checked": "2026-11-23",
 "if": 1.79,
@@ -1678,6 +1938,16 @@
 "checked": "2026-11-23",
 "if": 1.53,
 "name": "Pediatric Neurosurgery"
+},
+"1423-0399": {
+"checked": "2026-11-30",
+"if": 1.38,
+"name": "Urologia Internationalis"
+},
+"1424-8247": {
+"checked": "2026-11-30",
+"if": 7.6,
+"name": "Pharmaceuticals"
 },
 "1432-0932": {
 "checked": "2026-11-23",
@@ -1709,6 +1979,11 @@
 "if": 6.93,
 "name": "Intensive Care Medicine"
 },
+"1432-1262": {
+"checked": "2026-11-30",
+"if": 3.57,
+"name": "International Journal of Colorectal Disease"
+},
 "1432-1459": {
 "checked": "2026-11-23",
 "if": 5.78,
@@ -1734,6 +2009,11 @@
 "if": 2.14,
 "name": "World Journal of Surgery"
 },
+"1432-5195": {
+"checked": "2026-11-30",
+"if": 2.93,
+"name": "International Orthopaedics"
+},
 "1432-6981": {
 "checked": "2026-11-23",
 "if": 5.1,
@@ -1753,6 +2033,11 @@
 "checked": "2026-11-23",
 "if": 4.06,
 "name": "Supportive Care in Cancer"
+},
+"1433-7347": {
+"checked": "2026-11-30",
+"if": 5.77,
+"name": "Knee Surgery Sports Traumatology Arthroscopy"
 },
 "1433-8726": {
 "checked": "2026-11-23",
@@ -1804,10 +2089,25 @@
 "if": 2.5,
 "name": "Journal of Anesthesia"
 },
+"1438-8790": {
+"checked": "2026-11-30",
+"if": 0.27,
+"name": "Pneumologie"
+},
 "1439-0531": {
 "checked": "2026-11-23",
 "if": 1.83,
 "name": "Reproduction in Domestic Animals"
+},
+"1439-1902": {
+"checked": "2026-11-30",
+"if": 0.43,
+"name": "The Thoracic and Cardiovascular Surgeon"
+},
+"1439-359X": {
+"checked": "2026-11-30",
+"if": 2.28,
+"name": "European Journal of Pediatric Surgery"
 },
 "1440-1754": {
 "checked": "2026-11-23",
@@ -1873,6 +2173,11 @@
 "checked": "2026-11-23",
 "if": 1.17,
 "name": "Veterinary Ophthalmology"
+},
+"1464-3677": {
+"checked": "2026-11-30",
+"if": 2.85,
+"name": "International Journal for Quality in Health Care"
 },
 "1464-4096": {
 "checked": "2026-11-23",
@@ -1943,6 +2248,11 @@
 "checked": "2026-11-23",
 "if": 6.19,
 "name": "BMC Geriatrics"
+},
+"1471-2334": {
+"checked": "2026-11-30",
+"if": 4.51,
+"name": "BMC Infectious Diseases"
 },
 "1471-2377": {
 "checked": "2026-11-23",
@@ -2044,6 +2354,11 @@
 "if": 7.76,
 "name": "Lipids in Health and Disease"
 },
+"1476-5373": {
+"checked": "2026-11-30",
+"if": 0.77,
+"name": "BDJ"
+},
 "1476-5381": {
 "checked": "2026-11-23",
 "if": 6.64,
@@ -2073,6 +2388,16 @@
 "checked": "2026-11-23",
 "if": 3.23,
 "name": "Expert Review of Cardiovascular Therapy"
+},
+"1478-5951": {
+"checked": "2026-11-30",
+"if": 2.87,
+"name": "International Journal of Medical Robotics and Computer Assisted Surgery"
+},
+"1478-596X": {
+"checked": "2026-11-30",
+"if": 2.87,
+"name": "International Journal of Medical Robotics and Computer Assisted Surgery"
 },
 "1478-7083": {
 "checked": "2026-11-23",
@@ -2133,6 +2458,11 @@
 "checked": "2026-11-23",
 "if": 2.54,
 "name": "Circulation"
+},
+"1525-1438": {
+"checked": "2026-11-30",
+"if": 0.82,
+"name": "International Journal of Gynecological Cancer"
 },
 "1525-1489": {
 "checked": "2026-11-23",
@@ -2254,6 +2584,11 @@
 "if": 3.2,
 "name": "Pediatric Research"
 },
+"1530-6550": {
+"checked": "2026-11-30",
+"if": 3.22,
+"name": "Reviews in Cardiovascular Medicine"
+},
 "1530-7085": {
 "checked": "2026-11-23",
 "if": 2.77,
@@ -2268,6 +2603,11 @@
 "checked": "2026-11-23",
 "if": 2.33,
 "name": "The Laryngoscope"
+},
+"1531-5037": {
+"checked": "2026-11-30",
+"if": 2.22,
+"name": "Journal of Pediatric Surgery"
 },
 "1531-6971": {
 "checked": "2026-11-23",
@@ -2344,6 +2684,11 @@
 "if": 2.43,
 "name": "Surgery"
 },
+"1532-8171": {
+"checked": "2026-11-30",
+"if": 2.52,
+"name": "The American Journal of Emergency Medicine"
+},
 "1532-8406": {
 "checked": "2026-11-23",
 "if": 3.96,
@@ -2398,6 +2743,11 @@
 "checked": "2026-11-23",
 "if": 1.77,
 "name": "Annals of Surgical Oncology"
+},
+"1534-6080": {
+"checked": "2026-11-30",
+"if": 1.13,
+"name": "Transplantation"
 },
 "1534-6269": {
 "checked": "2026-11-23",
@@ -2529,6 +2879,11 @@
 "if": 2.41,
 "name": "The International Journal of Psychiatry in Medicine"
 },
+"1542-538X": {
+"checked": "2026-11-30",
+"if": 0.57,
+"name": "Orthopaedic Nursing"
+},
 "1542-6270": {
 "checked": "2026-11-23",
 "if": 2.82,
@@ -2573,6 +2928,21 @@
 "checked": "2026-11-23",
 "if": 4.16,
 "name": "Journal of Neurosurgery Spine"
+},
+"1549-8417": {
+"checked": "2026-11-30",
+"if": 2.4,
+"name": "Journal of Patient Safety"
+},
+"1549-8425": {
+"checked": "2026-11-30",
+"if": 2.4,
+"name": "Journal of Patient Safety"
+},
+"1550-5111": {
+"checked": "2026-11-30",
+"if": 1.57,
+"name": "Critical Care Nursing Quarterly"
 },
 "1550-5154": {
 "checked": "2026-11-23",
@@ -2689,6 +3059,11 @@
 "if": 1.96,
 "name": "Urologic Clinics of North America"
 },
+"1558-4518": {
+"checked": "2026-11-30",
+"if": 3.77,
+"name": "Seminars in Vascular Surgery"
+},
 "1558-5069": {
 "checked": "2026-11-23",
 "if": 1.23,
@@ -2703,6 +3078,16 @@
 "checked": "2026-11-23",
 "if": 1.93,
 "name": "Hand"
+},
+"1559-0100": {
+"checked": "2026-11-30",
+"if": 4.09,
+"name": "Endocrine"
+},
+"1559-0291": {
+"checked": "2026-11-30",
+"if": 4.34,
+"name": "Applied Biochemistry and Biotechnology"
 },
 "1559-047X": {
 "checked": "2026-11-23",
@@ -2744,10 +3129,20 @@
 "if": 2.56,
 "name": "Photodiagnosis and Photodynamic Therapy"
 },
+"1573-2665": {
+"checked": "2026-11-30",
+"if": 3.63,
+"name": "Journal of Inherited Metabolic Disease"
+},
 "1573-4056": {
 "checked": "2026-11-23",
 "if": 1.4,
 "name": "Current Medical Imaging Formerly Current Medical Imaging Reviews"
+},
+"1573-6822": {
+"checked": "2026-11-30",
+"if": 6.33,
+"name": "Cell Biology and Toxicology"
 },
 "1573-6830": {
 "checked": "2026-11-23",
@@ -2844,6 +3239,11 @@
 "if": 1.44,
 "name": "Annals of Vascular Surgery"
 },
+"1619-1560": {
+"checked": "2026-11-30",
+"if": 3.18,
+"name": "Clinical Autonomic Research"
+},
 "1633-8065": {
 "checked": "2026-11-23",
 "if": 2.34,
@@ -2869,10 +3269,20 @@
 "if": 4.62,
 "name": "Medicina"
 },
+"1654-9880": {
+"checked": "2026-11-30",
+"if": 5.33,
+"name": "Global Health Action"
+},
 "1658-354X": {
 "checked": "2026-11-23",
 "if": 1.77,
 "name": "Saudi Journal of Anaesthesia"
+},
+"1660-3397": {
+"checked": "2026-11-30",
+"if": 7.24,
+"name": "Marine Drugs"
 },
 "1661-7649": {
 "checked": "2026-11-23",
@@ -2898,6 +3308,11 @@
 "checked": "2026-11-23",
 "if": 6.28,
 "name": "Frontiers in Pharmacology"
+},
+"1664-042X": {
+"checked": "2026-11-30",
+"if": 5.27,
+"name": "Frontiers in Physiology"
 },
 "1664-0640": {
 "checked": "2026-11-23",
@@ -2943,6 +3358,11 @@
 "checked": "2026-11-23",
 "if": 1.73,
 "name": "Anais da Academia Brasileira de Ciências"
+},
+"1678-4227": {
+"checked": "2026-11-30",
+"if": 0.37,
+"name": "Arquivos de Neuro-Psiquiatria"
 },
 "1678-8060": {
 "checked": "2026-11-23",
@@ -2994,6 +3414,11 @@
 "if": 2.67,
 "name": "Blood transfusion"
 },
+"1724-6032": {
+"checked": "2026-11-30",
+"if": 1.9,
+"name": "The Journal of Vascular Access"
+},
 "1731-2531": {
 "checked": "2026-11-23",
 "if": 2.63,
@@ -3009,10 +3434,25 @@
 "if": 1.43,
 "name": "Advances in Interventional Cardiology"
 },
+"1735-1308": {
+"checked": "2026-11-30",
+"if": 1.11,
+"name": "Urology journal./Urology jornal."
+},
+"1735-546X": {
+"checked": "2026-11-30",
+"if": 1.11,
+"name": "Urology journal./Urology jornal."
+},
 "1741-7007": {
 "checked": "2026-11-23",
 "if": 6.32,
 "name": "BMC Biology"
+},
+"1742-2094": {
+"checked": "2026-11-30",
+"if": 13.31,
+"name": "Journal of Neuroinflammation"
 },
 "1743-8942": {
 "checked": "2026-11-23",
@@ -3054,6 +3494,11 @@
 "if": 3.09,
 "name": "Expert Review of Hematology"
 },
+"1748-5460": {
+"checked": "2026-11-30",
+"if": 1.17,
+"name": "The Journal of Laryngology & Otology"
+},
 "1748-6815": {
 "checked": "2026-11-23",
 "if": 2.07,
@@ -3078,6 +3523,11 @@
 "checked": "2026-11-23",
 "if": 0.93,
 "name": "Journal of Perioperative Practice"
+},
+"1750-9378": {
+"checked": "2026-11-30",
+"if": 4.12,
+"name": "Infectious Agents and Cancer"
 },
 "1751-0147": {
 "checked": "2026-11-23",
@@ -3129,6 +3579,16 @@
 "if": 5.07,
 "name": "Patient Safety in Surgery"
 },
+"1755-375X": {
+"checked": "2026-11-30",
+"if": 1.11,
+"name": "Acta Ophthalmologica"
+},
+"1755-3768": {
+"checked": "2026-11-30",
+"if": 1.11,
+"name": "Acta Ophthalmologica"
+},
 "1755-5930": {
 "checked": "2026-11-23",
 "if": 6.83,
@@ -3148,6 +3608,11 @@
 "checked": "2026-11-23",
 "if": 3.35,
 "name": "BMJ"
+},
+"1756-6606": {
+"checked": "2026-11-30",
+"if": 4.78,
+"name": "Molecular Brain"
 },
 "1757-7241": {
 "checked": "2026-11-23",
@@ -3198,6 +3663,16 @@
 "checked": "2026-11-23",
 "if": 6.22,
 "name": "Diabetology & Metabolic Syndrome"
+},
+"1759-7706": {
+"checked": "2026-11-30",
+"if": 2.37,
+"name": "Thoracic Cancer"
+},
+"1759-7714": {
+"checked": "2026-11-30",
+"if": 2.37,
+"name": "Thoracic Cancer"
 },
 "1791-7530": {
 "checked": "2026-11-23",
@@ -3429,6 +3904,11 @@
 "if": 2.43,
 "name": "Clinical Hemorheology and Microcirculation"
 },
+"1875-9572": {
+"checked": "2026-11-30",
+"if": 1.73,
+"name": "Pediatrics & Neonatology"
+},
 "1876-7931": {
 "checked": "2026-11-23",
 "if": 2.27,
@@ -3519,6 +3999,16 @@
 "if": 2.58,
 "name": "Injury"
 },
+"1879-0887": {
+"checked": "2026-11-30",
+"if": 0.75,
+"name": "Radiotherapy and Oncology"
+},
+"1879-1360": {
+"checked": "2026-11-30",
+"if": 2.86,
+"name": "Journal of Psychosomatic Research"
+},
 "1879-1883": {
 "checked": "2026-11-23",
 "if": 1.99,
@@ -3574,6 +4064,16 @@
 "if": 2.15,
 "name": "Cardiology Journal"
 },
+"1916-0208": {
+"checked": "2026-11-30",
+"if": 3.26,
+"name": "Journal of Otolaryngology - Head and Neck Surgery"
+},
+"1916-0216": {
+"checked": "2026-11-30",
+"if": 3.26,
+"name": "Journal of Otolaryngology - Head and Neck Surgery"
+},
 "1918-1523": {
 "checked": "2026-11-23",
 "if": 4.66,
@@ -3588,6 +4088,16 @@
 "checked": "2026-11-23",
 "if": 2.6,
 "name": "JMIR Research Protocols"
+},
+"1930-613X": {
+"checked": "2026-11-30",
+"if": 1.54,
+"name": "Military Medicine"
+},
+"1930-8264": {
+"checked": "2026-11-30",
+"if": 0.82,
+"name": "Journal of the American Podiatric Medical Association"
 },
 "1931-843X": {
 "checked": "2026-11-23",
@@ -3824,6 +4334,11 @@
 "if": 3.67,
 "name": "Infectious Disease Reports"
 },
+"2036-749X": {
+"checked": "2026-11-30",
+"if": 3.59,
+"name": "Pediatric Reports"
+},
 "2038-131X": {
 "checked": "2026-11-23",
 "if": 2.74,
@@ -4014,10 +4529,20 @@
 "if": 5.14,
 "name": "Journal of Personalized Medicine"
 },
+"2076-0817": {
+"checked": "2026-11-30",
+"if": 5.08,
+"name": "Pathogens"
+},
 "2076-2615": {
 "checked": "2026-11-23",
 "if": 4.37,
 "name": "Animals"
+},
+"2076-3271": {
+"checked": "2026-11-30",
+"if": 8.62,
+"name": "Medical Sciences"
 },
 "2076-3425": {
 "checked": "2026-11-23",
@@ -4038,6 +4563,16 @@
 "checked": "2026-11-23",
 "if": 2.25,
 "name": "Journal of Gastrointestinal Oncology"
+},
+"2079-6374": {
+"checked": "2026-11-30",
+"if": 7.71,
+"name": "Biosensors"
+},
+"2079-7737": {
+"checked": "2026-11-30",
+"if": 5.85,
+"name": "Biology"
 },
 "2079-9721": {
 "checked": "2026-11-23",
@@ -4104,6 +4639,16 @@
 "if": 1.44,
 "name": "Surgical Neurology International"
 },
+"2153-8174": {
+"checked": "2026-11-30",
+"if": 3.22,
+"name": "Reviews in Cardiovascular Medicine"
+},
+"2155-384X": {
+"checked": "2026-11-30",
+"if": 4.15,
+"name": "Clinical and Translational Gastroenterology"
+},
 "2156-6976": {
 "checked": "2026-11-23",
 "if": 2.83,
@@ -4118,6 +4663,11 @@
 "checked": "2026-11-23",
 "if": 9.82,
 "name": "Translational Psychiatry"
+},
+"2162-5239": {
+"checked": "2026-11-30",
+"if": 0.0,
+"name": "AANA journal"
 },
 "2167-8359": {
 "checked": "2026-11-23",
@@ -4143,6 +4693,11 @@
 "checked": "2026-11-23",
 "if": 1.28,
 "name": "Plastic & Reconstructive Surgery Global Open"
+},
+"2185-4610": {
+"checked": "2026-11-30",
+"if": 1.38,
+"name": "FUKUSHIMA JOURNAL OF MEDICAL SCIENCE"
 },
 "2186-1005": {
 "checked": "2026-11-23",
@@ -4189,6 +4744,11 @@
 "if": 5.26,
 "name": "Neurology and Therapy"
 },
+"2196-3029": {
+"checked": "2026-11-30",
+"if": 1.86,
+"name": "Current Transplantation Reports"
+},
 "2210-7401": {
 "checked": "2026-11-23",
 "if": 2.29,
@@ -4223,6 +4783,36 @@
 "checked": "2026-11-23",
 "if": 2.03,
 "name": "Spine Deformity"
+},
+"2212-1692": {
+"checked": "2026-11-30",
+"if": 1.73,
+"name": "Pediatrics & Neonatology"
+},
+"2212-4411": {
+"checked": "2026-11-30",
+"if": 0.64,
+"name": "Oral Surgery Oral Medicine Oral Pathology and Oral Radiology"
+},
+"2213-2600": {
+"checked": "2026-11-30",
+"if": 11.31,
+"name": "The Lancet Respiratory Medicine"
+},
+"2213-2619": {
+"checked": "2026-11-30",
+"if": 11.31,
+"name": "The Lancet Respiratory Medicine"
+},
+"2213-5979": {
+"checked": "2026-11-30",
+"if": 7.76,
+"name": "Photoacoustics"
+},
+"2214-031X": {
+"checked": "2026-11-30",
+"if": 10.37,
+"name": "Journal of Orthopaedic Translation"
 },
 "2218-1989": {
 "checked": "2026-11-23",
@@ -4278,6 +4868,11 @@
 "checked": "2026-11-23",
 "if": 2.0,
 "name": "Anesthesiology and Pain Medicine"
+},
+"2228-7914": {
+"checked": "2026-11-30",
+"if": 1.69,
+"name": "WORLD JOURNAL OF PLASTIC SURGERY"
 },
 "2229-5097": {
 "checked": "2026-11-23",
@@ -4384,10 +4979,25 @@
 "if": 6.13,
 "name": "Dentistry Journal"
 },
+"2306-7381": {
+"checked": "2026-11-30",
+"if": 3.86,
+"name": "Veterinary Sciences"
+},
+"2308-3417": {
+"checked": "2026-11-30",
+"if": 3.74,
+"name": "Geriatrics"
+},
 "2308-3425": {
 "checked": "2026-11-23",
 "if": 3.66,
 "name": "Journal of Cardiovascular Development and Disease"
+},
+"2309-4990": {
+"checked": "2026-11-30",
+"if": 2.22,
+"name": "Journal of orthopaedic surgery"
 },
 "2313-1934": {
 "checked": "2026-11-23",
@@ -4539,6 +5149,11 @@
 "if": 3.41,
 "name": "BMJ Open Quality"
 },
+"2405-4577": {
+"checked": "2026-11-30",
+"if": 0.92,
+"name": "Clinical Nutrition ESPEN"
+},
 "2414-4630": {
 "checked": "2026-11-23",
 "if": 2.82,
@@ -4649,6 +5264,11 @@
 "if": 7.45,
 "name": "GeroScience"
 },
+"2511-705X": {
+"checked": "2026-11-30",
+"if": 2.87,
+"name": "Methods of Information in Medicine"
+},
 "2515-7949": {
 "checked": "2026-11-23",
 "if": 0.93,
@@ -4673,6 +5293,11 @@
 "checked": "2026-11-23",
 "if": 11.19,
 "name": "Visual Computing for Industry Biomedicine and Art"
+},
+"2564-6850": {
+"checked": "2026-11-30",
+"if": 1.15,
+"name": "Turkish Journal of Surgery"
 },
 "2574-2167": {
 "checked": "2026-11-23",
@@ -4718,6 +5343,16 @@
 "checked": "2026-11-23",
 "if": 3.55,
 "name": "Infection Prevention in Practice"
+},
+"2604-7276": {
+"checked": "2026-11-30",
+"if": 0.15,
+"name": "REC, Interventional cardiology"
+},
+"2604-7306": {
+"checked": "2026-11-30",
+"if": 0.15,
+"name": "REC, Interventional cardiology"
 },
 "2633-1462": {
 "checked": "2026-11-23",
@@ -4819,6 +5454,11 @@
 "if": 1.26,
 "name": "JPGN Reports"
 },
+"2692-4609": {
+"checked": "2026-11-30",
+"if": 1.85,
+"name": "DEN Open"
+},
 "2692-8205": {
 "checked": "2026-11-23",
 "if": null,
@@ -4839,10 +5479,30 @@
 "if": 0.96,
 "name": "Archivos Peruanos de Cardiología y Cirugía Cardiovascular"
 },
+"2724-5438": {
+"checked": "2026-11-30",
+"if": 0.59,
+"name": "Minerva Surgery"
+},
+"2724-5691": {
+"checked": "2026-11-30",
+"if": 0.59,
+"name": "Minerva Surgery"
+},
+"2724-6051": {
+"checked": "2026-11-30",
+"if": 3.9,
+"name": "Minerva Urology and Nephrology"
+},
 "2724-606X": {
 "checked": "2026-11-23",
 "if": 1.43,
 "name": "Minerva Obstetrics and Gynecology"
+},
+"2724-6442": {
+"checked": "2026-11-30",
+"if": 3.9,
+"name": "Minerva Urology and Nephrology"
 },
 "2724-6450": {
 "checked": "2026-11-23",
@@ -4864,10 +5524,25 @@
 "if": 0.58,
 "name": "General Thoracic and Cardiovascular Surgery Cases"
 },
+"2731-6858": {
+"checked": "2026-11-30",
+"if": 1.32,
+"name": "Die Anaesthesiologie"
+},
+"2731-6866": {
+"checked": "2026-11-30",
+"if": 1.32,
+"name": "Die Anaesthesiologie"
+},
 "2737-5935": {
 "checked": "2026-11-23",
 "if": 1.83,
 "name": "Singapore Medical Journal"
+},
+"2753-6351": {
+"checked": "2026-11-30",
+"if": 2.79,
+"name": "Advances in Rehabilitation Science and Practice"
 },
 "2753-670X": {
 "checked": "2026-11-23",
@@ -4899,6 +5574,11 @@
 "if": 2.37,
 "name": "BJA Open"
 },
+"2772-8293": {
+"checked": "2026-11-30",
+"if": 3.02,
+"name": "Journal of Allergy and Clinical Immunology Global"
+},
 "2772-9478": {
 "checked": "2026-11-23",
 "if": 2.39,
@@ -4908,6 +5588,11 @@
 "checked": "2026-11-23",
 "if": 3.8,
 "name": "Frontiers in Health Services"
+},
+"2813-0413": {
+"checked": "2026-11-30",
+"if": 2.62,
+"name": "Muscles"
 },
 "2813-0626": {
 "checked": "2026-11-23",
@@ -4968,5 +5653,10 @@
 "checked": "2026-11-23",
 "if": 0.0,
 "name": "Respiratory Research & Clinical Practice"
+},
+"3105-9686": {
+"checked": "2026-11-30",
+"if": 0.94,
+"name": "Pakistan Journal of Pharmaceutical Sciences"
 }
 }
