@@ -1180,5 +1180,25 @@ if("serviceWorker" in navigator) window.addEventListener("load", () => navigator
 })();
 </script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="https://gc.zgo.at/count.js"></script>
+<!-- 重新整理按鈕：只在「加到主畫面」打開時出現（瀏覽器有自己的重新整理；在整合入口頁 iframe 中也不顯示） -->
+<style>
+.pwa-reload{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;width:48px;height:48px;border:0;border-radius:50%;
+  display:none;place-items:center;background:#0b8073;color:#fff;box-shadow:0 6px 18px -6px rgba(0,0,0,.45);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pwa-reload.show{display:grid}
+.pwa-reload svg{width:24px;height:24px}
+.pwa-reload:focus-visible{outline:3px solid #0b8073;outline-offset:3px}
+.pwa-reload.spin svg{animation:pwaspin .8s linear infinite}
+@keyframes pwaspin{to{transform:rotate(360deg)}}
+@media print{.pwa-reload{display:none!important}}
+</style>
+<button class="pwa-reload" id="pwaReload" type="button" title="重新整理" aria-label="重新整理"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
+<script>
+{
+  const b=document.getElementById("pwaReload");
+  let framed=true; try{framed=window.self!==window.top}catch(e){}
+  const standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+  if(b&&standalone&&!framed){b.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
+}
+</script>
 </body>
 </html>
