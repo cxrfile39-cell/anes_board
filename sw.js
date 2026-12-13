@@ -1,5 +1,5 @@
 // 麻醉週報 service worker：網路優先，離線時用最後一次的快取（只處理本站檔案）
-const CACHE = "anes-board-v1";
+const CACHE = "anes-board-v2";
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
