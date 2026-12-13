@@ -10,6 +10,14 @@ on:
         description: "Days to fetch (leave blank = auto)"
         required: false
         default: ""
+      end_date:
+        description: "End date YYYY-MM-DD (re-fetch that week; blank = auto)"
+        required: false
+        default: ""
+      check_live:
+        description: "Only test the combined live-search query (yes/no)"
+        required: false
+        default: "no"
   push:
     branches: [main]
     paths: ["index.html", "fetch_pubmed.py", "subspecialties.json", "journal_if.json", "manifest.json", "sw.js", "icons/**", ".github/workflows/**"]
@@ -37,8 +45,14 @@ jobs:
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           INPUT_DAYS: ${{ github.event.inputs.days }}
+          INPUT_END: ${{ github.event.inputs.end_date }}
+          INPUT_CHECK: ${{ github.event.inputs.check_live }}
         run: |
-          if [ ! -f data/index.json ]; then
+          if [ "$INPUT_CHECK" = "yes" ]; then
+            python fetch_pubmed.py --check-live
+          elif [ -n "$INPUT_END" ]; then
+            END_DATE=$INPUT_END DAYS=${INPUT_DAYS:-7} python fetch_pubmed.py
+          elif [ ! -f data/index.json ]; then
             DAYS=28 python fetch_pubmed.py
           elif [ -n "$INPUT_DAYS" ]; then
             DAYS=$INPUT_DAYS python fetch_pubmed.py

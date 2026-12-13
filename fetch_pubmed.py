@@ -267,7 +267,29 @@ def enrich_all_weeks():
         f.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
+def check_live():
+    """檢查網頁「即時搜尋」用的合併檢索式能否在 PubMed 正常執行（不修改任何資料）。"""
+    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    subs = " OR ".join("(" + sp["query"].replace("{ANES}", cfg["anes_terms"]) + ")" for sp in cfg["subspecialties"])
+    base = f"({subs}) AND ({cfg['pubtype_filter']})" + (f" AND {cfg['language_filter']}" if cfg.get("language_filter") else "")
+    G = '(guideline[pt] OR "practice guideline"[pt] OR "consensus development conference"[pt] OR "consensus development conference, nih"[pt])'
+    M = '("meta-analysis"[pt] OR "systematic review"[pt])'
+    R = '(review[pt] OR "scoping review"[pt])'
+    tq = {"guideline": f" AND {G}", "meta": f" AND {M} NOT {G}", "review": f" AND {R} NOT {M} NOT {G}", "original": f" NOT {R} NOT {M} NOT {G}"}
+    print(f"合併檢索式長度：{len(base)} 字元")
+    for days in (30, 365, 730):
+        for t, suffix in tq.items():
+            raw = eutils("esearch.fcgi", {"db": "pubmed", "term": base + suffix, "retmode": "json", "retmax": 0,
+                                          "datetype": "edat", "reldate": days})
+            r = json.loads(raw).get("esearchresult", {})
+            print(f"  {days:4d} 天 {t:9s}: {r.get('count', '?'):>7}  {'ERROR ' + str(r.get('ERROR')) if r.get('ERROR') else ''}"
+                  f"{' 警告 ' + str(r.get('warninglist')) if r.get('warninglist') else ''}")
+
+
 def main():
+    if "--check-live" in sys.argv:
+        check_live()
+        return
     if "--enrich-only" in sys.argv:
         # 不抓新文獻，只替既有資料補上／更新 IF
         if WEEKS.exists():
