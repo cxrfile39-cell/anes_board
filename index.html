@@ -206,6 +206,26 @@
   .focus .fmeta{display:block;font-size:.76rem;color:var(--muted);margin-top:1px}
   .focus .more{margin-top:6px}
   .ifb.hot{box-shadow:0 0 0 1.5px var(--c2) inset}
+  button.hdr-btn{background:#fff;color:var(--c1-dark,#08404d);border:0;border-radius:999px;padding:5px 14px;font-size:.84rem;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+  button.hdr-btn:hover{background:#ffe7d5;color:#08404d}
+  button.hdr-btn[hidden]{display:none}
+  .modal{position:fixed;inset:0;background:rgba(5,25,30,.55);display:flex;align-items:flex-end;justify-content:center;z-index:60;padding:12px}
+  .modal[hidden]{display:none}
+  @media (min-width:700px){.modal{align-items:center}}
+  .modal-box{position:relative;background:var(--card);color:var(--ink);border-radius:18px;max-width:440px;width:100%;padding:18px 18px 14px;box-shadow:0 10px 40px rgba(0,0,0,.35);max-height:88vh;overflow:auto}
+  .modal-x{position:absolute;top:10px;right:10px;border:0;background:var(--bg);width:32px;height:32px;border-radius:50%;font-size:1rem;padding:0}
+  .modal-head{display:flex;gap:12px;align-items:center;margin-bottom:12px;padding-right:30px}
+  .modal-head img{width:56px;height:56px;border-radius:22%;flex:none}
+  .modal-head h2{font-size:1.05rem;margin:0 0 2px;color:var(--c1)}
+  .modal-head p{margin:0;font-size:.82rem;color:var(--muted)}
+  .steps{margin:0;padding:0;list-style:none;counter-reset:st}
+  .steps li{counter-increment:st;display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-size:.92rem;line-height:1.5}
+  .steps li::before{content:counter(st);flex:none;width:24px;height:24px;border-radius:50%;background:var(--c2);color:var(--on);font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .key{display:inline-block;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:0 6px;font-weight:600;white-space:nowrap}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 6px}
+  .tabs button{font-size:.78rem;padding:3px 10px;border-radius:999px}
+  .tabs button.on{background:var(--c1);border-color:var(--c1);color:var(--on)}
+  .a2hs-note{font-size:.78rem;color:var(--muted);margin:8px 0 0}
   footer{color:var(--muted);font-size:.78rem;text-align:center;padding:16px 16px 30px;border-top:3px solid var(--c1);max-width:1180px;margin:0 auto}
   /* 手機：篩選清單改兩欄精簡版（放最後以覆蓋前面規則） */
   @media (max-width:860px){
@@ -226,6 +246,7 @@
       <div class="sub">Anesthesiology Subspecialties · 最新期刊論文 / 綜述 / 指引 · 每週一自動更新（資料來源：PubMed）</div>
       <div class="sub">製作者：JH CHIU MD × Claude Opus 5.5　·　<a class="hlink" href="#method">搜尋邏輯說明 ↓</a></div>
       <div class="stamp" id="updated"></div>
+      <div class="stamp"><button type="button" id="a2hsBtn" class="hdr-btn">📱 加到主畫面（像 App 一樣使用）</button></div>
       <div class="stamp" id="viewsBox" hidden><span class="views">👁 累計瀏覽 <b id="viewsNum">-</b> 人次</span></div>
     </div>
     <div class="monitor" aria-label="本週文獻統計">
@@ -298,6 +319,13 @@
       <button type="button" id="favBtn" class="act" aria-pressed="false">⭐ 我的收藏 <b id="favCnt">0</b></button>
       <button type="button" id="risBtn" class="act" title="匯出目前列表為 RIS，可匯入 EndNote / Zotero / Mendeley">📥 匯出引用（RIS）</button>
       <button type="button" id="shareBtn" class="act" title="複製包含目前篩選條件的網址">🔗 分享此篩選</button>
+    </div>
+    <div id="a2hs" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="a2hsTitle">
+      <div class="modal-box">
+        <button type="button" class="modal-x" id="a2hsClose" aria-label="關閉">✕</button>
+        <div class="modal-head"><img src="icons/icon-192.png" alt=""><div><h2 id="a2hsTitle">把「麻醉週報」加到主畫面</h2><p>像 App 一樣一點就開，全螢幕顯示，沒網路也能看上次載入的內容。</p></div></div>
+        <div id="a2hsBody"></div>
+      </div>
     </div>
     <div id="toast" class="toast" hidden></div>
     <div class="summary" id="summary"></div>
@@ -1087,6 +1115,53 @@ document.querySelectorAll("#range button").forEach(b => b.onclick = () => { stat
 $("favBtn").onclick = () => { state.view = state.view === "fav" ? "list" : "fav"; render(); window.scrollTo({top: $("summary").offsetTop - 80, behavior:"smooth"}); };
 $("risBtn").onclick = exportRIS;
 $("shareBtn").onclick = share;
+
+/* ---------- 加到主畫面（安裝成 App） ---------- */
+let installEvt = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });   // Android Chrome / 電腦版 Chrome、Edge
+window.addEventListener("appinstalled", () => { installEvt = null; $("a2hsBtn").hidden = true; toast("✅ 已加到主畫面"); });
+const isStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+if(isStandalone()) $("a2hsBtn").hidden = true;            // 已經是從主畫面開啟
+function detectPlatform(){
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if(/ Line\//i.test(ua) || /FBAN|FBAV|Instagram|MicroMessenger/i.test(ua)) return ios ? "inapp-ios" : "inapp-android";
+  if(ios) return /CriOS|FxiOS|EdgiOS/.test(ua) ? "ios-other" : "ios";
+  if(/Android/i.test(ua)) return /SamsungBrowser/i.test(ua) ? "samsung" : "android";
+  return "desktop";
+}
+const A2HS = {
+  ios:          {label:"iPhone／iPad（Safari）", steps:[`點畫面下方（iPad 在右上角）的 <span class="key">分享 ⬆︎</span> 按鈕`, `往下滑，點 <span class="key">加入主畫面 ⊞</span>`, `確認名稱「麻醉週報」，點右上角 <span class="key">新增</span>`]},
+  "ios-other":  {label:"iPhone（Chrome 等）", steps:[`點網址列旁的 <span class="key">分享 ⬆︎</span> 按鈕（iOS 16.4 以上）`, `點 <span class="key">加入主畫面</span>`, `點 <span class="key">新增</span>。若找不到，請改用 <b>Safari</b> 開啟本網站再操作`]},
+  android:      {label:"Android（Chrome）", steps:[`點右上角 <span class="key">⋮</span> 選單`, `點 <span class="key">安裝應用程式</span> 或 <span class="key">加到主畫面</span>`, `點 <span class="key">安裝</span>，主畫面就會出現麻醉面罩圖示`]},
+  samsung:      {label:"Android（Samsung 瀏覽器）", steps:[`點下方 <span class="key">≡</span> 選單`, `點 <span class="key">新增頁面至</span> → <span class="key">主畫面</span>`, `點 <span class="key">新增</span>`]},
+  "inapp-ios":  {label:"LINE／Facebook 內開啟（iPhone）", steps:[`目前在 App 內建瀏覽器，無法直接加到主畫面`, `點右上角 <span class="key">⋯</span> 或 <span class="key">分享</span>，選 <span class="key">在 Safari 中開啟</span>`, `在 Safari 點 <span class="key">分享 ⬆︎</span> → <span class="key">加入主畫面</span>`]},
+  "inapp-android": {label:"LINE／Facebook 內開啟（Android）", steps:[`目前在 App 內建瀏覽器，無法直接加到主畫面`, `點右上角 <span class="key">⋮</span>，選 <span class="key">以預設瀏覽器開啟</span>（或用 Chrome 開啟）`, `在 Chrome 點 <span class="key">⋮</span> → <span class="key">安裝應用程式</span>`]},
+  desktop:      {label:"電腦（Chrome／Edge）", steps:[`點網址列右側的 <span class="key">安裝 ⊕</span> 圖示（Edge 為 <span class="key">應用程式可用</span>）`, `或從右上角 <span class="key">⋮</span>／<span class="key">⋯</span> 選單 → <span class="key">安裝麻醉次專科文獻週報</span>`, `安裝後可從桌面或開始選單直接開啟。Safari（Mac）：<span class="key">檔案</span> → <span class="key">加入 Dock</span>`]},
+};
+function showA2HS(key){
+  const order = ["ios","android","inapp-ios","inapp-android","samsung","ios-other","desktop"];
+  const cur = A2HS[key];
+  $("a2hsBody").innerHTML =
+    `<div class="tabs">${order.map(k => `<button type="button" class="act${k===key?" on":""}" data-plat="${k}">${A2HS[k].label}</button>`).join("")}</div>` +
+    `<ol class="steps">${cur.steps.map(x => `<li><span>${x}</span></li>`).join("")}</ol>` +
+    `<p class="a2hs-note">之後從主畫面圖示開啟即可；網站每週更新，App 會自動顯示最新內容。</p>`;
+  $("a2hs").hidden = false;
+}
+$("a2hsBtn").onclick = async () => {
+  if(installEvt){                                      // 支援一鍵安裝的瀏覽器：直接跳出安裝視窗
+    installEvt.prompt();
+    const r = await installEvt.userChoice.catch(() => null);
+    installEvt = null;
+    if(r && r.outcome === "accepted") return;
+  }
+  showA2HS(detectPlatform());
+};
+$("a2hs").onclick = e => {
+  if(e.target === $("a2hs") || e.target.closest("#a2hsClose")) $("a2hs").hidden = true;
+  const p = e.target.closest("[data-plat]"); if(p) showA2HS(p.dataset.plat);
+};
+document.addEventListener("keydown", e => { if(e.key === "Escape") $("a2hs").hidden = true; });
 init();
 if("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 </script>
