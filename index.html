@@ -407,8 +407,21 @@
     </ul>
   </div>
 
+  <div class="m-box" style="margin-top:16px">
+    <h3>⑦ 🔥 本週焦點的挑選方式</h3>
+    <ul>
+      <li>符合以下<b>任一條件</b>即列入：<br>
+        ① <b>共識／指引</b>：PubMed 文章類型為 Guideline、Practice Guideline 或 Consensus Development Conference；<br>
+        ② <b>高影響係數</b>：期刊 IF ≥ <b class="hiIF">10</b>（有官方 JCR 值者用 JCR，其餘用 OpenAlex 2 年平均被引次數，見 ⑥）。</li>
+      <li><b>排序：</b>指引排最前面，其餘依 IF 由高到低；預設顯示 5 篇，可展開全部。</li>
+      <li><b>會跟著篩選變動：</b>只從左側目前勾選的次專科、文章類型，以及搜尋框關鍵字符合的文章中挑選。</li>
+      <li>只在「7 天」週次模式顯示；即時搜尋（30 天／1 年／2 年）與「我的收藏」不提供。</li>
+      <li>高 IF 只代表期刊整體被引用多，不代表該篇研究品質較高或與臨床最相關，請自行判讀。</li>
+    </ul>
+  </div>
+
   <div class="m-box m-note">
-    <h3>⑦ 使用限制</h3>
+    <h3>⑧ 使用限制</h3>
     <ul>
       <li>分類以期刊名稱與關鍵字自動判定，可能有誤收或漏收；同一篇文章可能同時出現在多個次專科。</li>
       <li>新收錄的文章通常尚未完成 MeSH 標引，初期主要依標題與摘要比對。</li>
@@ -572,6 +585,7 @@ function cardHTML(a, q, spName, tyName){
 }
 
 /* ---------- 本週焦點：新指引＋高 IF ---------- */
+document.querySelectorAll(".hiIF").forEach(e => e.textContent = HIGH_IF);
 function focusHTML(arts){
   const list = arts.filter(a => a.type === "guideline" || (a.if ?? 0) >= HIGH_IF)
     .sort((a,b) => (b.type==="guideline") - (a.type==="guideline") || (b.if ?? 0) - (a.if ?? 0));
