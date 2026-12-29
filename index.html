@@ -226,6 +226,17 @@
   .tabs button{font-size:.78rem;padding:3px 10px;border-radius:999px}
   .tabs button.on{background:var(--c1);border-color:var(--c1);color:var(--on)}
   .a2hs-note{font-size:.78rem;color:var(--muted);margin:8px 0 0}
+  .stamp .hdr-btn + .hdr-btn{margin-left:0}
+  .fab{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:40;border:0;border-radius:999px;
+    background:var(--c2);color:var(--on);font-size:1.15rem;font-weight:700;padding:12px 18px;box-shadow:0 6px 18px rgba(0,0,0,.28);display:flex;gap:6px;align-items:center}
+  .fab span{font-size:.9rem}
+  .fab:hover{filter:brightness(1.08);color:var(--on)}
+  .fab[hidden]{display:none}
+  .sh-opts{display:flex;flex-direction:column;gap:8px}
+  .sh-opts button{text-align:left;padding:11px 14px;border-radius:12px;font-size:.95rem;font-weight:600;background:var(--bg)}
+  .sh-opts button small{display:block;font-weight:400;font-size:.76rem;color:var(--muted);margin-top:2px}
+  .sh-opts button:hover{border-color:var(--c2);color:var(--ink)}
+  .sh-url{margin-top:10px;font:12px/1.4 "SF Mono",Menlo,Consolas,monospace;color:var(--muted);word-break:break-all;background:var(--bg);border-radius:8px;padding:6px 8px}
   footer{color:var(--muted);font-size:.78rem;text-align:center;padding:16px 16px 30px;border-top:3px solid var(--c1);max-width:1180px;margin:0 auto}
   /* 手機：篩選清單改兩欄精簡版（放最後以覆蓋前面規則） */
   @media (max-width:860px){
@@ -246,7 +257,7 @@
       <div class="sub">Anesthesiology Subspecialties · 最新期刊論文 / 綜述 / 指引 · 每週一自動更新（資料來源：PubMed）</div>
       <div class="sub">製作者：JH CHIU MD × Claude Opus 5.5　·　<a class="hlink" href="#method">搜尋邏輯說明 ↓</a></div>
       <div class="stamp" id="updated"></div>
-      <div class="stamp"><button type="button" id="a2hsBtn" class="hdr-btn">📱 加到主畫面（像 App 一樣使用）</button></div>
+      <div class="stamp"><button type="button" id="a2hsBtn" class="hdr-btn">📱 加到主畫面（像 App 一樣使用）</button><button type="button" id="siteShareBtn" class="hdr-btn">📤 分享給同事</button></div>
       <div class="stamp" id="viewsBox" hidden><span class="views">👁 累計瀏覽 <b id="viewsNum">-</b> 人次</span></div>
     </div>
     <div class="monitor" aria-label="本週文獻統計">
@@ -328,6 +339,19 @@
       </div>
     </div>
     <div id="toast" class="toast" hidden></div>
+    <button type="button" id="fabShare" class="fab" aria-label="分享" hidden>📤<span>分享</span></button>
+    <div id="shareSheet" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="shTitle">
+      <div class="modal-box">
+        <button type="button" class="modal-x" data-sh="close" aria-label="關閉">✕</button>
+        <div class="modal-head"><img src="icons/icon-192.png" alt=""><div><h2 id="shTitle">分享麻醉週報</h2><p>傳到 LINE、訊息、Email，或複製網址貼給別人。</p></div></div>
+        <div class="sh-opts">
+          <button type="button" data-sh="site">🏠 分享網站首頁<small>對方打開就是最新一週的文獻</small></button>
+          <button type="button" data-sh="filter">🔍 分享目前的篩選畫面<small id="shFilterTxt">保留次專科、文章類型、關鍵字與區間</small></button>
+          <button type="button" data-sh="copy">📋 只複製網址</button>
+        </div>
+        <div class="sh-url" id="shUrl"></div>
+      </div>
+    </div>
     <div class="summary" id="summary"></div>
     <div id="list"></div>
     <div class="pager" id="pager"></div>
@@ -682,13 +706,38 @@ function readHash(){
   const h = new URLSearchParams(location.hash.slice(1));
   return {r:+h.get("r") || 0, w:h.get("w"), sp:h.get("sp"), ty:h.get("ty"), q:h.get("q"), s:h.get("s"), v:h.get("v")};
 }
-async function share(){
+const SITE_TEXT = "麻醉次專科文獻週報：12 個次專科最新論文、綜述、統合分析與指引，每週一自動更新";
+function siteUrl(){ return location.origin + location.pathname; }
+function filterUrl(){
   syncHash();
   const params = new URLSearchParams(location.hash.slice(1)); params.delete("v");
-  const url = location.origin + location.pathname + (params.toString() ? "#" + params : "");
-  if(navigator.share){ try{ await navigator.share({title: document.title, url}); return; }catch(e){ if(e.name === "AbortError") return; } }
-  try{ await navigator.clipboard.writeText(url); toast("🔗 已複製網址，貼給別人就能看到相同篩選"); }
-  catch(e){ prompt("複製這個網址：", url); }
+  return siteUrl() + (params.toString() ? "#" + params : "");
+}
+async function shareUrl(url, kind){
+  if(navigator.share){
+    try{ await navigator.share({title: "麻醉次專科文獻週報", text: SITE_TEXT, url}); return true; }
+    catch(e){ if(e.name === "AbortError") return true; }
+  }
+  return copyUrl(url, kind);
+}
+async function copyUrl(url, kind){
+  try{ await navigator.clipboard.writeText(url); toast(kind === "filter" ? "🔗 已複製篩選畫面的網址" : "🔗 已複製網址，可以貼給別人了"); return true; }
+  catch(e){
+    // 舊瀏覽器：用暫時的文字框複製
+    const t = document.createElement("textarea"); t.value = url; t.setAttribute("readonly",""); t.style.position = "fixed"; t.style.opacity = "0";
+    document.body.appendChild(t); t.select();
+    let ok = false; try{ ok = document.execCommand("copy"); }catch(_){}
+    t.remove();
+    if(ok){ toast("🔗 已複製網址"); return true; }
+    prompt("請長按複製這個網址：", url); return false;
+  }
+}
+async function share(){ return shareUrl(filterUrl(), "filter"); }   // 「分享此篩選」按鈕
+function openShareSheet(){
+  const hasFilter = filterUrl() !== siteUrl();
+  $("shFilterTxt").textContent = hasFilter ? "保留目前的次專科、文章類型、關鍵字與區間" : "目前沒有篩選，與首頁相同";
+  $("shUrl").textContent = siteUrl();
+  $("shareSheet").hidden = false;
 }
 let toastTimer;
 function toast(msg){ const t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => t.hidden = true, 2200); }
@@ -1129,13 +1178,25 @@ document.querySelectorAll("#range button").forEach(b => b.onclick = () => { stat
 $("favBtn").onclick = () => { state.view = state.view === "fav" ? "list" : "fav"; render(); window.scrollTo({top: $("summary").offsetTop - 80, behavior:"smooth"}); };
 $("risBtn").onclick = exportRIS;
 $("shareBtn").onclick = share;
+$("siteShareBtn").onclick = openShareSheet;
+$("fabShare").onclick = openShareSheet;
+$("shareSheet").onclick = async e => {
+  if(e.target === $("shareSheet")){ $("shareSheet").hidden = true; return; }
+  const b = e.target.closest("[data-sh]"); if(!b) return;
+  const k = b.dataset.sh;
+  if(k === "close"){ $("shareSheet").hidden = true; return; }
+  $("shareSheet").hidden = true;
+  if(k === "site") await shareUrl(siteUrl(), "site");
+  if(k === "filter") await shareUrl(filterUrl(), "filter");
+  if(k === "copy") await copyUrl(siteUrl(), "site");
+};
 
 /* ---------- 加到主畫面（安裝成 App） ---------- */
 let installEvt = null;
 window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });   // Android Chrome / 電腦版 Chrome、Edge
 window.addEventListener("appinstalled", () => { installEvt = null; $("a2hsBtn").hidden = true; toast("✅ 已加到主畫面"); });
 const isStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
-if(isStandalone()) $("a2hsBtn").hidden = true;            // 已經是從主畫面開啟
+if(isStandalone()){ $("a2hsBtn").hidden = true; $("fabShare").hidden = false; }   // 從主畫面開啟（App 模式）：沒有瀏覽器的分享鍵，改顯示浮動分享按鈕
 function detectPlatform(){
   const ua = navigator.userAgent;
   const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
@@ -1175,7 +1236,7 @@ $("a2hs").onclick = e => {
   if(e.target === $("a2hs") || e.target.closest("#a2hsClose")) $("a2hs").hidden = true;
   const p = e.target.closest("[data-plat]"); if(p) showA2HS(p.dataset.plat);
 };
-document.addEventListener("keydown", e => { if(e.key === "Escape") $("a2hs").hidden = true; });
+document.addEventListener("keydown", e => { if(e.key === "Escape"){ $("a2hs").hidden = true; $("shareSheet").hidden = true; } });
 init();
 if("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 </script>
