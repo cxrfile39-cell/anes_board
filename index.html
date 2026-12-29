@@ -209,6 +209,8 @@
   button.hdr-btn{background:#fff;color:var(--c1-dark,#08404d);border:0;border-radius:999px;padding:5px 14px;font-size:.84rem;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.18)}
   button.hdr-btn:hover{background:#ffe7d5;color:#08404d}
   button.hdr-btn[hidden]{display:none}
+  a.hdr-btn{display:inline-block;text-decoration:none;background:#e8792e;color:#fff}
+  a.hdr-btn:hover{background:#d4671f;color:#fff}
   .modal{position:fixed;inset:0;background:rgba(5,25,30,.55);display:flex;align-items:flex-end;justify-content:center;z-index:60;padding:12px}
   .modal[hidden]{display:none}
   @media (min-width:700px){.modal{align-items:center}}
@@ -257,7 +259,7 @@
       <div class="sub">Anesthesiology Subspecialties · 最新期刊論文 / 綜述 / 指引 · 每週一自動更新（資料來源：PubMed）</div>
       <div class="sub">製作者：JH CHIU MD × Claude Opus 5.5　·　<a class="hlink" href="#method">搜尋邏輯說明 ↓</a></div>
       <div class="stamp" id="updated"></div>
-      <div class="stamp"><button type="button" id="a2hsBtn" class="hdr-btn">📱 加到主畫面（像 App 一樣使用）</button><button type="button" id="siteShareBtn" class="hdr-btn">📤 分享給同事</button></div>
+      <div class="stamp"><button type="button" id="a2hsBtn" class="hdr-btn">📱 加到主畫面（像 App 一樣使用）</button><button type="button" id="siteShareBtn" class="hdr-btn">📤 分享給同事</button><a class="hdr-btn hb-link" href="handbook/">📖 重點筆記</a></div>
       <div class="stamp" id="viewsBox" hidden><span class="views">👁 累計瀏覽 <b id="viewsNum">-</b> 人次</span></div>
     </div>
     <div class="monitor" aria-label="本週文獻統計">

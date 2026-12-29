@@ -1,0 +1,632 @@
+{
+ "41657234": {
+  "t": "Peri-operative fasting in adults: an international, multidisciplinary consensus statement",
+  "s": "Rüggeberg et al. Anaesthesia 2026;81:840-851",
+  "doi": "10.1111/anae.70130",
+  "pmc": "PMC13161736",
+  "lv": "全文"
+ },
+ "39781571": {
+  "t": "Elective peri-operative management of adults taking glucagon-like peptide-1 receptor agonists, glucose-dependent insulinotropic peptide agonists and sodium-glucose cotransporter-2 inhibitors: a multidisciplinary consensus statement: A consensus statement from the Association of Anaesthetists, Association of British Clinical Diabetologists, British Obesity and Metabolic Surgery Society, Centre for Perioperative Care, Joint British Diabetes Societies for Inpatient Care, Royal College of Anaesthetists, Society for Obesity and Bariatric Anaesthesia and UK Clinical Pharmacy Association",
+  "s": "El-Boghdadly et al. Anaesthesia 2025;80:412-424",
+  "doi": "10.1111/anae.16541",
+  "pmc": "PMC11885194",
+  "lv": "全文"
+ },
+ "42067493": {
+  "t": "Perioperative management of patients taking sodium-glucose cotransporter 2 inhibitors: Society for Perioperative Assessment and Quality Improvement (SPAQI) multidisciplinary consensus statement",
+  "s": "Oprea et al. Br J Anaesth 2026;136:1776-1799",
+  "doi": "10.1016/j.bja.2026.02.031",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41203471": {
+  "t": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults",
+  "s": "Ahmad et al. Br J Anaesth 2026;136:283-307",
+  "doi": "10.1016/j.bja.2025.10.006",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39880411": {
+  "t": "Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy: American Society of Regional Anesthesia and Pain Medicine Evidence-Based Guidelines (fifth edition)",
+  "s": "Kopp et al. Reg Anesth Pain Med 2026;51:1233-1261",
+  "doi": "10.1136/rapm-2024-105766",
+  "pmc": "",
+  "lv": "書目（PubMed 無摘要）；細節由並列網路摘錄核對"
+ },
+ "41363869": {
+  "t": "2026 American Society of Anesthesiologists Practice Guideline on Perioperative Pain Management Using Local and Regional Analgesia for Cardiothoracic Surgeries, Mastectomy, and Abdominal Surgeries",
+  "s": "Joshi et al. Anesthesiology 2026;144:19-43",
+  "doi": "10.1097/ALN.0000000000005790",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39982143": {
+  "t": "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+  "s": "Lewis et al. Crit Care Med 2025;53:e711-e727",
+  "doi": "10.1097/CCM.0000000000006574",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41532178": {
+  "t": "Guidelines for anaesthesia and sedation for patients who are breastfeeding: Guidelines from the Association of Anaesthetists",
+  "s": "Mitchell et al. Anaesthesia 2026;81:685-701",
+  "doi": "10.1111/anae.70128",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40335350": {
+  "t": "Guidelines for antenatal and preoperative care in cesarean delivery: Enhanced Recovery After Surgery Society recommendations (part 1)-2025 update",
+  "s": "Wilson et al. Am J Obstet Gynecol 2026;233:S153-S169",
+  "doi": "10.1016/j.ajog.2025.01.014",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40335352": {
+  "t": "Guidelines for intraoperative care in cesarean delivery: Enhanced Recovery After Surgery Society recommendations (part 2)-2025 update",
+  "s": "Caughey et al. Am J Obstet Gynecol 2026;233:S170-S183",
+  "doi": "10.1016/j.ajog.2025.02.040",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40335351": {
+  "t": "Guidelines for postoperative care in cesarean delivery: Enhanced Recovery After Surgery Society recommendations (part 3)-2025 update",
+  "s": "Sultan et al. Am J Obstet Gynecol 2026;233:S184-S198",
+  "doi": "10.1016/j.ajog.2025.01.038",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41237407": {
+  "t": "Fifth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting: Executive Summary",
+  "s": "Gan et al. Anesth Analg 2026;143:497-513",
+  "doi": "10.1213/ANE.0000000000007816",
+  "pmc": "",
+  "lv": "書目（PubMed 無摘要，只引用其存在與題名）"
+ },
+ "41869847": {
+  "t": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+  "s": "Prescott et al. Crit Care Med 2026;54:725-812",
+  "doi": "10.1097/CCM.0000000000007075",
+  "pmc": "",
+  "lv": "書目（PubMed 無摘要，只引用其存在與題名）"
+ },
+ "41869844": {
+  "t": "Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026",
+  "s": "Weiss et al. Pediatr Crit Care Med 2026;27:379-434",
+  "doi": "10.1097/PCC.0000000000003927",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39482150": {
+  "t": "Recognition and management of a malignant hyperthermia crisis: updated 2024 guideline from the European Malignant Hyperthermia Group",
+  "s": "Glahn et al. Br J Anaesth 2025;134:221-223",
+  "doi": "10.1016/j.bja.2024.09.022",
+  "pmc": "",
+  "lv": "書目（PubMed 無摘要，只引用其存在與題名）"
+ },
+ "40410063": {
+  "t": "2024 EACTS/EACTAIC Guidelines on Patient Blood Management in Adult Cardiac Surgery in Collaboration With EBCP",
+  "s": "Casselman et al. J Cardiothorac Vasc Anesth 2025;39:1964-2018",
+  "doi": "10.1053/j.jvca.2024.10.006",
+  "pmc": "",
+  "lv": "書目（PubMed 無摘要，只引用其存在與題名）"
+ },
+ "39316661": {
+  "t": "2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+  "s": "Thompson et al. Circulation 2024;150:e351-e442",
+  "doi": "10.1161/CIR.0000000000001285",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "35964704": {
+  "t": "Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline",
+  "s": "Douketis et al. Chest 2022;162:e207-e243",
+  "doi": "10.1016/j.chest.2022.07.025",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41696887": {
+  "t": "Peri-operative management of diabetes mellitus: a multidisciplinary consensus statement from the Association of Anaesthetists and the Joint British Diabetes Societies for Inpatient Care group",
+  "s": "Levy et al. Anaesthesia 2026;81:1116-1131",
+  "doi": "10.1111/anae.70181",
+  "pmc": "PMC13352544",
+  "lv": "摘要"
+ },
+ "34762729": {
+  "t": "2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway",
+  "s": "Apfelbaum et al. Anesthesiology 2022;136:31-81",
+  "doi": "10.1097/ALN.0000000000004002",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40468902": {
+  "t": "Airway management in patients living with obesity: best practice recommendations from the Society for Obesity and Bariatric Anaesthesia: Endorsed by the All Wales Airway Group, Scottish Airway Group and Difficult Airway Society",
+  "s": "McKechnie et al. Anaesthesia 2025;80:1103-1114",
+  "doi": "10.1111/anae.16647",
+  "pmc": "PMC12351209",
+  "lv": "全文"
+ },
+ "36377554": {
+  "t": "Peri-operative management of neuromuscular blockade: A guideline from the European Society of Anaesthesiology and Intensive Care",
+  "s": "Fuchs-Buder et al. Eur J Anaesthesiol 2023;40:82-94",
+  "doi": "10.1097/EJA.0000000000001769",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "36520073": {
+  "t": "2023 American Society of Anesthesiologists Practice Guidelines for Monitoring and Antagonism of Neuromuscular Blockade: A Report by the American Society of Anesthesiologists Task Force on Neuromuscular Blockade",
+  "s": "Thilen et al. Anesthesiology 2023;138:13-41",
+  "doi": "10.1097/ALN.0000000000004379",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "32467512": {
+  "t": "Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting",
+  "s": "Gan et al. Anesth Analg 2020;131:411-448",
+  "doi": "10.1213/ANE.0000000000004833",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33131754": {
+  "t": "Consensus guidelines on perioperative management of malignant hyperthermia suspected or susceptible patients from the European Malignant Hyperthermia Group",
+  "s": "Rüffert et al. Br J Anaesth 2021;126:120-130",
+  "doi": "10.1016/j.bja.2020.09.029",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42532738": {
+  "t": "Consensus guideline from the European Malignant Hyperthermia Group on perioperative management of patients with an inherited primary disorder of skeletal muscle",
+  "s": "Snoeck et al. Br J Anaesth 2026;137:721-731",
+  "doi": "10.1016/j.bja.2026.06.011",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40640043": {
+  "t": "Perioperative Quality Initiative consensus statement on goal-directed haemodynamic therapy",
+  "s": "Edwards et al. Br J Anaesth 2025;135:547-560",
+  "doi": "10.1016/j.bja.2025.05.033",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42612906": {
+  "t": "Consensus recommendations on perioperative mechanical ventilation strategies: an evidence-based guideline by the Brazilian Society of Anesthesiology",
+  "s": "Silva-Jr et al. Braz J Anesthesiol 2026;76:844814",
+  "doi": "10.1016/j.bjane.2026.844814",
+  "pmc": "PMC13573195",
+  "lv": "摘要"
+ },
+ "41238462": {
+  "t": "Chinese clinical practice guidelines for total intravenous anaesthesia: a systematic review and expert consensus-based recommendations^☆^",
+  "s": "Feng et al. Br J Anaesth 2026;136:876-896",
+  "doi": "10.1016/j.bja.2025.09.038",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40514281": {
+  "t": "Multidisciplinary, evidence-based, patient-centred perioperative patient safety recommendations: a European consensus study^☆^",
+  "s": "Arnal-Velasco et al. Br J Anaesth 2025;135:723-736",
+  "doi": "10.1016/j.bja.2025.04.047",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38447639": {
+  "t": "Use of Intravenous Albumin: A Guideline From the International Collaboration for Transfusion Medicine Guidelines",
+  "s": "Callum et al. Chest 2024;166:321-338",
+  "doi": "10.1016/j.chest.2024.02.049",
+  "pmc": "PMC11317816",
+  "lv": "摘要"
+ },
+ "41353026": {
+  "t": "Airway Management in Thoracic Anesthesia: EACTAIC Consensus Document",
+  "s": "Granell et al. J Cardiothorac Vasc Anesth 2026;40:1276-1287",
+  "doi": "10.1053/j.jvca.2025.11.004",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41419417": {
+  "t": "Monitoring in Thoracic Anesthesia: EACTAIC Consensus Document",
+  "s": "El Tahan et al. J Cardiothorac Vasc Anesth 2026;40:985-993",
+  "doi": "10.1053/j.jvca.2025.11.003",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39222899": {
+  "t": "Cardiac Surgical Bleeding, Transfusion, and Quality Metrics: Joint Consensus Statement by the Enhanced Recovery After Surgery Cardiac Society and Society for the Advancement of Patient Blood Management",
+  "s": "Salenger et al. Ann Thorac Surg 2025;119:280-295",
+  "doi": "10.1016/j.athoracsur.2024.06.039",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42242977": {
+  "t": "Minimalist transcatheter aortic valve implantation for all? Consensus clinical guidance from Italy",
+  "s": "Kunst et al. Br J Anaesth 2026;137:35-38",
+  "doi": "10.1016/j.bja.2026.05.001",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41063414": {
+  "t": "EACTS Expert Consensus Document on protected cardiac surgery: pre-emptive use of temporary mechanical circulatory support in adult cardiac surgery patients at high risk for perioperative low cardiac output syndrome",
+  "s": "Lorusso et al. Eur J Cardiothorac Surg 2026;68",
+  "doi": "10.1093/ejcts/ezaf296",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "37599617": {
+  "t": "Update of the European Society of Anaesthesiology and Intensive Care Medicine evidence-based and consensus-based guideline on postoperative delirium in adult patients",
+  "s": "Aldecoa et al. Eur J Anaesthesiol 2024;41:81-108",
+  "doi": "10.1097/EJA.0000000000001876",
+  "pmc": "PMC10763721",
+  "lv": "全文"
+ },
+ "37821233": {
+  "t": "Pediatric and Adult Brain Death/Death by Neurologic Criteria Consensus Guideline",
+  "s": "Greer et al. Neurology 2023;101:1112-1132",
+  "doi": "10.1212/WNL.0000000000207740",
+  "pmc": "PMC10791061",
+  "lv": "摘要"
+ },
+ "39847066": {
+  "t": "The Brussels consensus for non-invasive ICP monitoring when invasive systems are not available in the care of TBI patients (the B-ICONIC consensus, recommendations, and management algorithm)",
+  "s": "Robba et al. Intensive Care Med 2025;51:4-20",
+  "doi": "10.1007/s00134-024-07756-2",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40113665": {
+  "t": "Management of severe acute encephalopathy in the ICU: an expert consensus statement from the french society of intensive care medicine",
+  "s": "Sonneville et al. Ann Intensive Care 2025;15:37",
+  "doi": "10.1186/s13613-025-01436-0",
+  "pmc": "PMC11926322",
+  "lv": "摘要"
+ },
+ "37147116": {
+  "t": "Multidisciplinary consensus guideline for the diagnosis and management of spontaneous intracranial hypotension",
+  "s": "Cheema et al. J Neurol Neurosurg Psychiatry 2023;94:835-843",
+  "doi": "10.1136/jnnp-2023-331166",
+  "pmc": "PMC10511987",
+  "lv": "摘要"
+ },
+ "34857683": {
+  "t": "Pre-operative fasting in children: A guideline from the European Society of Anaesthesiology and Intensive Care",
+  "s": "Frykholm et al. Eur J Anaesthesiol 2022;39:4-25",
+  "doi": "10.1097/EJA.0000000000001599",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42546548": {
+  "t": "Guideline update: Neonatal and infant airway management",
+  "s": "Long et al. Am J Emerg Med 2026;109:259-262",
+  "doi": "10.1016/j.ajem.2026.07.056",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40717423": {
+  "t": "Consensus recommendations for paediatric airway topicalisation using lidocaine",
+  "s": "Iliff et al. Anaesthesia 2025;80:1237-1246",
+  "doi": "10.1111/anae.16705",
+  "pmc": "PMC12434445",
+  "lv": "摘要"
+ },
+ "30782342": {
+  "t": "Neurodevelopmental outcome at 5 years of age after general anaesthesia or awake-regional anaesthesia in infancy (GAS): an international, multicentre, randomised, controlled equivalence trial",
+  "s": "McCann et al. Lancet 2019;393:664-677",
+  "doi": "10.1016/S0140-6736(18)32485-1",
+  "pmc": "PMC6500739",
+  "lv": "摘要"
+ },
+ "36661420": {
+  "t": "Executive Summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2)",
+  "s": "Emeriaud et al. Pediatr Crit Care Med 2023;24:143-168",
+  "doi": "10.1097/PCC.0000000000003147",
+  "pmc": "PMC9848214",
+  "lv": "摘要"
+ },
+ "35119438": {
+  "t": "2022 Society of Critical Care Medicine Clinical Practice Guidelines on Prevention and Management of Pain, Agitation, Neuromuscular Blockade, and Delirium in Critically Ill Pediatric Patients With Consideration of the ICU Environment and Early Mobility",
+  "s": "Smith et al. Pediatr Crit Care Med 2022;23:e74-e110",
+  "doi": "10.1097/PCC.0000000000002873",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34989711": {
+  "t": "Executive Summary of Recommendations and Expert Consensus for Plasma and Platelet Transfusion Practice in Critically Ill Children: From the Transfusion and Anemia EXpertise Initiative-Control/Avoidance of Bleeding (TAXI-CAB)",
+  "s": "Nellis et al. Pediatr Crit Care Med 2022;23:34-51",
+  "doi": "10.1097/PCC.0000000000002851",
+  "pmc": "PMC8820267",
+  "lv": "摘要"
+ },
+ "36245074": {
+  "t": "Pediatric traumatic hemorrhagic shock consensus conference recommendations",
+  "s": "Russell et al. J Trauma Acute Care Surg 2023;94:S2-S10",
+  "doi": "10.1097/TA.0000000000003805",
+  "pmc": "PMC9805499",
+  "lv": "摘要"
+ },
+ "33861047": {
+  "t": "The Society for Obstetric Anesthesia and Perinatology Interdisciplinary Consensus Statement on Neuraxial Procedures in Obstetric Patients With Thrombocytopenia",
+  "s": "Bauer et al. Anesth Analg 2021;132:1531-1544",
+  "doi": "10.1213/ANE.0000000000005355",
+  "pmc": "PMC13109829",
+  "lv": "摘要"
+ },
+ "39952359": {
+  "t": "Delphi consensus recommendations for neuraxial anesthesia in adults with platelet disorders and coagulation defects: communication from the ISTH SSC Subcommittee on von Willebrand Factor",
+  "s": "Peterson et al. J Thromb Haemost 2025;23:2039-2049",
+  "doi": "10.1016/j.jtha.2025.01.019",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33177330": {
+  "t": "Society for Obstetric Anesthesia and Perinatology: Consensus Statement and Recommendations for Enhanced Recovery After Cesarean",
+  "s": "Bollag et al. Anesth Analg 2021;132:1362-1377",
+  "doi": "10.1213/ANE.0000000000005257",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39504271": {
+  "t": "Consensus Statement on Pain Management for Pregnant Patients with Opioid-Use Disorder from the Society for Obstetric Anesthesia and Perinatology, Society for Maternal-Fetal Medicine, and American Society of Regional Anesthesia and Pain Medicine",
+  "s": "Lim et al. Anesth Analg 2025;140:1318-1346",
+  "doi": "10.1213/ANE.0000000000007237",
+  "pmc": "PMC12052881",
+  "lv": "摘要"
+ },
+ "33074944": {
+  "t": "European minimum standards for obstetric analgesia and anaesthesia departments: An experts' consensus",
+  "s": "Guasch et al. Eur J Anaesthesiol 2020;37:1115-1125",
+  "doi": "10.1097/EJA.0000000000001362",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "29356773": {
+  "t": "The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local Anesthetic Systemic Toxicity: Executive Summary 2017",
+  "s": "Neal et al. Reg Anesth Pain Med 2018;43:113-123",
+  "doi": "10.1097/AAP.0000000000000720",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33148630": {
+  "t": "American Society of Regional Anesthesia and Pain Medicine Local Anesthetic Systemic Toxicity checklist: 2020 version",
+  "s": "Neal et al. Reg Anesth Pain Med 2021;46:81-82",
+  "doi": "10.1136/rapm-2020-101986",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39837579": {
+  "t": "ASRA Pain Medicine consensus practice infection control guidelines for regional anesthesia and pain medicine",
+  "s": "Provenzano et al. Reg Anesth Pain Med 2025",
+  "doi": "10.1136/rapm-2024-105651",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40361224": {
+  "t": "Enhancing Safety in Regional Anesthesia: Guidelines from the Italian Society of Anesthesia, Analgesia, Resuscitation and Intensive Care (SIAARTI)",
+  "s": "Torrano et al. J Anesth Analg Crit Care 2025;5:26",
+  "doi": "10.1186/s44158-025-00245-y",
+  "pmc": "PMC12076962",
+  "lv": "摘要"
+ },
+ "38050174": {
+  "t": "Standardizing nomenclature in regional anesthesia: an ASRA-ESRA Delphi consensus study of upper and lower limb nerve blocks",
+  "s": "El-Boghdadly et al. Reg Anesth Pain Med 2024;49:782-792",
+  "doi": "10.1136/rapm-2023-104884",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34433647": {
+  "t": "Peripheral nerve block anesthesia/analgesia for patients undergoing primary hip and knee arthroplasty: recommendations from the International Consensus on Anesthesia-Related Outcomes after Surgery (ICAROS) group based on a systematic review and meta-analysis of current literature",
+  "s": "Memtsoudis et al. Reg Anesth Pain Med 2021;46:971-985",
+  "doi": "10.1136/rapm-2021-102750",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42804307": {
+  "t": "Perioperative Management of Antiplatelet and Anticoagulant Therapy in Patients Undergoing Interventional Techniques: A Critical and Analytical Summary of the 2024 Guidelines of the American Society of Interventional Pain Physicians (ASIPP)",
+  "s": "Manchikanti et al. Pain Physician 2026;29:E591-E613",
+  "doi": "",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41318933": {
+  "t": "Consensus practice guidelines on sacroiliac joint complex pain from a multispecialty, international working group",
+  "s": "McCormick et al. Pain Med 2025;26:817-917",
+  "doi": "10.1093/pm/pnaf129",
+  "pmc": "PMC12681192",
+  "lv": "摘要"
+ },
+ "39019502": {
+  "t": "Use of corticosteroids for adult chronic pain interventions: sympathetic and peripheral nerve blocks, trigger point injections - guidelines from the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, the American Society of Interventional Pain Physicians, and the International Pain and Spine Intervention Society",
+  "s": "Benzon et al. Reg Anesth Pain Med 2026;51:642-659",
+  "doi": "10.1136/rapm-2024-105593",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39297833": {
+  "t": "The Polyanalgesic Consensus Conference (PACC)®: Updates on Clinical Pharmacology and Comorbidity Management in Intrathecal Drug Delivery for Cancer Pain",
+  "s": "Deer et al. Neuromodulation 2025;28:1029-1053",
+  "doi": "10.1016/j.neurom.2024.08.006",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41236566": {
+  "t": "ESICM guidelines on circulatory shock and hemodynamic monitoring 2025",
+  "s": "Monnet et al. Intensive Care Med 2025;51:1971-2012",
+  "doi": "10.1007/s00134-025-08137-z",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38771364": {
+  "t": "European Society of Intensive Care Medicine clinical practice guideline on fluid therapy in adult critically ill patients. Part 1: the choice of resuscitation fluids",
+  "s": "Arabi et al. Intensive Care Med 2024;50:813-831",
+  "doi": "10.1007/s00134-024-07369-9",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40163133": {
+  "t": "European Society of Intensive Care Medicine (ESICM) 2025 clinical practice guideline on fluid therapy in adult critically ill patients: part 2-the volume of resuscitation fluids",
+  "s": "Mekontso Dessap et al. Intensive Care Med 2025;51:461-477",
+  "doi": "10.1007/s00134-025-07840-1",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40828463": {
+  "t": "European Society of Intensive Care Medicine Clinical Practice Guideline on fluid therapy in adult critically ill patients: Part 3-fluid removal at de-escalation phase",
+  "s": "Ostermann et al. Intensive Care Med 2025;51:1749-1763",
+  "doi": "10.1007/s00134-025-08058-x",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38240492": {
+  "t": "2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, Acute Respiratory Distress Syndrome, and Community-Acquired Pneumonia",
+  "s": "Chaudhuri et al. Crit Care Med 2024;52:e219-e233",
+  "doi": "10.1097/CCM.0000000000006172",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38032683": {
+  "t": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+  "s": "Qadir et al. Am J Respir Crit Care Med 2024;209:24-36",
+  "doi": "10.1164/rccm.202311-2011ST",
+  "pmc": "PMC10870893",
+  "lv": "摘要"
+ },
+ "37326646": {
+  "t": "ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies",
+  "s": "Grasselli et al. Intensive Care Med 2023;49:727-759",
+  "doi": "10.1007/s00134-023-07050-7",
+  "pmc": "PMC10354163",
+  "lv": "摘要"
+ },
+ "42371750": {
+  "t": "Noninvasive respiratory support for adult patients with acute respiratory failure: an official American Thoracic Society Clinical Practice Guideline",
+  "s": "Goel et al. Am J Respir Crit Care Med 2026;212:2135-2158",
+  "doi": "10.1093/ajrccm/aamag302",
+  "pmc": "PMC13519360",
+  "lv": "摘要"
+ },
+ "37707379": {
+  "t": "Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient",
+  "s": "Acquisto et al. Crit Care Med 2023;51:1411-1430",
+  "doi": "10.1097/CCM.0000000000006000",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41122884": {
+  "t": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+  "s": "Wigginton et al. Circulation 2025;152:S538-S577",
+  "doi": "10.1161/CIR.0000000000001376",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40353867": {
+  "t": "ESICM-ESPNIC international expert consensus on quantitative lung ultrasound in intensive care",
+  "s": "Mongodi et al. Intensive Care Med 2025;51:1022-1049",
+  "doi": "10.1007/s00134-025-07932-y",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39961851": {
+  "t": "ESICM consensus-based recommendations for the management of very old patients in intensive care",
+  "s": "Beil et al. Intensive Care Med 2025;51:287-301",
+  "doi": "10.1007/s00134-025-07794-4",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "36495912": {
+  "t": "Enhanced recovery for liver transplantation: recommendations from the 2022 International Liver Transplantation Society consensus conference",
+  "s": "Pollok et al. Lancet Gastroenterol Hepatol 2023;8:81-94",
+  "doi": "10.1016/S2468-1253(22)00268-0",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33966024": {
+  "t": "Guidelines for Perioperative Care for Liver Transplantation: Enhanced Recovery After Surgery (ERAS) Recommendations",
+  "s": "Brustia et al. Transplantation 2022;106:552-561",
+  "doi": "10.1097/TP.0000000000003808",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41109571": {
+  "t": "International Liver Transplantation Society/Liver Intensive Care Group of Europe guidelines for cardiovascular assessment before liver transplantation",
+  "s": "Weiss et al. Am J Transplant 2026;26:219-236",
+  "doi": "10.1016/j.ajt.2025.09.020",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40094355": {
+  "t": "International Liver Transplantation Society practice guideline update on portopulmonary hypertension",
+  "s": "DuBrock et al. Liver Transpl 2026;32:296-314",
+  "doi": "10.1097/LVT.0000000000000600",
+  "pmc": "PMC12799263",
+  "lv": "摘要"
+ },
+ "41511461": {
+  "t": "Living liver donor safety: Preoperative aspects of living liver donation- Guidelines from the ILTS-iLDLT consensus conference",
+  "s": "Selzner et al. Liver Transpl 2026;32:1049-1065",
+  "doi": "10.1097/LVT.0000000000000798",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38517760": {
+  "t": "Society for Ambulatory Anesthesia Updated Consensus Statement on Perioperative Blood Glucose Management in Adult Patients With Diabetes Mellitus Undergoing Ambulatory Surgery",
+  "s": "Rajan et al. Anesth Analg 2024;139:459-477",
+  "doi": "10.1213/ANE.0000000000006791",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34784329": {
+  "t": "Preoperative Care for Cataract Surgery: The Society for Ambulatory Anesthesia Position Statement",
+  "s": "Sweitzer et al. Anesth Analg 2021;133:1431-1436",
+  "doi": "10.1213/ANE.0000000000005652",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "27984222": {
+  "t": "Succinylcholine for Emergency Airway Rescue in Class B Ambulatory Facilities: The Society for Ambulatory Anesthesia Position Statement",
+  "s": "Joshi et al. Anesth Analg 2017;124:1447-1449",
+  "doi": "10.1213/ANE.0000000000001682",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "42480549": {
+  "t": "Sedation for gastrointestinal endoscopy: European Society of Gastrointestinal Endoscopy (ESGE) and European Society of Gastroenterology and Endoscopy Nurses and Associates (ESGENA) Guideline",
+  "s": "Triantafyllou et al. Endoscopy 2026;58:1142-1179",
+  "doi": "10.1055/a-2898-6540",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "36859355": {
+  "t": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+  "s": "Rossaint et al. Crit Care 2023;27:80",
+  "doi": "10.1186/s13054-023-04327-7",
+  "pmc": "PMC9977110",
+  "lv": "全文"
+ },
+ "40414968": {
+  "t": "Blood product administration in the prehospital setting: a multisociety consensus statement",
+  "s": "Carenzo et al. J Anesth Analg Crit Care 2025;5:28",
+  "doi": "10.1186/s44158-025-00248-9",
+  "pmc": "PMC12105163",
+  "lv": "摘要"
+ },
+ "40383767": {
+  "t": "Meta-analysis of the optimal needle length and decompression site for tension pneumothorax and consensus recommendations on current ATLS and ETC guidelines",
+  "s": "Ahmad et al. World J Emerg Surg 2025;20:39",
+  "doi": "10.1186/s13017-025-00613-7",
+  "pmc": "PMC12087068",
+  "lv": "摘要"
+ },
+ "38816766": {
+  "t": "The 2023 WSES guidelines on the management of trauma in elderly and frail patients",
+  "s": "De Simone et al. World J Emerg Surg 2024;19:18",
+  "doi": "10.1186/s13017-024-00537-8",
+  "pmc": "PMC11140935",
+  "lv": "摘要"
+ },
+ "40718845": {
+  "t": "Consensus on the management of traumatic brain injury in older adults: Results from a Delphi study",
+  "s": "Lagares et al. Brain Spine 2025;5:104319",
+  "doi": "10.1016/j.bas.2025.104319",
+  "pmc": "PMC12296501",
+  "lv": "摘要"
+ }
+}
