@@ -81,14 +81,14 @@
   "s": "Gan et al. Anesth Analg 2026;143:497-513",
   "doi": "10.1213/ANE.0000000000007816",
   "pmc": "",
-  "lv": "書目（PubMed 無摘要，只引用其存在與題名）"
+  "lv": "書目（PubMed 無摘要）；內容依期刊補充資料 Appendix 1 全文報告（W_ponv5）"
  },
  "41869847": {
   "t": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
   "s": "Prescott et al. Crit Care Med 2026;54:725-812",
   "doi": "10.1097/CCM.0000000000007075",
   "pmc": "",
-  "lv": "書目（PubMed 無摘要，只引用其存在與題名）"
+  "lv": "書目（PubMed 無摘要）；建議與強度依 PMC 全文的二次摘要（42272214、42138866）"
  },
  "41869844": {
   "t": "Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026",
@@ -102,14 +102,14 @@
   "s": "Glahn et al. Br J Anaesth 2025;134:221-223",
   "doi": "10.1016/j.bja.2024.09.022",
   "pmc": "",
-  "lv": "書目（PubMed 無摘要，只引用其存在與題名）"
+  "lv": "書目（PubMed 無摘要）；內容依 EMHG 網站 v2024 版本（W_emhg24）"
  },
  "40410063": {
   "t": "2024 EACTS/EACTAIC Guidelines on Patient Blood Management in Adult Cardiac Surgery in Collaboration With EBCP",
   "s": "Casselman et al. J Cardiothorac Vasc Anesth 2025;39:1964-2018",
   "doi": "10.1053/j.jvca.2024.10.006",
   "pmc": "",
-  "lv": "書目（PubMed 無摘要，只引用其存在與題名）"
+  "lv": "書目（PubMed 無摘要）；內容依同步刊登於 Eur J Cardiothorac Surg 的全文（39385500）"
  },
  "39316661": {
   "t": "2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
@@ -2231,5 +2231,26 @@
   "doi": "10.1001/jamasurg.2013.677",
   "pmc": "",
   "lv": "摘要"
+ },
+ "39385500": {
+  "t": "2024 EACTS/EACTAIC Guidelines on patient blood management in adult cardiac surgery in collaboration with EBCP",
+  "s": "Casselman et al. Eur J Cardiothorac Surg 2025;67:ezae352",
+  "doi": "10.1093/ejcts/ezae352",
+  "pmc": "PMC12257489",
+  "lv": "全文"
+ },
+ "42272214": {
+  "t": "Prioritizing the patient through a continuum of personalized care: insights from the 2026 Surviving Sepsis Campaign guidelines",
+  "s": "Kim et al. Acute Crit Care 2026;41:419-427",
+  "doi": "10.4266/acc.004550",
+  "pmc": "PMC13268726",
+  "lv": "全文"
+ },
+ "42138866": {
+  "t": "Using the 2026 Surviving Sepsis Campaign Guidelines in Practice",
+  "s": "Azevedo et al. Crit Care Sci 2026;38:e20260036",
+  "doi": "10.62675/2965-2774.20260036",
+  "pmc": "PMC13124120",
+  "lv": "全文"
  }
 }
