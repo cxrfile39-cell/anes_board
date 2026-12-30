@@ -148,5 +148,23 @@ $("#share").addEventListener("click",async()=>{const x=last&&document.getElement
 spy();
 })();
 </script>
+<div class="gc-today-line" data-gc-today-box hidden>今日本頁瀏覽人次 <b data-gc-today>…</b></div>
+<style>.gc-today-line{margin:18px auto 28px;padding:0 16px;text-align:center;font-size:13px;opacity:.75}.gc-today-line[hidden]{display:none}.gc-today-line b{font-variant-numeric:tabular-nums}</style>
+<script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="https://gc.zgo.at/count.js"></script>
+<script>
+/* 今日本頁瀏覽人次：GoatCounter 本頁路徑、台北今天起算（數字最多延遲約 4 小時） */
+(function(){
+  var day=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+  fetch("https://cxrfile2.goatcounter.com/counter/"+encodeURIComponent(location.pathname)+".json?start="+day)
+    .then(function(r){ return r.status===404 ? {count:"0"} : (r.ok ? r.json() : null); })
+    .then(function(j){
+      if(!j || j.count==null) return;
+      var n=String(j.count).trim();
+      document.querySelectorAll("[data-gc-today]").forEach(function(e){ e.textContent=n; });
+      document.querySelectorAll("[data-gc-today-text]").forEach(function(e){ e.textContent="今日本頁瀏覽人次 "+n; });
+      document.querySelectorAll("[data-gc-today-box]").forEach(function(e){ e.hidden=false; });
+    }).catch(function(){});
+})();
+</script>
 </body>
 </html>
