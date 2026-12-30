@@ -77,7 +77,7 @@ chap("gen", "一般麻醉 General anaesthesiology", "Preoperative assessment, ai
  ]),
 ])
 
-chap("ct", "心胸麻醉 Cardiothoracic anaesthesiology", "Thoracic airway and monitoring, cardiac bleeding, TAVI, mechanical support", [
+chap("ct", "心胸麻醉 Cardiothoracic anaesthesiology", "Thoracic airway, cardiac bleeding, TAVI, MCS, CPB, heart failure and valves in noncardiac surgery, vascular, heart and lung transplantation", [
  ("Thoracic anaesthesia (EACTAIC 2026)", [
   ("EACTAIC airway consensus: goals of lung isolation and separation, best practice for double-lumen tubes, the role of bronchial blockers, and management of the difficult airway.", "41353026"),
   ("EACTAIC monitoring consensus covers standard and advanced monitoring, respiratory and circulatory monitoring, neuromuscular monitoring and depth of anaesthesia in thoracic surgery.", "41419417"),
@@ -97,9 +97,36 @@ chap("ct", "心胸麻醉 Cardiothoracic anaesthesiology", "Thoracic airway and m
   ("ASA 2026: fascial plane blocks are strongly recommended after open cardiothoracic surgery in adults, and conditionally after minimally invasive cardiothoracic surgery.", "41363869"),
   ("In children, fascial plane blocks are strongly recommended after open cardiac or thoracic surgery.", "41363869"),
  ]),
+ ("Cardiopulmonary bypass (EACTS/EACTAIC/EBCP 2024)", [
+  ("Keep MAP at 50–80 mmHg during CPB with vasoconstrictors or vasodilators, after ensuring adequate anaesthetic depth and pump flow (IA); targeting individual cerebral autoregulation limits should be considered when available (IIaA).", "39955230"),
+  ("Estimate pump flow before CPB from body surface area and planned hypothermia; judge adequacy by SvO2, O2 extraction, cerebral oximetry, VCO2 and lactate, for which no validated threshold exists.", "39955230"),
+  ("Transfuse red cells on CPB if haematocrit is <18% (Hb 6.0 g/dL) (IC), consider them at 18–24% according to tissue oxygenation (IIbB), and do not transfuse above 24% when oxygen delivery and extraction are acceptable (III).", "39955230"),
+  ("Limit oxygenator arterial outlet temperature to 37 °C to avoid hyperthermia (IA). Consider normothermic CPB when oxygen delivery is adequate, to reduce neurocognitive dysfunction (IIaB), and alpha-stat management with moderate hypothermia (IIaB).", "39955230"),
+  ("Use a protamine-to-heparin ratio <1.0 (IB), check ACT regularly, treat antithrombin deficiency first with antithrombin concentrate (IB), and do not give prophylactic FFP on CPB (III B).", "39955230"),
+  ("Minimise priming volume and use autologous priming (IA); do not add mannitol to the prime routinely (III B); flush the circuit with CO2 before priming (IB).", "39955230"),
+  ("Consider methylene blue or terlipressin for refractory vasoplegia (IIaB) and NIRS-guided algorithms to detect cerebral hypoperfusion (IIaB). Polymethylpentene oxygenators are not recommended when volatile agents are given on CPB (III B).", "39955230"),
+ ]),
+ ("Heart failure, valve disease and pulmonary hypertension in noncardiac surgery", [
+  ("Acute heart failure after noncardiac surgery carries up to 44% mortality at 1 year. Prevention: monitor fluid status, avoid hypo- and hypertension, treat pain and anaemia, avoid electrolyte disturbances; use troponin and natriuretic peptides, with a low threshold for echocardiography.", "40838822"),
+  ("Aortic stenosis meta-analysis (2026): mortality 3.8% with any degree and 9.6% with severe stenosis; aortic stenosis raised mortality (RR 1.58), myocardial infarction (RR 1.79) and heart failure (RR 2.06).", "41388337"),
+  ("Neuraxial anaesthesia in aortic stenosis (61 studies, 3,228 patients, mostly spinal): hypotension needing vasopressors was the commonest complication, with no reported intraoperative cardiovascular collapse or death; it may not be contraindicated in carefully selected patients.", "37880038"),
+  ("After TAVI (300 patients), timing within 30 days, urgency and surgical risk did not raise the 30-day composite of death, stroke, MI or major bleeding (19.7%); prosthesis–patient mismatch (aHR 2.33) and paravalvular regurgitation (aHR 3.61) did.", "35797045"),
+  ("Pulmonary hypertension: 30-day mortality is 2–18% after elective and 15–50% after emergency noncardiac surgery, mostly from acute RV failure precipitated by tachycardia, hypotension, fluid shifts or a rise in pulmonary vascular resistance.", "33612249"),
+ ]),
+ ("Vascular surgery", [
+  ("GALA (3,526 patients): 30-day stroke, MI or death was 4.8% under general and 4.5% under local anaesthesia (RR 0.94); choose the technique individually with the surgeon and patient.", "19041130"),
+  ("Cochrane 2021 (16 RCTs, 4,839 patients): stroke 3.2% with local vs 3.5% with general anaesthesia, and stroke or death 3.5% vs 4.1%; the evidence supports either approach.", "34642940"),
+  ("ESVS 2024 AAA guideline: 160 recommendations, including permissive hypotension and aortic occlusion balloon for ruptured AAA, and early complications such as abdominal compartment syndrome and colonic ischaemia.", "38307694"),
+ ]),
+ ("Heart and lung transplantation", [
+  ("ISHLT guidelines for the care of heart transplant recipients (2023).", "37080658"),
+  ("DCD heart procurement uses a direct strategy or normothermic regional perfusion, with new cold-storage and ex vivo perfusion options; outcomes have steadily improved.", "38981770"),
+  ("ISHLT consensus on perioperative ECLS in lung transplantation (Delphi): 50 preoperative, 39 intraoperative and 22 postoperative recommendations.", "41105058 39453286 40455186"),
+  ("Grade 3 primary graft dysfunction occurred in 25.7% of 1,528 lung recipients, rose from 14.3% to 38.2% over the study, and increased 1-year mortality (OR 1.7); salvage ECMO for PGD was associated with higher mortality (OR 1.9), whereas bridging was not.", "36216694"),
+ ]),
 ])
 
-chap("neuro", "神經麻醉 Neuroanaesthesiology", "Postoperative delirium, neuromonitoring, brain death, CSF leak", [
+chap("neuro", "神經麻醉 Neuroanaesthesiology", "Postoperative delirium, brain death, CSF leak, awake craniotomy, aSAH, thrombectomy, spinal neuromonitoring", [
  ("Postoperative delirium (ESAIC update 2024)", [
   ("POD is defined by DSM-5 and should be screened with a validated tool at least daily for ≥3 days, starting in PACU or by postoperative day 1.", "37599617"),
   ("Anaesthetists control modifiable precipitants: depth of anaesthesia, analgesia and haemodynamic stability.", "37599617"),
@@ -114,6 +141,33 @@ chap("neuro", "神經麻醉 Neuroanaesthesiology", "Postoperative delirium, neur
  ("Spontaneous intracranial hypotension", [
   ("Consider SIH in any orthostatic headache; first-line imaging is contrast MRI of the brain and whole spine.", "37147116"),
   ("First-line treatment is a non-targeted epidural blood patch, performed as early as possible.", "37147116"),
+ ]),
+ ("Awake craniotomy", [
+  ("Awake craniotomy allows maximal resection of lesions in or near eloquent cortex; no anaesthetic approach has been shown superior, and in experienced hands failure occurs in fewer than 2% of cases.", "31107256"),
+  ("Meta-analysis (18 studies): monitored anaesthesia care had lower failure than asleep-awake-asleep (1% vs 4%, OR 0.28) and shorter surgery (mean difference −48.76 min), whereas asleep-awake-asleep had fewer intraoperative seizures (4% vs 10%).", "31972627"),
+  ("Dexmedetomidine-based MAC (22 studies, 2,137 patients): surgical outcomes, conversion to general anaesthesia and respiratory complications were similar, but intraoperative seizures were more frequent without dexmedetomidine (RR 4.26).", "39079421"),
+  ("Selection for MAC focuses on airway risk (respiratory depression and obstruction); analgesia comes mainly from scalp nerve blocks or infiltration, and transient temporal pain is common even with effective local anaesthesia.", "39923769"),
+ ]),
+ ("Aneurysmal subarachnoid haemorrhage", [
+  ("ESO/EANS/ESMINT 2026: case fatality is about 40%. Recommended: oral nimodipine, and coiling over clipping when both are equally suitable in patients in good clinical condition.", "42095754"),
+  ("Recommended against: routine antifibrinolytics before aneurysm treatment, and tirilazad, statins, magnesium sulphate or endothelin receptor antagonists. No evidence-based recommendation is possible for prophylactic antiplatelets, lumbar drainage, induced hypertension or endovascular vasospasm treatment.", "42095754"),
+  ("Expert consensus: treat in a neuro-ICU or high-care unit at a centre managing ≥70 aSAH patients per year (≥35 in remote areas), and treat the ruptured aneurysm within 24 h of ictus when the dedicated team is available.", "42095754"),
+  ("The AHA/ASA 2023 aSAH guideline replaces the 2012 version. The Neurocritical Care Society 2023 GRADE guideline made strong recommendations for five PICO questions and found insufficient evidence for six.", "37212182 | 37202712"),
+ ]),
+ ("Anaesthesia for endovascular thrombectomy", [
+  ("Updated meta-analysis (10 RCTs, 2025): general anaesthesia gave higher successful reperfusion than conscious sedation, with no difference in 90-day functional independence or mortality; it caused more hypotension and longer door-to-puncture time (moderate certainty).", "41923549"),
+  ("Posterior circulation stroke (8 studies, 1,777 patients): general anaesthesia was associated with lower odds of functional independence (OR 0.55) and higher mortality than conscious sedation (OR 1.83), with substantial heterogeneity.", "36156053"),
+  ("The 2026 AHA/ASA stroke guideline recommends against routine intensive post-reperfusion systolic blood pressure lowering and against intensive glucose control to 80–130 mg/dL.", "42809101"),
+ ]),
+ ("Spine surgery and neuromonitoring", [
+  ("AO Spine 2024: use intraoperative neurophysiological monitoring in high-risk spine surgery (strong, low-quality evidence), identify high-risk patients proactively, discuss them in a multidisciplinary team and follow an intraoperative protocol.", "38526921"),
+  T(["Modality", "Sensitivity", "Specificity"], [
+    ["SSEP", "67.5%", "96.8%"],
+    ["MEP", "90%", "95.6%"],
+    ["EMG", "48.3%", "92.9%"],
+    ["Multimodal", "91%", "93.8%"]],
+    "38526921", "Pooled accuracy of IONM for intraoperative spinal cord injury (AO Spine 2024 meta-analysis)"),
+  ("AAN and ACNS (2012): SSEPs and transcranial MEPs effectively predict paraparesis, paraplegia and quadriplegia in spinal surgery; combining modalities maximises sensitivity and specificity.", "32985340"),
  ]),
 ])
 
