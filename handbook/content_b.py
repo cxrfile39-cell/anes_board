@@ -144,3 +144,102 @@ chap("geri", "老年麻醉 Geriatric anaesthesiology", "Delirium prevention, fra
   ("GDHT may be considered in hip fracture surgery (weak evidence).", "40640043"),
  ]),
 ])
+
+chap("renal", "腎臟與電解質 Renal disease & electrolytes", "Perioperative AKI, contrast media, kidney transplantation, hyperkalaemia, hyponatraemia, renal replacement therapy", [
+ ("Perioperative AKI (ADQI/POQI)", [
+  ("ADQI/POQI 2021: define PO-AKI as KDIGO AKI occurring within 7 days of an operation; KDIGO criteria present after day 7, with injury starting within the first 7 days, is postoperative acute kidney disease (PO-AKD).", "33976395"),
+  ("Perform a risk-based kidney health assessment before and after surgery, with method and frequency set by clinical judgement (grade D, strong).", "33976395"),
+  ("Stop ACE inhibitors and ARBs for at least 24 h before surgery, depending on the drug, to reduce perioperative hypotension and PO-AKI (grade D, weak); consider restarting them within 48 h in haemodynamically stable patients without PO-AKI.", "33976395"),
+  ("Intraoperatively: avoid restrictive or zero-balance fluid regimens in major elective surgery, use goal-directed haemodynamic therapy in high-risk patients (grade B, strong), keep MAP >65 mmHg, and use balanced crystalloids rather than 0.9% saline (grade C, strong).", "33976395"),
+  ("Postoperatively: treat hyperglycaemia to a target glucose <180 mg/dL (<10 mmol/L) (grade C, strong), and individualise ERAS elements such as NSAIDs and fluid balance to baseline PO-AKI risk.", "33976395"),
+  ("After PO-AKI, check kidney function within 1 month of discharge; every patient should have at least one kidney health assessment once the acute phase of AKI or AKD is over.", "33976395"),
+  ("Cardiac surgery-associated AKI (POQI/ERAS Cardiac 2023): 13 recommendations (4 preoperative, 4 intraoperative, 5 postoperative). With no reliable treatment, the focus is presurgical kidney health, a cardiopulmonary bypass bundle, euvolaemia, EMR tools, point-of-care ultrasound and biomarkers, and goal-directed therapy that prioritises oxygen delivery over static physiological targets.", "37355415"),
+  ("Sepsis-associated AKI (ADQI 28, 2023): KDIGO AKI occurring within 7 days of sepsis onset by Sepsis-3 criteria.", "36823168"),
+ ]),
+ ("Contrast media (ACR/NKF consensus)", [
+  ("The AKI risk of intravenous iodinated contrast has been overstated, mainly because older studies lacked controls to separate contrast-induced AKI (caused by contrast) from contrast-associated AKI (coincident with it).", "31961246"),
+  ("Prophylactic intravenous normal saline is indicated for patients with AKI or eGFR <30 mL/min/1.73 m² not on maintenance dialysis; at eGFR 30–44 it may be considered in individual high-risk circumstances.", "31961246"),
+  ("Gadolinium: NSF risk from group II agents in advanced kidney disease is very low (zero events after 4931 administrations at eGFR <30). The harm of delaying or withholding group II/III agents may outweigh NSF risk, and starting or altering dialysis because of them is likely unnecessary.", "33170103"),
+ ]),
+ ("Kidney transplantation", [
+  ("ASA Committee on Transplant Anesthesia (2021): avoid starch solutions in kidney donors and recipients; no evidence supports routine albumin.", "33323765"),
+  ("Balanced crystalloids such as lactated Ringer's cause less acidosis and may cause less hyperkalaemia than 0.9% saline; central venous pressure is only weakly supported for assessing fluid status.", "33323765"),
+  ("Delayed graft function occurs in up to 40% of deceased donor kidney transplants and predicts poorer graft and overall survival. Candidate perioperative measures are glycaemic control, patient blood management, specific blood pressure targets, fluid and electrolyte management and intraoperative diuretics.", "42531797"),
+  ("Review (2024): delayed graft function can occur if MAP falls below 70 mmHg, and several studies recommend MAP 80–110 mmHg.", "38311350"),
+  ("Succinylcholine can be given when serum potassium is <5 mEq/L. Clearance of the sugammadex–rocuronium complex is reduced in ESRD, but sugammadex appears safe and effective in renal transplant recipients.", "38311350"),
+  ("Common practices: 250 mL of 20% mannitol before reperfusion and furosemide 3–5 mg/kg 10–15 min before clamp release, although evidence for both is limited; keep perioperative glucose at 140–180 mg/dL.", "38311350"),
+ ]),
+ ("Hyperkalaemia", [
+  T(["Step", "UK Kidney Association 2026"], [
+    ["Definition", "K+ ≥5.5 mmol/L; mild 5.5–5.9, moderate 6.0–6.4, severe ≥6.5; urgent 12-lead ECG if K+ ≥6.0"],
+    ["IV calcium (ECG changes)", "30 mL 10% calcium gluconate over 10 min, or 10 mL 10% calcium chloride over 5 min; chloride preferred in cardiac arrest or peri-arrest"],
+    ["Insulin–glucose", "10 units soluble insulin in 25 g glucose IV; recommended for K+ ≥6.5, suggested for 6.0–6.4"],
+    ["Preventing hypoglycaemia", "If pre-treatment glucose <7.0 mmol/L, follow with 10% glucose 50 mL/h for 5 h; check glucose at 0, 30, 60, 90, 120, 180, 240, 300 and 360 min"],
+    ["Salbutamol", "Nebulised 10–20 mg as adjuvant for severe hyperkalaemia; not as monotherapy"],
+    ["Other agents", "IV sodium bicarbonate not used routinely; SZC for K+ ≥6.5 and considered for 6.0–6.4; calcium resonium no longer routine"],
+    ["Monitoring", "Serum K+ at least 1, 2, 4, 6 and 24 h after treating moderate or severe hyperkalaemia"]],
+    "W_ukka", "Acute hyperkalaemia in adults"),
+  ("Emergency review (2026): IV calcium is primarily indicated with ECG changes or K+ ≥6.5 mmol/L; insulin–glucose carries a considerable risk of later hypoglycaemia, particularly in non-diabetic patients with low baseline glucose.", "41506858"),
+  ("Sodium polystyrene sulfonate is no longer recommended because of questionable efficacy and gastrointestinal adverse events; haemodialysis is the definitive option in refractory cases or end-stage renal disease.", "41506858"),
+  ("In a UK cohort of 1,284 emergency patients given insulin–dextrose, hypoglycaemia (<4 mmol/L) occurred within 6 h in 19.4%, and repeated doses raised the risk (OR 2.94).", "34625340"),
+  ("Hourly capillary glucose for up to 6 h after insulin, plus SZC for moderate hyperkalaemia, reduced iatrogenic hypoglycaemia by 73% in a renal centre.", "38871123"),
+ ]),
+ ("Hyponatraemia", [
+  ("European guideline (ESICM/ESE/ERBP 2014): hyponatraemia is serum sodium <135 mmol/L, the most common disorder of body fluid and electrolyte balance.", "24569125"),
+  ("Severe symptoms: European and US/Irish guidance both use bolus hypertonic saline to raise sodium by 5 mmol/L (European) or 4–6 mmol/L (US/Irish) within a few hours.", "37379081"),
+  ("Give 3% sodium chloride as a 100–150 mL intravenous bolus or continuous infusion with frequent biochemical monitoring; rapid intermittent bolus is preferred for symptomatic hyponatraemia.", "39009016"),
+  ("High risk of osmotic demyelination (sodium ≤105 mmol/L, alcohol use disorder, hypokalaemia, malnutrition, advanced liver disease): correct by no more than 8 mmol/L in any 24 h, with a minimum daily goal of 4–6 mmol/L. Without these risk factors, 8–12 mmol/L on day 1 is more than necessary but unlikely to harm if the 48-h rise stays ≤18 mmol/L.", "37379081"),
+  ("Prevent or reverse overcorrection by replacing urinary water losses or stopping them with desmopressin.", "37379081"),
+  ("Mild asymptomatic hyponatraemia: adequate solute intake and initial fluid restriction of 500 mL/day. Almost half of SIADH patients do not respond to fluid restriction; urea and tolvaptan are the most effective second-line therapies.", "39009016"),
+  ("Meta-analysis (43 studies, 2026): overcorrection of chronic hyponatraemia was associated with neurological complications (OR 4.23) but lower mortality (OR 0.67); certainty of evidence very low.", "41652262"),
+ ]),
+ ("Renal replacement therapy in the ICU (German–Austrian guideline 2026)", [
+  ("Start RRT immediately for life-threatening fluid, acid–base or electrolyte changes; otherwise use conservative measures with regular re-evaluation, and do not start RRT solely to enhance renal recovery.", "41535952"),
+  ("Continuous and intermittent RRT give similar survival; prefer continuous or prolonged modalities in haemodynamically unstable patients, and adapt RRT to maintain serum osmolality when intracranial pressure is raised.", "41535952"),
+  ("Regional citrate and systemic heparin anticoagulation give similar outcomes; prefer citrate when heparin is contraindicated or bleeding risk is high. Shock or liver failure is not an absolute contraindication to citrate if lactate and ionised and total calcium are monitored.", "41535952"),
+  ("Citrate accumulation causes high anion gap metabolic acidosis with a raised total/ionised calcium ratio; switch to no or heparin anticoagulation with bicarbonate buffer.", "41535952"),
+  ("CRRT dose 20–25 mL/kg/h, typically prescribed as 25–30 mL/kg/h to cover interruptions; high-volume haemofiltration is not recommended in sepsis.", "41535952"),
+  ("Urine output guides stopping RRT; a spontaneous urine output of 300–600 mL/day without diuretics may indicate readiness.", "41535952"),
+ ]),
+])
+
+chap("spec", "特殊情境 Special situations", "Electroconvulsive therapy, MRI safety, non-operating room anaesthesia, deceased organ donor management", [
+ ("Electroconvulsive therapy", [
+  ("ECT is performed under general anaesthesia with muscle relaxation to prevent injury from the tonic-clonic seizure; hypnotics ensure amnesia and unconsciousness during paralysis.", "34030803"),
+  ("All established hypnotics can be used, short-acting or reversible relaxants are preferred, and transient haemodynamic instability can occur; ECT can be inpatient or outpatient.", "32833079"),
+  ("No consensus on the optimal agents: ketamine showed an antidepressant effect but cardiovascular side effects and longer recovery; remifentanil did not affect seizure quality; dexmedetomidine pretreatment reduced the hyperdynamic response but prolonged recovery.", "29994943"),
+  ("BIS-guided anaesthesia or a delay between induction and stimulus improved seizure quality, presumably by avoiding high concentrations of anticonvulsant hypnotics.", "29994943"),
+  ("Network meta-analysis (33 RCTs, 1898 patients): no anaesthetic can be specifically recommended; ketamine ranked first for response and remission but with more adverse events, and no agent was better for cognition.", "38271762"),
+  ("Lower methohexital (median 0.82 vs 0.87 mg/kg) and succinylcholine (0.33 vs 0.53 mg/kg) doses were associated with more insufficient initial sedation and postictal agitation, with similar response and cognitive outcomes.", "40014343"),
+  ("According to the American Psychiatric Association, ECT has no absolute contraindications, although some conditions carry relatively high risk.", "31130568"),
+ ]),
+ ("MRI safety", [
+  ("ASA practice advisory on anaesthetic care for magnetic resonance imaging: updated report, Anesthesiology 2015.", "25383571"),
+  ("ACR zones: Zone I public areas, Zone II screening, Zone III restricted control room, Zone IV magnet room (highest risk). Staff working in Zones III and IV need MR safety training and screening.", "38021512"),
+  ("Devices are labelled MR Safe, MR Conditional or MR Unsafe (ASTM F2503); ferromagnetic objects become projectiles, and ferromagnetic detectors help screening.", "38021512"),
+  ("Thermal burns account for more than 70% of MRI complications, so patients should change into MR-safe clothing. FDA limits whole-body SAR to 4.0 W/kg with normal thermoregulation and 1.5 W/kg in all other cases.", "38021512"),
+  ("Paediatric MRI: propofol infusion with or without dexmedetomidine appears ideal (spontaneous breathing, fast turnover), and intranasal dexmedetomidine is the most effective non-intravenous option.", "36994750"),
+ ]),
+ ("Non-operating room anaesthesia (NORA)", [
+  ("NORA has higher morbidity and mortality than OR cases, with a higher proportion of death claims and complications from inadequate oxygenation, and adverse events more often preventable.", "34452733"),
+  ("Recurring systems problems: insufficient lighting, noise, cramped workspace, restricted patient access, old or unfamiliar equipment, unfamiliar teams and limited preoperative evaluation.", "34452733"),
+  ("ASA statement (amended 2023): reliable oxygen with a backup of at least a full E cylinder, suction, scavenging where volatile agents are used, enough outlets (isolated power or ground-fault interrupters in wet locations), adequate lighting with battery backup and enough space.", "W_asanora"),
+  ("Each location also needs a self-inflating bag able to deliver at least 90% oxygen, an emergency cart with defibrillator, capnography per ASA basic monitoring standards, and postanaesthesia care to ASA standards.", "W_asanora"),
+  ("APSF 2022 Stoelting Conference consensus: 42 recommendations in 7 domains (facility; equipment, medications and supplies; staff and teamwork; preprocedural; intraprocedural; postprocedural; continuous quality improvement).", "37224074 W_apsfnora"),
+  ("These include immediately available succinylcholine or equivalent, lipid emulsion where local anaesthetic is used beyond skin infiltration, MRI-safe equipment, visible crisis manuals, at least two staff with ACLS/BLS/PALS certification, and periodic emergency simulations.", "W_apsfnora"),
+ ]),
+ ("Deceased organ donor management", [
+  ("SCCM/ACCP/AOPO 2015 consensus on managing the potential organ donor covers 13 areas (death determination, DCD, authorisation, haemodynamics, hormone replacement and organ-specific care); it is ungraded because the evidence is mostly observational.", "25978154"),
+  T(["Target", "SCCM/ACCP/AOPO 2015", "JHLT 2020", "Canada 2020"], [
+    ["Blood pressure", "MAP >60 mmHg", "MAP >60 mmHg; CVP 6–10 mmHg", "MAP >65 mmHg"],
+    ["Urine output", ">1 mL/kg/h", "0.5–2.5 mL/kg/h", "—"],
+    ["Ventilation", "Low-stretch strategy, recruit atelectasis", "Vt 6–8 mL/kg IBW, PEEP 8–10 cmH2O", "Vt 6–8 mL/kg IBW, PEEP 8 cmH2O"],
+    ["Serum sodium", "130–150 mEq/L", "135–150 mEq/L", "135–155 mEq/L"]],
+    "41583417", "Brain-dead donor targets compared in a 2026 review"),
+  ("A multicentre RCT of 838 vasopressor-dependent brain-dead donors found levothyroxine did not increase hearts transplanted and caused more severe hypertension and tachycardia.", "41583417"),
+  ("Low-dose hydrocortisone (300 mg IV, then 100 mg every 8 h) was non-inferior to methylprednisolone 15 mg/kg for donor haemodynamics and organ yield, with lower insulin requirements.", "41583417"),
+  ("Controlled hypothermia (34–35 °C) from brain death declaration reduced delayed kidney graft function in a 370-donor RCT, without changing recovery of other organs.", "41583417"),
+  ("Vasopressin is not clearly superior to norepinephrine but is catecholamine-sparing when combined with it.", "41583417"),
+  ("Haemodynamic instability and elevated serum sodium in brain-dead donors are linked to poorer liver transplant outcomes.", "40523021"),
+ ]),
+])

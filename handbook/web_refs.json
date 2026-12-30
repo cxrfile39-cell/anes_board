@@ -13,5 +13,20 @@
   "t": "ASRA updates guidelines on regional anesthesia with anticoagulants (news report)",
   "s": "Anesthesiology News",
   "u": "https://www.anesthesiologynews.com/PrintArticle/76379"
+ },
+ "W_ukka": {
+  "t": "Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (updated July 2026)",
+  "s": "UK Kidney Association, 2026-07",
+  "u": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf"
+ },
+ "W_asanora": {
+  "t": "Statement on Nonoperating Room Anesthesia Services",
+  "s": "American Society of Anesthesiologists, last amended 2023-10",
+  "u": "https://www.asahq.org/standards-and-practice-parameters/statement-on-nonoperating-room-anesthesia-services"
+ },
+ "W_apsfnora": {
+  "t": "Consensus Recommendations for the Safe Conduct of Nonoperating Room Anesthesia (2022 Stoelting Conference) — APSF Newsletter reprint",
+  "s": "APSF Newsletter 2023;38(3)",
+  "u": "https://www.apsf.org/article/consensus-recommendations-for-the-safe-conduct-of-nonoperating-room-anesthesia/"
  }
 }
