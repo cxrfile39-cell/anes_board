@@ -41,6 +41,19 @@ chap("pain", "疼痛醫學 Pain medicine", "Interventional pain, antithrombotics
   ("PACC (2025) gives evidence- and consensus-based recommendations for intrathecal drug delivery in cancer pain.", "39297833"),
   ("Pregnant patients with opioid use disorder: SOAP/SMFM/ASRA framework for labour and post-delivery analgesia alongside buprenorphine or methadone management.", "39504271"),
  ]),
+ ("Opioid prescribing after surgery", [
+  ("CDC 2022 covers outpatients aged ≥18 years with acute (<1 month), subacute (1–3 months) and chronic (>3 months) pain, but not sickle cell disease, cancer pain or palliative and end-of-life care. Its recommendations should not be applied as inflexible standards of care.", "36327391"),
+  ("CDC 2022: nonopioid therapies are at least as effective as opioids for many common types of acute pain. When opioids are started, prescribe immediate-release rather than extended-release/long-acting opioids at the lowest effective dosage, and for acute pain no greater quantity than needed for the expected duration of pain severe enough to require opioids. Evaluate the risk of opioid-related harms and offer naloxone; pause and reassess before increasing total dosage to ≥50 MME/day.", "36327391"),
+  ("Expert panel consensus for 20 common procedures (opioid-naïve adults, tablets as oxycodone 5 mg equivalents): the minimum recommended was 0 tablets for every procedure and the maximum varied by procedure (median 12.5 tablets). Ibuprofen was recommended for all patients unless contraindicated.", "30118896"),
+  ("POQI-4: persistent postoperative opioid use occurs in 2–6% of opioid-naïve patients but in >30% of patients using opioids before surgery. Reported risk factors are preoperative opioid use, depression, factors associated with substance use disorder, preoperative pain and tobacco use.", "30897590"),
+  ("Applying 29 published definitions of persistent postoperative opioid use to 162,830 opioid-naïve surgical patients gave incidences from 0.01% to 14.7% (median 0.7%), a more than 100-fold variation, and every definition had low sensitivity for opioid-related adverse events.", "32243330"),
+ ]),
+ ("Chronic postsurgical pain", [
+  ("ICD-11 (IASP): chronic postsurgical or posttraumatic pain develops or increases in intensity after a surgical procedure or tissue injury and persists beyond the healing process, i.e. at least 3 months after the surgery or trauma.", "30586070"),
+  ("Persistent pain follows acute postoperative pain in 10–50% of patients after common operations such as groin hernia repair, breast and thoracic surgery, leg amputation and coronary artery bypass surgery, and is severe in about 2–10%. Iatrogenic neuropathic pain is probably the most important cause, and acute postoperative pain intensity correlates with the risk of persistent pain.", "16698416"),
+  ("European prospective survey (2,494 patients followed for 6 months): CPSP incidence was 10.5% overall (sternotomy 6.9%, breast surgery 7.4%, total knee arthroplasty 12.9%, endometriosis surgery 16.2%), neuropathic characteristics were frequent, and no overarching risk factors were identified.", "38414426"),
+  ("Meta-analysis of 158 RCTs (18,794 patients): regional anaesthesia reduced CPSP compared with no block (RR 0.73) for up to 12 months, including after mastectomy, thoracotomy, VATS and knee arthroplasty, without a significant difference in opioid use (low certainty). Network meta-analysis suggested neuraxial techniques reduced CPSP more than peripheral techniques after thoracotomy and VATS.", "42425794"),
+ ]),
 ])
 
 chap("icu", "重症醫學 Critical care medicine", "Shock and fluids, ARDS and respiratory support, sedation, resuscitation", [
@@ -105,6 +118,12 @@ chap("amb", "門診麻醉 Ambulatory anaesthesiology", "Day surgery, sedation ou
   ("Liberal clear-liquid intake protocols (<2 h) may be adopted at institutional level.", "41657234"),
   ("Continue GLP-1 RA before elective procedures and individualise aspiration-risk mitigation.", "39781571"),
  ]),
+ ("Discharge criteria", [
+  ("PADSS scored every 30 min until ≥9 (500 ambulatory patients): 82% were discharged by 2 h and 95.6% by 3 h after surgery; once home-readiness criteria were met, most delays were non-medical, such as no immediate escort, or due to recurrent pain.", "7726431"),
+  ("The Aldrete score is often used for phase 1 recovery (leaving the PACU) and Chung's score for phase 2 until leaving hospital; there is no uniform standard tool for discharge after outpatient anaesthesia.", "36670045"),
+  ("Discharge scoring systems may guide discharge after ambulatory surgery. Patients at low risk of urinary retention can be discharged without voiding, and patients should not drive until at least 24 h postoperatively.", "16960263"),
+  ("After short-acting spinal or epidural anaesthesia in low-risk patients (age <70, no hernia, rectal or urological surgery, no voiding difficulty), discharge without voiding was safe when bladder ultrasound showed <400 mL. The accelerated pathway shortened discharge by 22 min, and no patient returned with urinary problems.", "12151918"),
+ ]),
 ])
 
 chap("trauma", "創傷麻醉 Trauma anaesthesiology", "Major haemorrhage, coagulopathy, prehospital care", [
@@ -142,6 +161,12 @@ chap("geri", "老年麻醉 Geriatric anaesthesiology", "Delirium prevention, fra
  ("Hip and knee surgery", [
   ("Peripheral nerve blocks for hip and knee arthroplasty are associated with less postoperative cognitive dysfunction.", "34433647"),
   ("GDHT may be considered in hip fracture surgery (weak evidence).", "40640043"),
+ ]),
+ ("Frailty assessment tools", [
+  ("Fried phenotype: frailty is present with ≥3 of unintentional weight loss (10 lb in the past year), self-reported exhaustion, weak grip strength, slow walking speed and low physical activity; one or two criteria indicate an intermediate stage at higher risk of becoming frail.", "11253156"),
+  ("Clinical Frailty Scale (original 7-point version): highly correlated with the Frailty Index (r = 0.80); each 1-category increment raised the medium-term risk of death by 21.2% and of entry into an institution by 23.9%.", "16129869"),
+  ("Preoperative frailty instruments (70 studies, 35 instruments): the Clinical Frailty Scale was most strongly associated with mortality (OR 4.89) and non-favourable discharge (OR 6.31) and had the best reported feasibility; the Edmonton Frail Scale was most associated with complications (OR 2.93) and the Fried phenotype with delirium (OR 3.79).", "32243326"),
+  ("Non-cardiac surgery (56 studies, over 1.1 million patients): frailty increased 30-day mortality (RR 3.71), 30-day complications (RR 2.39), 1-year mortality (RR 3.40), postoperative delirium (RR 2.13) and institutionalisation (RR 2.30).", "33014537"),
  ]),
 ])
 
@@ -374,5 +399,57 @@ chap("basic", "基礎科學 Basic science", "Inhaled and intravenous anaesthetic
   ("WAO 2020: intramuscular adrenaline 0.01 mg/kg (maximum 0.5 mg) into the anterolateral thigh is first-line, repeated every 5–15 min if symptoms are refractory; bolus IV adrenaline can cause potentially fatal arrhythmias. Routine glucocorticoids are increasingly controversial because they may not help acutely; glucagon may be used when the response to adrenaline is poor, particularly with beta-blockers. About half of biphasic reactions occur within 6–12 h.", "33204386"),
   ("EAACI 2021 suggests identifying anaphylaxis by clinical criteria with blood sampling for later tryptase measurement, and recommends prompt intramuscular adrenaline as first-line treatment.", "34343358"),
   ("Paired tryptase: sample acute tryptase 30 min to 2 h after symptom onset and baseline before the event or ≥24 h after resolution; an acute level >2 + 1.2 × baseline supports mast cell activation.", "33746087"),
+ ]),
+])
+
+chap("surg", "外科次領域與燒傷 Surgical subspecialties & burns", "ENT shared airway and laser fire, laparoscopic pneumoperitoneum, ophthalmic blocks, orthopaedics (BCIS, fat embolism), plastic and free flap surgery, burns", [
+ ("ENT: shared airway, laser and airway fire", [
+  ("Otolaryngology surgical fires (systematic review, 87 cases): 36% occurred during tracheostomy, 25% during endoscopic laryngotracheal procedures and 24% under monitored anaesthesia care or local anaesthesia. Oxygen alone was the oxidiser in 78%, and FiO2 was >30% in 97% of fires during general anaesthesia without nitrous oxide; laser-safe tubes were used in only 12% of endoscopic laryngotracheal cases with tube descriptions. Acute complications occurred in 86% of patients.", "29359618"),
+  ("Laser laryngeal surgery model (Laser-Shield II tube, saline-filled cuff covered by wet pledgets): a CO2 laser cuff strike caused an immediate sustained flame at FiO2 100%, a near-immediate sustained flame at 40%, a small non-sustained flame at 29% and no fire in room air. Laser-safe tubes are not fireproof; place the cuff distally away from laser strikes and use the minimum supplemental oxygen.", "25344591"),
+  ("KTP laser ex vivo model: each 10% increase in oxygen concentration above 60% raised the risk of flame 2.3-fold; continuous mode at 2.6 W raised it 72.8-fold, adipose tissue 7.3-fold compared with muscle, and charred tissue 92.8-fold. Flame occurred without a preceding spark 93.6% of the time.", "35017619"),
+  ("Cadaver study without a tracheal tube: CO2 and KTP lasers applied for 30 s with high-flow nasal oxygen at 70 L/min and FiO2 100% produced char but no spark or airway fire.", "39243216"),
+  ("Laryngeal surgery meta-analysis (43 studies, 8,064 patients): compared with conventional ventilation via tracheal tube, HFNC (THRIVE) shortened surgery but increased desaturations, rescue interventions and peak end-tidal CO2 (moderate certainty); the safety of jet ventilation was comparable to HFNC.", "37284366"),
+  ("Tubeless anaesthesia with high-flow nasal oxygen (up to 70 L/min) can give an uninterrupted surgical field in selected laryngeal surgery, with backup plans including tracheal intubation and high-frequency jet ventilation.", "37183280"),
+ ]),
+ ("Laparoscopic pneumoperitoneum", [
+  ("Laparoscopic cholecystectomy (44 RCTs): low- vs standard-pressure pneumoperitoneum did not change length of stay, conversion or complication rates but reduced postoperative pain and analgesic consumption; evidence quality was high for overall complications, shoulder pain and overall postoperative pain.", "35437642"),
+  ("PROSPECT 2024 (laparoscopic cholecystectomy): paracetamol with an NSAID or COX-2 inhibitor, intraoperative IV dexamethasone, and port-site infiltration or intraperitoneal local anaesthetic, with opioids for rescue; low-pressure pneumoperitoneum and active aspiration of the pneumoperitoneum are recommended surgical aspects. ESP or TAP block is a second-line option for patients at heightened risk of pain; gabapentinoids, IV lidocaine, ketamine and dexmedetomidine improved pain scores but are not recommended because of side effects.", "39129451"),
+  ("Pneumoperitoneum above 10 mmHg decreases renal blood flow, causing renal dysfunction and temporary oliguria, through raised intra-abdominal pressure plus CO2 absorption, neuroendocrine effects and oxidative stress.", "38664893"),
+  ("Venous CO2 embolism during laparoscopic cholecystectomy carries a mortality of around 28%; severity depends on the amount of gas, rate of accumulation and ability to clear the bubbles. Suggested precautions include correct needle positioning, low insufflation pressure and speed, screening for hypovolaemia and Trendelenburg positioning.", "30352722"),
+  ("Robotic prostatectomy in 45° steep Trendelenburg with capnoperitoneum (51 patients): mean intraocular pressure rose from 19.9 mmHg awake to 33.9 mmHg, correlating with peak inspiratory pressure and MAP, and optic nerve sheath diameter stayed above 6.0 mm; visual function was not significantly impaired postoperatively.", "28284189"),
+ ]),
+ ("Ophthalmic regional anaesthesia", [
+  ("Cochrane 2015 (7 RCTs, 742 eyes): topical anaesthesia increased intraoperative pain compared with sub-Tenon's (by 1.1 on a 0–10 scale) but slightly reduced pain at 24 h, differences probably too small to be clinically relevant; surgeon and patient satisfaction were lower with topical. Both are accepted and safe for cataract surgery.", "26308931"),
+  ("Needle blocks carry a low but real risk of complications, mainly from needle misplacement, and myopic staphyloma is the main patient risk factor for globe perforation. Retrobulbar block has been progressively replaced by peribulbar, sub-Tenon's or topical anaesthesia; low-volume sub-Tenon's block appears the technique of choice when deep anaesthesia is required, and hyaluronidase is the most useful adjuvant.", "20030430"),
+  ("Ultrasound-guided eye blocks show needle position and local anaesthetic spread in real time and may eliminate the hazard of globe perforation by identifying abnormal anatomy such as staphyloma. Suture-free vitrectomy ports may cause venous air embolism during air/fluid exchange.", "26316814"),
+  ("Oculocardiac reflex: profound bradycardia can occur in almost 10% of strabismus surgery cases without anticholinergic prevention. Rapid-acting opioids and dexmedetomidine augment the reflex, whereas older age, less muscle tension, deeper inhaled anaesthesia, hypocarbia, anticholinergics and orbital block reduce it.", "34194223"),
+ ]),
+ ("Orthopaedics: bone cement implantation syndrome and fat embolism", [
+  T(["Grade", "Definition", "Incidence"], [
+   ["1", "SaO2 <94% or >20% fall in systolic BP", "~20%"],
+   ["2", "SaO2 <88%, >40% fall in systolic BP, or loss of consciousness", "~3%"],
+   ["3", "Cardiopulmonary resuscitation required", "~1%"],
+  ], "25866041", "Adverse cardiovascular events with cemented hip fracture arthroplasty (AAGBI/BOA/BGS 2015)"),
+  ("AAGBI/BOA/BGS 2015: high-risk features are increasing age, significant cardiopulmonary disease, diuretics and male sex. The surgeon should tell the anaesthetist before cementing, wash and dry the femoral canal, insert cement retrograde with a gun, suction catheter and intramedullary plug, and avoid vigorous pressurisation in at-risk patients. The anaesthetist should ensure adequate resuscitation, use an arterial line or non-invasive BP on stat mode around cementing, aim for systolic BP within 20% of the pre-induction value and prepare vasopressors; a sudden fall in end-tidal CO2 may indicate right heart failure or a catastrophic fall in cardiac output.", "25866041"),
+  ("Scoping review (85 studies): BCIS incidence was 15.4–46.7% in cemented hip, 27.5–70.7% in cemented knee, 16.2% in shoulder and 0.0–21.8% in uncemented hip arthroplasty. Risk factors were advanced age, ASA physical status 3–4 and primary lung cancer or lung metastasis; occurrence does not depend on cement, but severity seems related to the fixation method.", "40634186"),
+  ("French survey: cementing accidents were 6-fold more frequent in traumatology than in scheduled surgery (0.71% vs 0.12%), with 10-fold higher mortality (0.17% vs 0.017%). In high-risk trauma patients, non-cemented femoral implants or a first-generation cementing technique should be preferred.", "34763075"),
+  ("Fat embolism syndrome occurs mostly after orthopaedic trauma; there is no single diagnostic test, and the Gurd and Wilson criteria are most often used but are not clinically validated. Treatment is supportive; corticosteroids and heparin have been tried, but no validated treatment exists.", "33880141"),
+ ]),
+ ("Plastic and reconstructive surgery", [
+  ("Tumescent lidocaine (≤1 g/L with epinephrine ≤1 mg/L): in 41 infiltrations at 19.2–52 mg/kg, all serum lidocaine concentrations stayed <6 μg/mL over 24 h. Because absorption is delayed, preliminary estimated maximum safe doses are 28 mg/kg without liposuction and 45 mg/kg with liposuction.", "26895001"),
+  ("Head and neck free flaps (10 studies): vasopressors, mostly phenylephrine and ephedrine, used in 53–85% of cases, were not associated with flap failure, pedicle thrombosis or other flap complications.", "32982724"),
+  ("ERAS Society head and neck free flap recommendations (17 topics) include preoperative carbohydrate treatment, avoiding preoperative fasting, pharmacological thromboprophylaxis, corticosteroid and antiemetic, short-acting anxiolytics, goal-directed fluids, opioid-sparing multimodal analgesia, frequent flap monitoring and early mobilisation.", "27737447"),
+  ("ERAS Society breast reconstruction recommendations (18 items) support opioid-sparing medications, minimal preoperative fasting and early feeding, anaesthetic techniques that reduce PONV and pain, prevention of intraoperative hypothermia and early mobilisation.", "28445352"),
+ ]),
+ ("Burns", [
+  ("Burn shock: cardiac output is depressed for 24–36 h, and generalised oedema occurs once burns exceed 25–30% TBSA. A hypermetabolic, hyperdynamic phase develops over 48–72 h, with cardiac output often >2–3 times normal, tachycardia and low systemic vascular resistance.", "25485468"),
+  ("American Burn Association 2024 (adults with ≥20% TBSA, first 48 h): start resuscitation at 2 mL/kg/%TBSA to reduce fluid volumes, consider human albumin especially in larger burns, and selectively monitor intra-abdominal and intraocular pressure. No recommendation could be made on high-dose vitamin C, FFP, early CRRT or vasopressors.", "38051821"),
+  ("Resuscitation formulae are only a guide (Parkland: lactated Ringer's 4 mL/kg/%TBSA over 24 h); titrate fluids to a urine output of 0.5–1 mL/kg/h. Myoglobinuria needs crystalloid loading to a urine output of 2 mL/kg/h.", "25485468"),
+  ("Airway oedema may develop over hours, especially with massive fluid resuscitation, so early intubation is safer when indicated; ketamine sedation maintains pharyngeal tone for fibreoptic intubation. Carboxyhaemoglobin >15% is toxic and >50% lethal; its half-life of 4 h on room air falls to 40–60 min on 100% oxygen.", "25485468"),
+  ("Avoid unnecessary intubation; nasolaryngoscopy can guide airway decisions. Suspect carbon monoxide and cyanide poisoning in all burn patients exposed to enclosed fire, treating carbon monoxide with FiO2 100% and cyanide with hydroxocobalamin.", "33060384"),
+  ("Avoid succinylcholine in patients 48 h after burn injury: extrajunctional acetylcholine receptors release potassium on depolarisation and can cause hyperkalaemic cardiac arrest, with parallel resistance to non-depolarising relaxants. Rocuronium 1.2–1.5 mg/kg is recommended for rapid-sequence induction, yet onset at 1.5 mg/kg approximates 90 s compared with <60 s at 0.9 mg/kg in unburned patients.", "25485468"),
+  ("Acetylcholine receptors up-regulate and spread across the muscle membrane, with two new isoforms, after denervation, immobilisation, infection, direct muscle trauma, inflammation and burn injury; their depolarisation by succinylcholine causes potassium efflux and hyperkalaemia.", "16394702"),
+  ("Burned patients are prone to and intolerant of hypothermia; theatre temperature is commonly kept at 27–38 °C depending on age and burn severity, with warming blankets, radiant warmers and blood/fluid warmers. Basal and procedural burn pain requires higher than normal opioid and sedative doses.", "25485468"),
+  ("Tranexamic acid in burn surgery (8 studies): reduced total blood loss, blood loss per area treated and the number transfused intraoperatively (risk difference −0.16), with no difference in VTE or mortality. A quality-assessed review (5 studies, 303 patients) found moderate evidence for less blood loss per excised area and less red cell transfusion, but pooled overall blood loss from two RCTs was not significantly reduced.", "37268542 | 38438978"),
  ]),
 ])
