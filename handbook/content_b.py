@@ -243,3 +243,49 @@ chap("spec", "特殊情境 Special situations", "Electroconvulsive therapy, MRI 
   ("Haemodynamic instability and elevated serum sodium in brain-dead donors are linked to poorer liver transplant outcomes.", "40523021"),
  ]),
 ])
+
+chap("comorb", "內分泌、神經肌肉疾病與 OSA Endocrine, neuromuscular disease & OSA", "Perioperative steroids, thyroid, phaeochromocytoma, diabetes insipidus, myasthenia gravis, muscular dystrophy, ALS, obstructive sleep apnoea", [
+ ("Adrenal insufficiency and perioperative glucocorticoids", [
+  ("Association of Anaesthetists/RCP/Society for Endocrinology 2020: patients on replacement for primary or secondary adrenal insufficiency are at significant risk of adrenal crisis and must receive perioperative stress doses of hydrocortisone.", "32017012"),
+  ("Prednisolone ≥5 mg/day in adults (or ≥10–15 mg/m² hydrocortisone equivalent in children) for 1 month or more, by oral, inhaled, intranasal, intra-articular or topical routes, may suppress the HPA axis; stress dosing is given in addition to usual steroid treatment.", "32017012"),
+  ("ESE/Endocrine Society 2024: patients with current or recent glucocorticoid use who have not been tested for adrenal insufficiency should receive stress-dose cover, given parenterally for procedures under general or regional anaesthesia, moderate to major stress, prolonged inability to take oral intake, or haemodynamic instability.", "38724043"),
+  ("Surgery under general or regional anaesthesia: hydrocortisone 100 mg IV at induction, then 200 mg over 24 h by continuous infusion (or 50 mg IV every 6 h). Afterwards give increased oral doses for 48 h (hydrocortisone 40 mg/day, prednisone 10 mg/day or dexamethasone 1 mg/day), then return to the usual dose; continue the infusion while nil by mouth.", "38724043"),
+  ("Minor procedures under local anaesthesia: oral hydrocortisone 40 mg/day in three divided doses (20 mg 1 h before, 10 mg 6 h after and 10 mg after a further 6 h), or prednisone 10 mg 1 h before.", "38724043"),
+  ("Suspect adrenal crisis in any patient with current or recent glucocorticoid use who develops haemodynamic instability, vomiting or diarrhoea, whatever the glucocorticoid type, route or dose; treat with parenteral glucocorticoids and fluid resuscitation. Fludrocortisone is not recommended in glucocorticoid-induced adrenal insufficiency.", "38724043"),
+  ("UK national audit (PREdS, 2024): of 219 patients on ≥5 mg prednisolone equivalent, only 9% received perioperative supplementation that fully complied with the 2020 guideline and 14% received none.", "39096191"),
+ ]),
+ ("Thyroid disease", [
+  ("Systematic review (26 studies, all thyroidectomy): thyroid storm occurred in every preoperative treatment group, with incidences of 0–14%. Evidence quality is insufficient, but because storm is serious and high-risk patients cannot be identified, preoperative treatment of hyperthyroidism remains warranted.", "34389171"),
+  ("ATA 2016 hyperthyroidism guideline: 124 GRADE-rated recommendations, including a new approach to preparing patients for thyroid surgery.", "27521067"),
+ ]),
+ ("Phaeochromocytoma and paraganglioma", [
+  ("Endocrine Society 2014: all patients with functional PPGL should receive preoperative blockade, with a high-sodium diet and fluid intake to prevent postoperative hypotension; minimally invasive adrenalectomy for most phaeochromocytomas and open resection for most paragangliomas.", "24893135"),
+  ("PRESCRIPT RCT (134 patients): phenoxybenzamine or doxazosin, titrated to blood pressure from 2–3 weeks before surgery, gave similar intraoperative time outside the target range (SBP >160 mmHg or MAP <60 mmHg: 11.1% vs 12.2%). Phenoxybenzamine gave a lower haemodynamic instability score, and 30-day cardiovascular complications were similar (8.8% vs 6.9%).", "31714582"),
+  ("The PRESCRIPT protocol added extended-release nifedipine if blood pressure targets were not met, metoprolol if heart rate targets (<80/min supine, <100/min upright) were not met, and a diet with at least 15 g sodium chloride per day.", "31714582"),
+ ]),
+ ("Diabetes insipidus after pituitary surgery", [
+  ("Central diabetes insipidus is a common, usually transient, complication of pituitary surgery (reported incidence 0–90%), with large dilute urine volumes and rising serum osmolality. Large tumours, gross total resection and intraoperative CSF leak raise the risk.", "34522399"),
+  ("Exclude other causes of postoperative polyuria to avoid unnecessary treatment and iatrogenic hyponatraemia, and monitor closely to judge whether diabetes insipidus is transient or permanent.", "34522399"),
+  ("Hyponatraemia is the most frequent sodium disturbance after pituitary surgery; cerebral salt wasting is rare.", "31471059"),
+ ]),
+ ("Myasthenia gravis", [
+  ("Recommendations: reverse non-depolarising block with sugammadex, extubate only with sufficient spontaneous breathing and no residual curarisation, limit opioids and sedatives, avoid routine ICU admission and consider peripheral nerve blocks.", "33218385"),
+  ("Thymectomy: optimise neuromuscular function, identify predictors of postoperative ventilation, prefer minimally invasive surgery and regional analgesia, and avoid or carefully dose neuromuscular blockers; treat postoperative myasthenic crisis with plasma exchange or IVIG plus ventilatory support.", "30219643"),
+  ("Scoping review of adult neuromuscular disorders: preanaesthetic neuromuscular monitoring allows precise NMBA dosing in myasthenia gravis, and sugammadex was associated with fewer postoperative myasthenic crises.", "35322378"),
+ ]),
+ ("Muscular dystrophy and ALS", [
+  ("Muscular dystrophy is more closely associated with rhabdomyolysis than with malignant hyperthermia. Succinylcholine and volatile anaesthetics are generally contraindicated because of rhabdomyolysis and hyperkalaemia with risk of ventricular fibrillation and cardiac arrest; non-depolarising blockers are safe but prolonged.", "39503119"),
+  ("Assess baseline cardiac and pulmonary function before anaesthesia in muscular dystrophy.", "39503119"),
+  ("In neuromuscular disorders, sugammadex is presented as a safer alternative to neostigmine, reducing prolonged paralysis and respiratory failure.", "39618072"),
+  ("ALS case series (78 patients, 89 procedures, mostly gastrostomy under monitored anaesthesia care): prolonged postoperative intubation followed preexisting respiratory muscle weakness, but minor procedures with minimal sedation were performed safely as day cases.", "30656405"),
+ ]),
+ ("Obstructive sleep apnoea", [
+  ("SASM 2016: patients with diagnosed OSA are at increased perioperative risk (strong), and adults at risk should be identified before surgery using tools such as STOP-Bang, P-SAP, Berlin or the ASA checklist (strong).", "27442772"),
+  ("There is insufficient evidence to cancel or delay surgery for sleep studies in patients at high risk of OSA unless there is significant or uncontrolled systemic disease; untreated or suspected OSA with optimised comorbidities may proceed if postoperative risk-mitigation strategies are used.", "27442772"),
+  ("Patients on PAP therapy should continue wearing it in hospital before and after surgery (strong); facilities should provide PAP equipment or patients should bring their own.", "27442772"),
+  ("SASM 2018 intraoperative guideline: treat known or suspected OSA as an independent risk factor for difficult intubation and mask ventilation; patients may be at increased risk from residual neuromuscular block, opioids, propofol sedation and IV benzodiazepines.", "29944522"),
+  ("No reversal agent is preferred for reducing respiratory complications in OSA, and regional anaesthesia is preferable to general anaesthesia when applicable.", "29944522"),
+  ("Bariatric surgery consensus (2017): OSA is present in 35–94% of bariatric patients; use CPAP for moderate and severe OSA, monitor continuously with pulse oximetry in the early postoperative period, and minimise sedatives and opioids.", "28666588"),
+  ("Ambulatory surgery: stratify risk with STOP-Bang, prefer regional anaesthesia, monitor neuromuscular block carefully, and use continuous postoperative monitoring to prevent opioid-induced respiratory depression.", "39476386"),
+ ]),
+])

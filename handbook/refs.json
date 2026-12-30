@@ -1048,5 +1048,138 @@
   "doi": "10.1136/rapm-2024-105697",
   "pmc": "PMC11804871",
   "lv": "摘要"
+ },
+ "32017012": {
+  "t": "Guidelines for the management of glucocorticoids during the peri-operative period for patients with adrenal insufficiency: Guidelines from the Association of Anaesthetists, the Royal College of Physicians and the Society for Endocrinology UK",
+  "s": "Woodcock et al. Anaesthesia 2020;75:654-663",
+  "doi": "10.1111/anae.14963",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "38724043": {
+  "t": "European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency",
+  "s": "Beuschlein et al. J Clin Endocrinol Metab 2024;109:1657-1683",
+  "doi": "10.1210/clinem/dgae250",
+  "pmc": "PMC11180513",
+  "lv": "全文"
+ },
+ "39096191": {
+  "t": "Peri-operative Replacement of Exogenous Steroids (PREdS): a national audit of current peri-operative prescribing for patients taking therapeutic steroids",
+  "s": "Barker et al. Anaesthesia 2024;79:1042-1052",
+  "doi": "10.1111/anae.16388",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34389171": {
+  "t": "Risk of perioperative thyroid storm in hyperthyroid patients: a systematic review",
+  "s": "de Mul et al. Br J Anaesth 2021;127:879-889",
+  "doi": "10.1016/j.bja.2021.06.043",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "27521067": {
+  "t": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+  "s": "Ross et al. Thyroid 2016;26:1343-1421",
+  "doi": "10.1089/thy.2016.0229",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "24893135": {
+  "t": "Pheochromocytoma and paraganglioma: an endocrine society clinical practice guideline",
+  "s": "Lenders et al. J Clin Endocrinol Metab 2014;99:1915-42",
+  "doi": "10.1210/jc.2014-1498",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "31714582": {
+  "t": "Efficacy of α-Blockers on Hemodynamic Control during Pheochromocytoma Resection: A Randomized Controlled Trial",
+  "s": "Buitenwerf et al. J Clin Endocrinol Metab 2020;105:2381-91",
+  "doi": "10.1210/clinem/dgz188",
+  "pmc": "PMC7261201",
+  "lv": "全文"
+ },
+ "34522399": {
+  "t": "Management of Diabetes Insipidus following Surgery for Pituitary and Suprasellar Tumours",
+  "s": "Almalki et al. Sultan Qaboos Univ Med J 2021;21:354-364",
+  "doi": "10.18295/squmj.4.2021.010",
+  "pmc": "PMC8407907",
+  "lv": "摘要"
+ },
+ "31471059": {
+  "t": "Sodium Perturbations After Pituitary Surgery",
+  "s": "Yuen et al. Neurosurg Clin N Am 2019;30:515-524",
+  "doi": "10.1016/j.nec.2019.05.011",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33218385": {
+  "t": "Anesthesia and Perioperative Considerations for Patients With Myasthenia Gravis",
+  "s": "Collins et al. AANA J 2020;88:485-491",
+  "doi": "",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "30219643": {
+  "t": "Myasthenia Gravis and Thymoma Surgery: A Clinical Update for the Cardiothoracic Anesthesiologist",
+  "s": "Cata et al. J Cardiothorac Vasc Anesth 2019;33:2537-2545",
+  "doi": "10.1053/j.jvca.2018.07.036",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "35322378": {
+  "t": "Mapping the current evidence on the anesthetic management of adult patients with neuromuscular disorders-a scoping review",
+  "s": "van den Bersselaar et al. Can J Anaesth 2022;69:756-773",
+  "doi": "10.1007/s12630-022-02230-3",
+  "pmc": "PMC9132812",
+  "lv": "摘要"
+ },
+ "39503119": {
+  "t": "A Review of Muscular Dystrophies",
+  "s": "Hoang et al. Anesth Prog 2024;71:44-52",
+  "doi": "10.2344/673191",
+  "pmc": "PMC11101287",
+  "lv": "摘要"
+ },
+ "39618072": {
+  "t": "A Review of Muscle Relaxants in Anesthesia in Patients with Neuromuscular Disorders Including Guillain-Barré Syndrome, Myasthenia Gravis, Duchenne Muscular Dystrophy, Charcot-Marie-Tooth Disease, and Inflammatory Myopathies",
+  "s": "Radkowski et al. Med Sci Monit 2024;30:e945675",
+  "doi": "10.12659/MSM.945675",
+  "pmc": "PMC11623016",
+  "lv": "摘要"
+ },
+ "30656405": {
+  "t": "Amyotrophic lateral sclerosis and anesthesia: a case series and review of the literature",
+  "s": "Hoeper et al. J Anesth 2019;33:257-265",
+  "doi": "10.1007/s00540-019-02611-x",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "27442772": {
+  "t": "Society of Anesthesia and Sleep Medicine Guidelines on Preoperative Screening and Assessment of Adult Patients With Obstructive Sleep Apnea",
+  "s": "Chung et al. Anesth Analg 2016;123:452-73",
+  "doi": "10.1213/ANE.0000000000001416",
+  "pmc": "PMC4956681",
+  "lv": "全文"
+ },
+ "29944522": {
+  "t": "Society of Anesthesia and Sleep Medicine Guideline on Intraoperative Management of Adult Patients With Obstructive Sleep Apnea",
+  "s": "Memtsoudis et al. Anesth Analg 2018;127:967-987",
+  "doi": "10.1213/ANE.0000000000003434",
+  "pmc": "PMC6135479",
+  "lv": "全文"
+ },
+ "28666588": {
+  "t": "Perioperative management of obstructive sleep apnea in bariatric surgery: a consensus guideline",
+  "s": "de Raaff et al. Surg Obes Relat Dis 2017;13:1095-1109",
+  "doi": "10.1016/j.soard.2017.03.022",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "39476386": {
+  "t": "Best perioperative practices in the management of obstructive sleep apnea patients undergoing ambulatory surgery",
+  "s": "Pappu et al. Curr Opin Anaesthesiol 2024;37:644-650",
+  "doi": "10.1097/ACO.0000000000001441",
+  "pmc": "",
+  "lv": "摘要"
  }
 }

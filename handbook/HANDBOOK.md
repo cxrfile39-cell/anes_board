@@ -1,6 +1,6 @@
 # 麻醉重點筆記
 
-更新：2026-12-30　內容 265 條、來源 156 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
+更新：2026-12-30　內容 294 條、來源 175 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -21,6 +21,7 @@
 - [老年麻醉 Geriatric anaesthesiology](#geri)
 - [腎臟與電解質 Renal disease & electrolytes](#renal)
 - [特殊情境 Special situations](#spec)
+- [內分泌、神經肌肉疾病與 OSA Endocrine, neuromuscular disease & OSA](#comorb)
 - [參考文獻](#refs)
 
 <a id="upd"></a>
@@ -620,6 +621,62 @@ Brain-dead donor targets compared in a 2026 review [[155]](#r155)
 - Vasopressin is not clearly superior to norepinephrine but is catecholamine-sparing when combined with it. [[155]](#r155)
 - Haemodynamic instability and elevated serum sodium in brain-dead donors are linked to poorer liver transplant outcomes. [[156]](#r156)
 
+<a id="comorb"></a>
+
+## 內分泌、神經肌肉疾病與 OSA Endocrine, neuromuscular disease & OSA
+
+*Perioperative steroids, thyroid, phaeochromocytoma, diabetes insipidus, myasthenia gravis, muscular dystrophy, ALS, obstructive sleep apnoea*
+
+### Adrenal insufficiency and perioperative glucocorticoids
+
+- Association of Anaesthetists/RCP/Society for Endocrinology 2020: patients on replacement for primary or secondary adrenal insufficiency are at significant risk of adrenal crisis and must receive perioperative stress doses of hydrocortisone. [[157]](#r157)
+- Prednisolone ≥5 mg/day in adults (or ≥10–15 mg/m² hydrocortisone equivalent in children) for 1 month or more, by oral, inhaled, intranasal, intra-articular or topical routes, may suppress the HPA axis; stress dosing is given in addition to usual steroid treatment. [[157]](#r157)
+- ESE/Endocrine Society 2024: patients with current or recent glucocorticoid use who have not been tested for adrenal insufficiency should receive stress-dose cover, given parenterally for procedures under general or regional anaesthesia, moderate to major stress, prolonged inability to take oral intake, or haemodynamic instability. [[158]](#r158)
+- Surgery under general or regional anaesthesia: hydrocortisone 100 mg IV at induction, then 200 mg over 24 h by continuous infusion (or 50 mg IV every 6 h). [[158]](#r158) Afterwards give increased oral doses for 48 h (hydrocortisone 40 mg/day, prednisone 10 mg/day or dexamethasone 1 mg/day), then return to the usual dose; continue the infusion while nil by mouth. [[158]](#r158)
+- Minor procedures under local anaesthesia: oral hydrocortisone 40 mg/day in three divided doses (20 mg 1 h before, 10 mg 6 h after and 10 mg after a further 6 h), or prednisone 10 mg 1 h before. [[158]](#r158)
+- Suspect adrenal crisis in any patient with current or recent glucocorticoid use who develops haemodynamic instability, vomiting or diarrhoea, whatever the glucocorticoid type, route or dose; treat with parenteral glucocorticoids and fluid resuscitation. [[158]](#r158) Fludrocortisone is not recommended in glucocorticoid-induced adrenal insufficiency. [[158]](#r158)
+- UK national audit (PREdS, 2024): of 219 patients on ≥5 mg prednisolone equivalent, only 9% received perioperative supplementation that fully complied with the 2020 guideline and 14% received none. [[159]](#r159)
+
+### Thyroid disease
+
+- Systematic review (26 studies, all thyroidectomy): thyroid storm occurred in every preoperative treatment group, with incidences of 0–14%. [[160]](#r160) Evidence quality is insufficient, but because storm is serious and high-risk patients cannot be identified, preoperative treatment of hyperthyroidism remains warranted. [[160]](#r160)
+- ATA 2016 hyperthyroidism guideline: 124 GRADE-rated recommendations, including a new approach to preparing patients for thyroid surgery. [[161]](#r161)
+
+### Phaeochromocytoma and paraganglioma
+
+- Endocrine Society 2014: all patients with functional PPGL should receive preoperative blockade, with a high-sodium diet and fluid intake to prevent postoperative hypotension; minimally invasive adrenalectomy for most phaeochromocytomas and open resection for most paragangliomas. [[162]](#r162)
+- PRESCRIPT RCT (134 patients): phenoxybenzamine or doxazosin, titrated to blood pressure from 2–3 weeks before surgery, gave similar intraoperative time outside the target range (SBP >160 mmHg or MAP &lt;60 mmHg: 11.1% vs 12.2%). [[163]](#r163) Phenoxybenzamine gave a lower haemodynamic instability score, and 30-day cardiovascular complications were similar (8.8% vs 6.9%). [[163]](#r163)
+- The PRESCRIPT protocol added extended-release nifedipine if blood pressure targets were not met, metoprolol if heart rate targets (&lt;80/min supine, &lt;100/min upright) were not met, and a diet with at least 15 g sodium chloride per day. [[163]](#r163)
+
+### Diabetes insipidus after pituitary surgery
+
+- Central diabetes insipidus is a common, usually transient, complication of pituitary surgery (reported incidence 0–90%), with large dilute urine volumes and rising serum osmolality. [[164]](#r164) Large tumours, gross total resection and intraoperative CSF leak raise the risk. [[164]](#r164)
+- Exclude other causes of postoperative polyuria to avoid unnecessary treatment and iatrogenic hyponatraemia, and monitor closely to judge whether diabetes insipidus is transient or permanent. [[164]](#r164)
+- Hyponatraemia is the most frequent sodium disturbance after pituitary surgery; cerebral salt wasting is rare. [[165]](#r165)
+
+### Myasthenia gravis
+
+- Recommendations: reverse non-depolarising block with sugammadex, extubate only with sufficient spontaneous breathing and no residual curarisation, limit opioids and sedatives, avoid routine ICU admission and consider peripheral nerve blocks. [[166]](#r166)
+- Thymectomy: optimise neuromuscular function, identify predictors of postoperative ventilation, prefer minimally invasive surgery and regional analgesia, and avoid or carefully dose neuromuscular blockers; treat postoperative myasthenic crisis with plasma exchange or IVIG plus ventilatory support. [[167]](#r167)
+- Scoping review of adult neuromuscular disorders: preanaesthetic neuromuscular monitoring allows precise NMBA dosing in myasthenia gravis, and sugammadex was associated with fewer postoperative myasthenic crises. [[168]](#r168)
+
+### Muscular dystrophy and ALS
+
+- Muscular dystrophy is more closely associated with rhabdomyolysis than with malignant hyperthermia. [[169]](#r169) Succinylcholine and volatile anaesthetics are generally contraindicated because of rhabdomyolysis and hyperkalaemia with risk of ventricular fibrillation and cardiac arrest; non-depolarising blockers are safe but prolonged. [[169]](#r169)
+- Assess baseline cardiac and pulmonary function before anaesthesia in muscular dystrophy. [[169]](#r169)
+- In neuromuscular disorders, sugammadex is presented as a safer alternative to neostigmine, reducing prolonged paralysis and respiratory failure. [[170]](#r170)
+- ALS case series (78 patients, 89 procedures, mostly gastrostomy under monitored anaesthesia care): prolonged postoperative intubation followed preexisting respiratory muscle weakness, but minor procedures with minimal sedation were performed safely as day cases. [[171]](#r171)
+
+### Obstructive sleep apnoea
+
+- SASM 2016: patients with diagnosed OSA are at increased perioperative risk (strong), and adults at risk should be identified before surgery using tools such as STOP-Bang, P-SAP, Berlin or the ASA checklist (strong). [[172]](#r172)
+- There is insufficient evidence to cancel or delay surgery for sleep studies in patients at high risk of OSA unless there is significant or uncontrolled systemic disease; untreated or suspected OSA with optimised comorbidities may proceed if postoperative risk-mitigation strategies are used. [[172]](#r172)
+- Patients on PAP therapy should continue wearing it in hospital before and after surgery (strong); facilities should provide PAP equipment or patients should bring their own. [[172]](#r172)
+- SASM 2018 intraoperative guideline: treat known or suspected OSA as an independent risk factor for difficult intubation and mask ventilation; patients may be at increased risk from residual neuromuscular block, opioids, propofol sedation and IV benzodiazepines. [[173]](#r173)
+- No reversal agent is preferred for reducing respiratory complications in OSA, and regional anaesthesia is preferable to general anaesthesia when applicable. [[173]](#r173)
+- Bariatric surgery consensus (2017): OSA is present in 35–94% of bariatric patients; use CPAP for moderate and severe OSA, monitor continuously with pulse oximetry in the early postoperative period, and minimise sedatives and opioids. [[174]](#r174)
+- Ambulatory surgery: stratify risk with STOP-Bang, prefer regional anaesthesia, monitor neuromuscular block carefully, and use continuous postoperative monitoring to prevent opioid-induced respiratory depression. [[175]](#r175)
+
 <a id="refs"></a>
 
 ## 參考文獻
@@ -780,3 +837,22 @@ Brain-dead donor targets compared in a 2026 review [[155]](#r155)
 154. <a id="r154"></a>[Management of the Potential Organ Donor in the ICU: Society of Critical Care Medicine/American College of Chest Physicians/Association of Organ Procurement Organizations Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/25978154/>). Kotloff et al. Crit Care Med 2015;43:1291-325 [doi:10.1097/CCM.0000000000000958](https://doi.org/10.1097/CCM.0000000000000958)（核對依據：摘要）
 155. <a id="r155"></a>[Contemporary evidence to inform management of deceased potential thoracic organ donors after brain death](<https://pubmed.ncbi.nlm.nih.gov/41583417/>). Ciardi et al. JHLT Open 2026;11:100474 [doi:10.1016/j.jhlto.2025.100474](https://doi.org/10.1016/j.jhlto.2025.100474)（核對依據：全文）
 156. <a id="r156"></a>[Critical care for deceased liver donors](<https://pubmed.ncbi.nlm.nih.gov/40523021/>). Arrigo et al. Curr Opin Anaesthesiol 2025;38:465-470 [doi:10.1097/ACO.0000000000001537](https://doi.org/10.1097/ACO.0000000000001537)（核對依據：摘要）
+157. <a id="r157"></a>[Guidelines for the management of glucocorticoids during the peri-operative period for patients with adrenal insufficiency: Guidelines from the Association of Anaesthetists, the Royal College of Physicians and the Society for Endocrinology UK](<https://pubmed.ncbi.nlm.nih.gov/32017012/>). Woodcock et al. Anaesthesia 2020;75:654-663 [doi:10.1111/anae.14963](https://doi.org/10.1111/anae.14963)（核對依據：摘要）
+158. <a id="r158"></a>[European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency](<https://pubmed.ncbi.nlm.nih.gov/38724043/>). Beuschlein et al. J Clin Endocrinol Metab 2024;109:1657-1683 [doi:10.1210/clinem/dgae250](https://doi.org/10.1210/clinem/dgae250)（核對依據：全文）
+159. <a id="r159"></a>[Peri-operative Replacement of Exogenous Steroids (PREdS): a national audit of current peri-operative prescribing for patients taking therapeutic steroids](<https://pubmed.ncbi.nlm.nih.gov/39096191/>). Barker et al. Anaesthesia 2024;79:1042-1052 [doi:10.1111/anae.16388](https://doi.org/10.1111/anae.16388)（核對依據：摘要）
+160. <a id="r160"></a>[Risk of perioperative thyroid storm in hyperthyroid patients: a systematic review](<https://pubmed.ncbi.nlm.nih.gov/34389171/>). de Mul et al. Br J Anaesth 2021;127:879-889 [doi:10.1016/j.bja.2021.06.043](https://doi.org/10.1016/j.bja.2021.06.043)（核對依據：摘要）
+161. <a id="r161"></a>[2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis](<https://pubmed.ncbi.nlm.nih.gov/27521067/>). Ross et al. Thyroid 2016;26:1343-1421 [doi:10.1089/thy.2016.0229](https://doi.org/10.1089/thy.2016.0229)（核對依據：摘要）
+162. <a id="r162"></a>[Pheochromocytoma and paraganglioma: an endocrine society clinical practice guideline](<https://pubmed.ncbi.nlm.nih.gov/24893135/>). Lenders et al. J Clin Endocrinol Metab 2014;99:1915-42 [doi:10.1210/jc.2014-1498](https://doi.org/10.1210/jc.2014-1498)（核對依據：摘要）
+163. <a id="r163"></a>[Efficacy of α-Blockers on Hemodynamic Control during Pheochromocytoma Resection: A Randomized Controlled Trial](<https://pubmed.ncbi.nlm.nih.gov/31714582/>). Buitenwerf et al. J Clin Endocrinol Metab 2020;105:2381-91 [doi:10.1210/clinem/dgz188](https://doi.org/10.1210/clinem/dgz188)（核對依據：全文）
+164. <a id="r164"></a>[Management of Diabetes Insipidus following Surgery for Pituitary and Suprasellar Tumours](<https://pubmed.ncbi.nlm.nih.gov/34522399/>). Almalki et al. Sultan Qaboos Univ Med J 2021;21:354-364 [doi:10.18295/squmj.4.2021.010](https://doi.org/10.18295/squmj.4.2021.010)（核對依據：摘要）
+165. <a id="r165"></a>[Sodium Perturbations After Pituitary Surgery](<https://pubmed.ncbi.nlm.nih.gov/31471059/>). Yuen et al. Neurosurg Clin N Am 2019;30:515-524 [doi:10.1016/j.nec.2019.05.011](https://doi.org/10.1016/j.nec.2019.05.011)（核對依據：摘要）
+166. <a id="r166"></a>[Anesthesia and Perioperative Considerations for Patients With Myasthenia Gravis](<https://pubmed.ncbi.nlm.nih.gov/33218385/>). Collins et al. AANA J 2020;88:485-491（核對依據：摘要）
+167. <a id="r167"></a>[Myasthenia Gravis and Thymoma Surgery: A Clinical Update for the Cardiothoracic Anesthesiologist](<https://pubmed.ncbi.nlm.nih.gov/30219643/>). Cata et al. J Cardiothorac Vasc Anesth 2019;33:2537-2545 [doi:10.1053/j.jvca.2018.07.036](https://doi.org/10.1053/j.jvca.2018.07.036)（核對依據：摘要）
+168. <a id="r168"></a>[Mapping the current evidence on the anesthetic management of adult patients with neuromuscular disorders-a scoping review](<https://pubmed.ncbi.nlm.nih.gov/35322378/>). van den Bersselaar et al. Can J Anaesth 2022;69:756-773 [doi:10.1007/s12630-022-02230-3](https://doi.org/10.1007/s12630-022-02230-3)（核對依據：摘要）
+169. <a id="r169"></a>[A Review of Muscular Dystrophies](<https://pubmed.ncbi.nlm.nih.gov/39503119/>). Hoang et al. Anesth Prog 2024;71:44-52 [doi:10.2344/673191](https://doi.org/10.2344/673191)（核對依據：摘要）
+170. <a id="r170"></a>[A Review of Muscle Relaxants in Anesthesia in Patients with Neuromuscular Disorders Including Guillain-Barré Syndrome, Myasthenia Gravis, Duchenne Muscular Dystrophy, Charcot-Marie-Tooth Disease, and Inflammatory Myopathies](<https://pubmed.ncbi.nlm.nih.gov/39618072/>). Radkowski et al. Med Sci Monit 2024;30:e945675 [doi:10.12659/MSM.945675](https://doi.org/10.12659/MSM.945675)（核對依據：摘要）
+171. <a id="r171"></a>[Amyotrophic lateral sclerosis and anesthesia: a case series and review of the literature](<https://pubmed.ncbi.nlm.nih.gov/30656405/>). Hoeper et al. J Anesth 2019;33:257-265 [doi:10.1007/s00540-019-02611-x](https://doi.org/10.1007/s00540-019-02611-x)（核對依據：摘要）
+172. <a id="r172"></a>[Society of Anesthesia and Sleep Medicine Guidelines on Preoperative Screening and Assessment of Adult Patients With Obstructive Sleep Apnea](<https://pubmed.ncbi.nlm.nih.gov/27442772/>). Chung et al. Anesth Analg 2016;123:452-73 [doi:10.1213/ANE.0000000000001416](https://doi.org/10.1213/ANE.0000000000001416)（核對依據：全文）
+173. <a id="r173"></a>[Society of Anesthesia and Sleep Medicine Guideline on Intraoperative Management of Adult Patients With Obstructive Sleep Apnea](<https://pubmed.ncbi.nlm.nih.gov/29944522/>). Memtsoudis et al. Anesth Analg 2018;127:967-987 [doi:10.1213/ANE.0000000000003434](https://doi.org/10.1213/ANE.0000000000003434)（核對依據：全文）
+174. <a id="r174"></a>[Perioperative management of obstructive sleep apnea in bariatric surgery: a consensus guideline](<https://pubmed.ncbi.nlm.nih.gov/28666588/>). de Raaff et al. Surg Obes Relat Dis 2017;13:1095-1109 [doi:10.1016/j.soard.2017.03.022](https://doi.org/10.1016/j.soard.2017.03.022)（核對依據：摘要）
+175. <a id="r175"></a>[Best perioperative practices in the management of obstructive sleep apnea patients undergoing ambulatory surgery](<https://pubmed.ncbi.nlm.nih.gov/39476386/>). Pappu et al. Curr Opin Anaesthesiol 2024;37:644-650 [doi:10.1097/ACO.0000000000001441](https://doi.org/10.1097/ACO.0000000000001441)（核對依據：摘要）
