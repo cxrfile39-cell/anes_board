@@ -289,3 +289,90 @@ chap("comorb", "內分泌、神經肌肉疾病與 OSA Endocrine, neuromuscular d
   ("Ambulatory surgery: stratify risk with STOP-Bang, prefer regional anaesthesia, monitor neuromuscular block carefully, and use continuous postoperative monitoring to prevent opioid-induced respiratory depression.", "39476386"),
  ]),
 ])
+
+chap("blood", "血液與輸血 Blood & transfusion", "Red cell and platelet thresholds, TRALI and TACO, viscoelastic testing, heparin-induced thrombocytopenia, sickle cell disease", [
+ ("Red cell transfusion thresholds", [
+  ("AABB 2023: for haemodynamically stable hospitalised adults, use a restrictive strategy and consider transfusion when haemoglobin is <7 g/dL (strong recommendation, moderate certainty).", "37824153"),
+  ("Clinicians may choose 7.5 g/dL for cardiac surgery and 8 g/dL for orthopaedic surgery or pre-existing cardiovascular disease, in line with the restrictive thresholds used in most trials.", "37824153"),
+  ("Adults with haematologic or oncologic disorders: 7 g/dL (conditional, low certainty). Stable critically ill children without haemoglobinopathy, cyanotic heart disease or severe hypoxaemia: 7 g/dL (strong, moderate certainty). Stable children with congenital heart disease: 7 g/dL after biventricular repair, 9 g/dL with single-ventricle palliation and 7–9 g/dL for uncorrected disease (conditional, low certainty).", "37824153"),
+  ("Cochrane 2025 (61 adult trials, 27,639 participants): restrictive strategies reduced the risk of receiving any red cell transfusion by 42% (RR 0.58) without changing 30-day mortality (RR 1.01) or myocardial infarction, stroke, thromboembolism or infection.", "41114449"),
+  ("Two exceptions: 30-day mortality was lower with a restrictive strategy in gastrointestinal bleeding (RR 0.63), whereas unfavourable neurological outcome at 6–12 months was less frequent with a liberal strategy in critically ill patients with brain injury (moderate certainty).", "41114449"),
+  ("TRICS III (5,243 cardiac surgery patients, EuroSCORE I ≥6): a restrictive threshold of <7.5 g/dL from induction was non-inferior to a liberal threshold (<9.5 g/dL in theatre or ICU, <8.5 g/dL on the ward) for death, myocardial infarction, stroke or new dialysis (11.4% vs 12.5%). Red cell transfusion fell from 72.6% to 52.3%.", "29130845"),
+  ("MINT (3,504 patients with myocardial infarction and Hb <10 g/dL): 30-day myocardial infarction or death occurred in 16.9% with a restrictive strategy (transfuse at 7 or 8 g/dL) vs 14.5% with a liberal strategy (<10 g/dL) (RR 1.15, 95% CI 0.99–1.34). The difference was not significant, but potential harms of a restrictive strategy cannot be excluded.", "37952133"),
+ ]),
+ ("Platelet transfusion thresholds (AABB/ICTMG 2025)", [
+  ("Strong recommendations: transfuse platelets below 10 × 10³/μL in non-bleeding patients with hypoproliferative thrombocytopenia receiving chemotherapy or allogeneic stem cell transplant, and below 20 × 10³/μL before lumbar puncture.", "40440268"),
+  ("Conditional recommendations: below 10 × 10³/μL for central venous catheter placement at compressible sites, below 20 × 10³/μL for low-risk and below 50 × 10³/μL for high-risk interventional radiology, and below 50 × 10³/μL for major non-neuraxial surgery.", "40440268"),
+  ("Platelet transfusion is not recommended for non-thrombocytopenic cardiovascular surgery patients without major haemorrhage, including those on cardiopulmonary bypass, or for non-operative intracranial haemorrhage with platelets >100 × 10³/μL, including patients on antiplatelet agents.", "40440268"),
+ ]),
+ ("TRALI and TACO", [
+  ("2019 TRALI redefinition: 'possible TRALI' was dropped in favour of TRALI Type I (no ARDS risk factor) and Type II (ARDS risk factor or existing mild ARDS). TRALI remains a clinical diagnosis and does not require detection of cognate white cell antibodies.", "30993745"),
+  ("Type I criteria: acute onset; hypoxaemia (PaO2/FiO2 ≤300 or SpO2 <90% on room air); clear bilateral pulmonary oedema on imaging; no left atrial hypertension, or left atrial hypertension judged not to be the main cause; onset during or within 6 h of transfusion; and no temporal relationship to an alternative ARDS risk factor. Type II requires the same findings plus stable respiratory status in the 12 h before transfusion. If respiratory status was already deteriorating in those 12 h, the case is classified as ARDS.", "30993745"),
+  ("TRALI follows a two-hit model: the patient's inflammatory condition is the first hit and the transfusion the second. Strong HLA class II antibody alone can cause TRALI in a healthy recipient, and providing male-only or male-predominant plasma has reduced TRALI incidence in several countries.", "30993745"),
+  ("TACO is the leading cause of transfusion-related morbidity and mortality worldwide, occurring in 1–12% of at-risk populations, and is defined by signs of acute pulmonary oedema due to circulatory overload within 6–12 h of transfusion.", "30853167"),
+  ("ISBT, the International Haemovigilance Network and AABB produced a revised 2018 TACO surveillance definition; in validation it captured 76% (96/126) of the cases haemovigilance systems had classified as TACO.", "31080132"),
+ ]),
+ ("Viscoelastic haemostatic assays", [
+  T(["Kaolin TEG", "ROTEM EXTEM", "What is measured", "Main contributor"], [
+    ["R 5–10 min", "CT 43–82 s", "Time to first detectable clot (amplitude 2 mm)", "Coagulation factors initiating thrombin generation"],
+    ["k 1–3 min", "CFT 48–127 s", "Time to 20 mm clot strength", "Fibrinogen concentration and activation by thrombin"],
+    ["α 53–72°", "α 65–80°", "Slope of the tracing: speed of thrombin generation and fibrin deposition and cross-linking", "Functioning fibrinogen, and to a lesser extent platelets"],
+    ["MA 50–70 mm", "MCF 52–70 mm", "Maximal clot strength", "Platelet count and activity, and to a lesser extent fibrinogen"],
+    ["LY30 −2.3–5.77%", "LY30 or CL30 <18%", "Percentage fall in amplitude 30 min after MA", "Fibrinolysis"]],
+    "33769424", "Viscoelastic parameters and manufacturer reference ranges for citrated samples"),
+  ("ROTEM runs five channels: INTEM (intrinsic activation), EXTEM (extrinsic activation), FIBTEM (fibrin component of the clot), APTEM (aprotinin added to show the effect of fibrinolysis inhibition) and HEPTEM (heparinase added to remove heparin effect).", "33769424"),
+  ("In trauma, TEG and ROTEM predict massive transfusion and coagulopathy earlier than conventional tests, within 15 min with rapid testing. Slow clot kinetics suggest fibrinogen replacement, low clot strength is corrected with platelets and fibrinogen, and the tests identify fibrinolysis, which no conventional coagulation test reliably detects.", "33769424"),
+  ("Limitations: samples are run at 37°C, so hypothermia, common after major injury and especially below 34°C core temperature reducing platelet and factor activity, is not reflected. UK external quality assessment found coefficients of variation of 7.1–39.9% for TEG and 7.0–83.6% for ROTEM.", "33769424"),
+  ("Cardiac surgery meta-analysis (7 RCTs, 1,035 patients): viscoelastic-guided algorithms reduced red cell (OR 0.61) and FFP transfusion but not platelet transfusion, and reduced postoperative bleeding at 12 and 24 h and re-operation unrelated to surgical bleeding.", "31445833"),
+ ]),
+ ("Heparin-induced thrombocytopenia", [
+  ("HIT is an adverse drug reaction mediated by platelet-activating antibodies against complexes of platelet factor 4 and heparin, with a markedly increased risk of thromboembolism.", "30482768"),
+  ("ASH 2018 (33 recommendations): use the 4Ts score rather than gestalt to estimate pretest probability, and avoid HIT laboratory testing and empirical treatment when the 4Ts score indicates low probability (strong recommendations).", "30482768"),
+  ("Treat acute HIT with a non-heparin anticoagulant: argatroban, bivalirudin, danaparoid, fondaparinux or a direct oral anticoagulant (conditional recommendations on the choice).", "30482768"),
+  ("4Ts meta-analysis (13 studies, 3,068 patients): a low-probability score had a negative predictive value of 0.998. Positive predictive values were 0.14 for intermediate and 0.64 for high-probability scores, which require further evaluation.", "22990018"),
+  ("Meta-analysis of 4,698 treated patients: platelet recovery ranged from 74% (bivalirudin) to 99% (fondaparinux), thromboembolism from 1% (fondaparinux) to 7% (danaparoid), major bleeding from 1% (DOAC) to 14% (bivalirudin) and death from 7% to 19%, with overlapping confidence intervals; fondaparinux and DOACs are viable alternatives.", "33857342"),
+  ("AATS 2026 cardiac surgery consensus: 32 recommendations covering 4Ts use, time-dependent platelet count patterns, integration of immunoassay and functional testing, non-heparin anticoagulants, timing of surgery and intraoperative anticoagulation in patients with HIT, and ECMO or temporary mechanical circulatory support.", "42092507"),
+ ]),
+ ("Sickle cell disease", [
+  ("ASH 2020 transfusion guideline: 10 recommendations on red cell antigen typing and matching, indications, simple vs exchange transfusion, alloimmunisation, delayed haemolytic transfusion reactions and iron overload; most are conditional because direct high-certainty evidence is scarce.", "31985807"),
+  ("TAPS RCT (67 patients, mostly HbSS, low- or medium-risk surgery): clinically important complications occurred in 39% without vs 15% with transfusion in the 10 days before surgery. Ten of 11 serious adverse events were acute chest syndrome, nine of them in the no-transfusion group.", "23352054"),
+  ("Cochrane 2020 (3 trials, 990 participants): very low-quality evidence that preoperative transfusion may prevent acute chest syndrome. Evidence is insufficient to say whether conservative transfusion (to Hb 100 g/L) is as effective as aggressive transfusion (HbS <30%), and no conclusion is possible for HbSC or HbSβ+ disease.", "32614473"),
+ ]),
+])
+
+chap("basic", "基礎科學 Basic science", "Inhaled and intravenous anaesthetics, neuromuscular blockers, anaesthetic machine, monitoring, perioperative anaphylaxis", [
+ ("Inhaled anaesthetics", [
+  ("Age-related iso-MAC charts (isoflurane, sevoflurane, desflurane; ages 5–95 years) show falling requirements with age: a total MAC of 1.2 with isoflurane plus 67% nitrous oxide needs an end-expired isoflurane concentration of only 0.25% at 95 years vs 1% at 5 years.", "12878613"),
+  ("ENIGMA-II (7,112 patients ≥45 years with coronary artery disease, major non-cardiac surgery): adding nitrous oxide did not change 30-day death and cardiovascular complications (8% vs 8%, RR 0.96) or surgical site infection, but severe nausea and vomiting were more common (15% vs 11%).", "25142708"),
+  ("MYRIAD (5,400 elective CABG patients): a volatile-based regimen did not reduce 1-year mortality compared with TIVA (2.8% vs 3.0%), and the trial was stopped for futility.", "30888743"),
+  ("Volatile agents are ≥95% eliminated unchanged by exhalation. Atmospheric lifetimes are 1–5 years for sevoflurane, 3–6 years for isoflurane, 9–21 years for desflurane and 114 years for nitrous oxide.", "33857027"),
+  ("To reduce environmental and occupational impact: efficient ventilation and scavenging, monitoring of waste-gas concentrations, well-maintained equipment, avoiding desflurane and nitrous oxide if possible, and minimising fresh gas flow.", "33857027"),
+  ("ESAIC sustainability consensus (2024): 90 expert recommendations, all above 80% agreement, including very low fresh gas flow and choice of anaesthetic drug.", "38235604"),
+ ]),
+ ("Intravenous anaesthetics", [
+  ("Propofol infusion syndrome (168 published cases): in adults, mortality was independently associated with ECG changes, hypotension, hyperkalaemia, traumatic brain injury and a mean infusion rate >5 mg/kg/h; in children, with fever and hepatomegaly. Consider it in unexplained metabolic acidosis, ECG changes and rhabdomyolysis; the authors recommend early consideration of continuous haemofiltration.", "30857601"),
+  ("RSI trial (2,365 critically ill adults): ketamine vs etomidate for intubation gave similar 28-day in-hospital mortality (28.1% vs 29.1%), but cardiovascular collapse during intubation was more frequent with ketamine (22.1% vs 17.0%).", "41369227"),
+  ("Remimazolam meta-analysis (34 RCTs, 4,847 patients): lower incidence of intraoperative hypotension (RR 0.48) and bradycardia (RR 0.40) than comparators, with no difference in hypoxaemia or time to awakening (moderate certainty).", "39262323"),
+ ]),
+ ("Neuromuscular blockers and reversal", [
+  ("Cochrane 2017: sugammadex 2 mg/kg reversed moderate rocuronium block (T2 to TOF ratio >0.9) in 1.96 vs 12.87 min with neostigmine 0.05 mg/kg, and sugammadex 4 mg/kg reversed deep block (PTC 1–5) in 2.9 vs 48.8 min with neostigmine 0.07 mg/kg. Sugammadex had 40% fewer adverse events than neostigmine (RR 0.60; 16% vs 28%), with less bradycardia, PONV and signs of residual paralysis; serious adverse events occurred in <1% with either drug.", "28806470"),
+  ("STRONGER (45,712 matched patients, 12 US hospitals): sugammadex was associated with fewer major pulmonary complications than neostigmine (3.5% vs 4.8%; adjusted OR 0.70), including pneumonia (adjusted OR 0.53) and respiratory failure (adjusted OR 0.45).", "32282427"),
+  ("RECITE (abdominal surgery, rocuronium in 99%, neostigmine in about 74%, qualitative monitoring only): residual block (TOF ratio <0.9) was present in 63.5% at tracheal extubation and 56.5% on PACU arrival.", "25902322"),
+ ]),
+ ("Anaesthetic machine checks", [
+  ("AAGBI 2012: the anaesthetist must check equipment before use and must not use equipment without training and competence. A self-inflating bag must be immediately available wherever anaesthesia may be given; perform a two-bag test after checking the breathing system, vaporisers and ventilator individually, and record the checks, especially the first-user check after servicing.", "22563957"),
+ ]),
+ ("Monitoring principles", [
+  ("Association of Anaesthetists 2021 standards replace the 2015 edition: minimum monitoring during anaesthesia, recovery, sedation and transfer, with new sections on capnography, sedation and regional anaesthesia, and updated indications for processed EEG and neuromuscular monitoring.", "34013531"),
+  ("Occult hypoxaemia (SaO2 <88% despite SpO2 92–96%) was found nearly three times as often in Black as in White patients in two large cohorts of hospitalised patients, so pulse oximetry should be integrated with other clinical data.", "33326721"),
+  ("NAP5: accidental awareness occurred in about 1:19,600 anaesthetics overall, 1:8,200 with neuromuscular block vs 1:135,900 without, and 1:670 at caesarean section; two-thirds of cases arose at induction or emergence. Nitrous oxide use or omission was not a risk factor.", "25204697"),
+  ("B-Unaware (2,000 high-risk patients): BIS-guided anaesthesia (BIS 40–60) did not reduce definite awareness compared with an end-tidal agent protocol (0.7–1.3 MAC), with two cases in each group.", "18337600"),
+ ]),
+ ("Perioperative anaphylaxis", [
+  ("NAP6 (266 grade 3–5 cases, UK): incidence about 1 in 10,000 anaesthetics. Identified culprits were antibiotics (94), neuromuscular blockers (65), chlorhexidine (18) and Patent Blue dye (9); teicoplanin made up 12% of antibiotic exposures but caused 38% of antibiotic-induced anaphylaxis. The commonest presenting features were hypotension (46%) and bronchospasm (18%), and all patients became hypotensive. There were 10 deaths and 40 cardiac arrests, usually pulseless electrical activity. Succinylcholine anaphylaxis (mainly bronchospasm) was twice as likely as with other neuromuscular blockers, and atracurium anaphylaxis mainly presented with hypotension. Onset was rapid with neuromuscular blockers and antibiotics but delayed with chlorhexidine and Patent Blue.", "29935567"),
+  ("Japanese practical guideline (2021): sugammadex appears to be a primary causative agent. Suspect anaphylaxis even without skin signs when hypotension persists despite inotropes and vasopressors, and give adrenaline intravenously in the perioperative setting, choosing the dose by severity to avoid serious arrhythmias.", "34651257"),
+  ("WAO 2020: intramuscular adrenaline 0.01 mg/kg (maximum 0.5 mg) into the anterolateral thigh is first-line, repeated every 5–15 min if symptoms are refractory; bolus IV adrenaline can cause potentially fatal arrhythmias. Routine glucocorticoids are increasingly controversial because they may not help acutely; glucagon may be used when the response to adrenaline is poor, particularly with beta-blockers. About half of biphasic reactions occur within 6–12 h.", "33204386"),
+  ("EAACI 2021 suggests identifying anaphylaxis by clinical criteria with blood sampling for later tryptase measurement, and recommends prompt intramuscular adrenaline as first-line treatment.", "34343358"),
+  ("Paired tryptase: sample acute tryptase 30 min to 2 h after symptom onset and baseline before the event or ≥24 h after resolution; an acute level >2 + 1.2 × baseline supports mast cell activation.", "33746087"),
+ ]),
+])

@@ -1370,5 +1370,271 @@
   "doi": "10.1016/j.healun.2022.08.013",
   "pmc": "PMC9990084",
   "lv": "摘要"
+ },
+ "37824153": {
+  "t": "Red Blood Cell Transfusion: 2023 AABB International Guidelines",
+  "s": "Carson et al. JAMA 2023;330:1892-1902",
+  "doi": "10.1001/jama.2023.12914",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "41114449": {
+  "t": "Transfusion thresholds and other strategies for guiding red blood cell transfusion",
+  "s": "Carson et al. Cochrane Database Syst Rev 2025;10:CD002042",
+  "doi": "10.1002/14651858.CD002042.pub6",
+  "pmc": "PMC12536581",
+  "lv": "摘要"
+ },
+ "37952133": {
+  "t": "Restrictive or Liberal Transfusion Strategy in Myocardial Infarction and Anemia",
+  "s": "Carson et al. N Engl J Med 2023;389:2446-2456",
+  "doi": "10.1056/NEJMoa2307983",
+  "pmc": "PMC10837004",
+  "lv": "摘要"
+ },
+ "29130845": {
+  "t": "Restrictive or Liberal Red-Cell Transfusion for Cardiac Surgery",
+  "s": "Mazer et al. N Engl J Med 2017;377:2133-2144",
+  "doi": "10.1056/NEJMoa1711818",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "40440268": {
+  "t": "Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines",
+  "s": "Metcalf et al. JAMA 2025;334:606-617",
+  "doi": "10.1001/jama.2025.7529",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "30993745": {
+  "t": "A consensus redefinition of transfusion-related acute lung injury",
+  "s": "Vlaar et al. Transfusion 2019;59:2465-2476",
+  "doi": "10.1111/trf.15311",
+  "pmc": "PMC6850655",
+  "lv": "全文"
+ },
+ "31080132": {
+  "t": "Revised international surveillance case definition of transfusion-associated circulatory overload: a classification agreement validation study",
+  "s": "Wiersum-Osselton et al. Lancet Haematol 2019;6:e350-e358",
+  "doi": "10.1016/S2352-3026(19)30080-8",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "30853167": {
+  "t": "Transfusion-Associated Circulatory Overload: A Clinical Perspective",
+  "s": "Bosboom et al. Transfus Med Rev 2019;33:69-77",
+  "doi": "10.1016/j.tmrv.2019.01.003",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33769424": {
+  "t": "The Role of TEG and ROTEM in Damage Control Resuscitation",
+  "s": "Brill et al. Shock 2021;56:52-61",
+  "doi": "10.1097/SHK.0000000000001686",
+  "pmc": "PMC8601668",
+  "lv": "全文"
+ },
+ "31445833": {
+  "t": "Viscoelastic Blood Tests Use in Adult Cardiac Surgery: Meta-Analysis, Meta-Regression, and Trial Sequential Analysis",
+  "s": "Meco et al. J Cardiothorac Vasc Anesth 2020;34:119-127",
+  "doi": "10.1053/j.jvca.2019.06.030",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "30482768": {
+  "t": "American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia",
+  "s": "Cuker et al. Blood Adv 2018;2:3360-3392",
+  "doi": "10.1182/bloodadvances.2018024489",
+  "pmc": "PMC6258919",
+  "lv": "摘要"
+ },
+ "22990018": {
+  "t": "Predictive value of the 4Ts scoring system for heparin-induced thrombocytopenia: a systematic review and meta-analysis",
+  "s": "Cuker et al. Blood 2012;120:4160-7",
+  "doi": "10.1182/blood-2012-07-443051",
+  "pmc": "PMC3501714",
+  "lv": "摘要"
+ },
+ "33857342": {
+  "t": "Comparative effectiveness and safety of anticoagulants for the treatment of heparin-induced thrombocytopenia",
+  "s": "Nilius et al. Am J Hematol 2021;96:805-815",
+  "doi": "10.1002/ajh.26194",
+  "pmc": "PMC8252596",
+  "lv": "摘要"
+ },
+ "42092507": {
+  "t": "2026 American Association for Thoracic Surgery Expert Consensus Document: Diagnosis and management of heparin-induced thrombocytopenia in patients who undergo cardiac surgery",
+  "s": "Chatterjee et al. J Thorac Cardiovasc Surg 2026;172:487-509.e3",
+  "doi": "10.1016/j.jtcvs.2026.03.619",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "31985807": {
+  "t": "American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support",
+  "s": "Chou et al. Blood Adv 2020;4:327-355",
+  "doi": "10.1182/bloodadvances.2019001143",
+  "pmc": "PMC6988392",
+  "lv": "摘要"
+ },
+ "23352054": {
+  "t": "The Transfusion Alternatives Preoperatively in Sickle Cell Disease (TAPS) study: a randomised, controlled, multicentre clinical trial",
+  "s": "Howard et al. Lancet 2013;381:930-8",
+  "doi": "10.1016/S0140-6736(12)61726-7",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "32614473": {
+  "t": "Preoperative blood transfusions for sickle cell disease",
+  "s": "Estcourt et al. Cochrane Database Syst Rev 2020;7:CD003149",
+  "doi": "10.1002/14651858.CD003149.pub4",
+  "pmc": "PMC7389247",
+  "lv": "摘要"
+ },
+ "12878613": {
+  "t": "Age-related iso-MAC charts for isoflurane, sevoflurane and desflurane in man",
+  "s": "Nickalls et al. Br J Anaesth 2003;91:170-4",
+  "doi": "10.1093/bja/aeg132",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "25142708": {
+  "t": "The safety of addition of nitrous oxide to general anaesthesia in at-risk patients having major non-cardiac surgery (ENIGMA-II): a randomised, single-blind trial",
+  "s": "Myles et al. Lancet 2014;384:1446-54",
+  "doi": "10.1016/S0140-6736(14)60893-X",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "30888743": {
+  "t": "Volatile Anesthetics versus Total Intravenous Anesthesia for Cardiac Surgery",
+  "s": "Landoni et al. N Engl J Med 2019;380:1214-1225",
+  "doi": "10.1056/NEJMoa1816476",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33857027": {
+  "t": "Environmental and Occupational Considerations of Anesthesia: A Narrative Review and Update",
+  "s": "Varughese et al. Anesth Analg 2021;133:826-835",
+  "doi": "10.1213/ANE.0000000000005504",
+  "pmc": "PMC8415729",
+  "lv": "摘要"
+ },
+ "38235604": {
+  "t": "European Society of Anaesthesiology and Intensive Care consensus document on sustainability: 4 scopes to achieve a more sustainable practice",
+  "s": "Gonzalez-Pizarro et al. Eur J Anaesthesiol 2024;41:260-277",
+  "doi": "10.1097/EJA.0000000000001942",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "30857601": {
+  "t": "Propofol infusion syndrome: a structured literature review and analysis of published case reports",
+  "s": "Hemphill et al. Br J Anaesth 2019;122:448-459",
+  "doi": "10.1016/j.bja.2018.12.025",
+  "pmc": "PMC6435842",
+  "lv": "摘要"
+ },
+ "41369227": {
+  "t": "Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults",
+  "s": "Casey et al. N Engl J Med 2026;394:1608-1620",
+  "doi": "10.1056/NEJMoa2511420",
+  "pmc": "PMC12711137",
+  "lv": "摘要"
+ },
+ "39262323": {
+  "t": "Effect of remimazolam on intra-operative hypotension: Systematic review and meta-analysis of randomised controlled trials",
+  "s": "He et al. Eur J Anaesthesiol 2024;41:898-909",
+  "doi": "10.1097/EJA.0000000000002057",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "28806470": {
+  "t": "Efficacy and safety of sugammadex versus neostigmine in reversing neuromuscular blockade in adults",
+  "s": "Hristovska et al. Cochrane Database Syst Rev 2017;8:CD012763",
+  "doi": "10.1002/14651858.CD012763",
+  "pmc": "PMC6483345",
+  "lv": "摘要"
+ },
+ "32282427": {
+  "t": "Sugammadex versus Neostigmine for Reversal of Neuromuscular Blockade and Postoperative Pulmonary Complications (STRONGER): A Multicenter Matched Cohort Analysis",
+  "s": "Kheterpal et al. Anesthesiology 2020;132:1371-1381",
+  "doi": "10.1097/ALN.0000000000003256",
+  "pmc": "PMC7864000",
+  "lv": "摘要"
+ },
+ "25902322": {
+  "t": "The RECITE Study: A Canadian Prospective, Multicenter Study of the Incidence and Severity of Residual Neuromuscular Blockade",
+  "s": "Fortier et al. Anesth Analg 2015;121:366-72",
+  "doi": "10.1213/ANE.0000000000000757",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "22563957": {
+  "t": "Checking anaesthetic equipment 2012: association of anaesthetists of Great Britain and Ireland",
+  "s": "Association of Anaesthetists of Great Britain and Ireland (AAGBI). Anaesthesia 2012;67:660-8",
+  "doi": "10.1111/j.1365-2044.2012.07163.x",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34013531": {
+  "t": "Recommendations for standards of monitoring during anaesthesia and recovery 2021: Guideline from the Association of Anaesthetists",
+  "s": "Klein et al. Anaesthesia 2021;76:1212-1223",
+  "doi": "10.1111/anae.15501",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33326721": {
+  "t": "Racial Bias in Pulse Oximetry Measurement",
+  "s": "Sjoding et al. N Engl J Med 2020;383:2477-2478",
+  "doi": "10.1056/NEJMc2029240",
+  "pmc": "PMC7808260",
+  "lv": "全文"
+ },
+ "25204697": {
+  "t": "5th National Audit Project (NAP5) on accidental awareness during general anaesthesia: summary of main findings and risk factors",
+  "s": "Pandit et al. Br J Anaesth 2014;113:549-59",
+  "doi": "10.1093/bja/aeu313",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "18337600": {
+  "t": "Anesthesia awareness and the bispectral index",
+  "s": "Avidan et al. N Engl J Med 2008;358:1097-108",
+  "doi": "10.1056/NEJMoa0707361",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "29935567": {
+  "t": "Anaesthesia, surgery, and life-threatening allergic reactions: epidemiology and clinical features of perioperative anaphylaxis in the 6th National Audit Project (NAP6)",
+  "s": "Harper et al. Br J Anaesth 2018;121:159-171",
+  "doi": "10.1016/j.bja.2018.04.014",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33204386": {
+  "t": "World allergy organization anaphylaxis guidance 2020",
+  "s": "Cardona et al. World Allergy Organ J 2020;13:100472",
+  "doi": "10.1016/j.waojou.2020.100472",
+  "pmc": "PMC7607509",
+  "lv": "全文"
+ },
+ "34343358": {
+  "t": "EAACI guidelines: Anaphylaxis (2021 update)",
+  "s": "Muraro et al. Allergy 2022;77:357-377",
+  "doi": "10.1111/all.15032",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "33746087": {
+  "t": "Use and Interpretation of Acute and Baseline Tryptase in Perioperative Hypersensitivity and Anaphylaxis",
+  "s": "Vitte et al. J Allergy Clin Immunol Pract 2021;9:2994-3005",
+  "doi": "10.1016/j.jaip.2021.03.011",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "34651257": {
+  "t": "Practical guidelines for the response to perioperative anaphylaxis",
+  "s": "Takazawa et al. J Anesth 2021;35:778-793",
+  "doi": "10.1007/s00540-021-03005-8",
+  "pmc": "",
+  "lv": "摘要"
  }
 }
