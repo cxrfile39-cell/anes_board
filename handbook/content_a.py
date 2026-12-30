@@ -117,7 +117,7 @@ chap("neuro", "神經麻醉 Neuroanaesthesiology", "Postoperative delirium, neur
  ]),
 ])
 
-chap("peds", "小兒麻醉 Paediatric anaesthesiology", "Fasting, neonatal airway, neurotoxicity, PICU guidelines", [
+chap("peds", "小兒麻醉 Paediatric anaesthesiology", "Fasting, airway, neurotoxicity, PICU, congenital heart disease, laryngospasm, PONV and pain assessment", [
  ("Fasting (ESAIC 2022)", [
   ("Clear fluids until 1 h and breast milk until 3 h before anaesthesia, with early postoperative feeding (GRADE 1B–1C).", "34857683"),
   ("Gastric ultrasound may help decision-making, and a controlled 'light breakfast' may be tolerated.", "34857683"),
@@ -140,9 +140,38 @@ chap("peds", "小兒麻醉 Paediatric anaesthesiology", "Fasting, neonatal airwa
   ("TAXI-CAB (2022): evidence-based recommendations and expert consensus on plasma and platelet transfusion in critically ill children.", "34989711"),
   ("Paediatric traumatic haemorrhagic shock consensus: 21 statements on blood products, prehospital transfusion, haemostatic adjuncts, tourniquets, prehospital airway and blood pressure, and viscoelastic testing.", "36245074"),
  ]),
+ ("Congenital heart disease for noncardiac surgery", [
+  ("Moderate to severe CHD affects about 6 per 1,000 live-born term infants; high-risk lesions include single ventricle, Williams–Beuren syndrome, pulmonary hypertension, cardiomyopathies and ventricular assist devices.", "31345716"),
+  ("Perioperative cardiac arrest is more frequent in CHD, with highest risk in single ventricle physiology (especially before cavopulmonary anastomosis), severe or suprasystemic pulmonary hypertension, complex lesions and cardiomyopathy with reduced function.", "30710405"),
+  ("The superior cavopulmonary connection (bidirectional Glenn), usually at 3–6 months, increases effective pulmonary blood flow and reduces ventricular volume load as an intermediate stage before Fontan.", "32646291"),
+  ("AHA/ACC recommend that elective surgery for patients with Fontan circulation be performed in an adult congenital heart disease centre when possible.", "34023201"),
+  ("About 50% of newborns with Down syndrome have congenital heart disease.", "40478145"),
+ ]),
+ ("Unanticipated difficult airway in children", [
+  ("UK APA guidelines (Delphi of 27 consultant anaesthetists) give three algorithms for the unanticipated difficult airway in children aged 1–8 years in non-specialist settings.", "25684039"),
+  ("AIDAA 2025 (ages 1–12 years): after a failed first attempt, call for help and keep SpO2 >95%; a more experienced operator may retry after reoptimising position and devices, with a second-generation SGA or facemask as rescue in a circular algorithm.", "41293146"),
+  ("If ventilation fails with SGA or facemask, declare complete ventilation failure and prepare an emergency surgical airway, chosen by age and availability of trained surgical help; give parents an 'Airway Alert Card' afterwards.", "41293146"),
+ ]),
+ ("Laryngospasm and respiratory adverse events", [
+  ("Laryngospasm is an exaggerated protective glottic closure reflex; if unrelieved it can cause pulmonary oedema, dysrhythmias, cardiac arrest and death.", "31587728"),
+  ("In 276,832 paediatric procedural sedations laryngospasm occurred in 3.3 per 1,000; risk rose with younger age, higher ASA class, URI (aOR 3.94), airway procedures (aOR 3.73) and propofol combined with ketamine or dexmedetomidine rather than propofol alone.", "35752522"),
+  ("After laryngospasm, 19.7% desaturated below 70% for more than 30 s, 5.3% were intubated, 1.1% aspirated and 0.2% had cardiac arrest.", "35752522"),
+  ("Lidocaine prevents laryngospasm in children (RR 0.46), both intravenously and topically.", "27586012"),
+  ("Magnesium (13 RCTs, 953 children) reduced laryngospasm overall (OR 0.48); the effect was seen with local but not intravenous magnesium.", "39089452"),
+  ("In children with URTI, LMA and tracheal tube did not differ in laryngospasm, apnoea or desaturation, but LMA reduced cough.", "30059398"),
+  ("Reading a simple laryngospasm algorithm 5 min before a simulation improved trainees' technical and non-technical scores.", "35514945"),
+ ]),
+ ("PONV and pain assessment", [
+  ("MPOG paediatric PONV risk factors: age ≥3 years, volatile ≥30 min, PONV history, long-acting opioids, female ≥12 years and high-risk procedure; PONV-04 asks for 1 agent for 1 factor, 2 for 2, and 3 for 3 or more.", "37235529"),
+  ("In 14,747 cases, guideline-directed prophylaxis reduced PONV mainly in children with 1–2 risk factors; adding a third agent did not further reduce risk.", "37235529"),
+  ("In 3,772 children, adherence to the fourth PONV consensus was 32.5%, and non-adherence was associated with more PONV at 24 h (4.4% vs 2.7%).", "39774167"),
+  ("FLACC is supported for postoperative pain assessment in children aged 0–10 years in PACU, PICU and wards, although test–retest data are lacking.", "37064956"),
+  ("Children with cognitive impairment: NCCPC-PV (ICC 0.76) and FLACC (ICC 0.87) have the strongest evidence for validity and reliability.", "35271756"),
+  ("Chronic postsurgical pain (>3 months) affects 28.2% of children after mostly major surgery, and 31% after spinal fusion.", "39909546"),
+ ]),
 ])
 
-chap("ob", "產科麻醉 Obstetric anaesthesiology", "Neuraxial and coagulation, enhanced recovery after caesarean, opioid use disorder", [
+chap("ob", "產科麻醉 Obstetric anaesthesiology", "Neuraxial and coagulation, ERAC, postpartum haemorrhage, pre-eclampsia, obstetric airway, AFE, sepsis", [
  ("Neuraxial procedures and coagulation", [
   ("SOAP 2021: with a platelet count ≥70 × 10⁹/L, spinal epidural haematoma risk is likely very low in gestational thrombocytopenia, ITP and hypertensive disorders of pregnancy, absent other risk factors.", "33861047"),
   ("Up to 12% of obstetric patients have thrombocytopenia; take a bleeding history and establish the cause before admission for delivery.", "33861047"),
@@ -158,5 +187,46 @@ chap("ob", "產科麻醉 Obstetric anaesthesiology", "Neuraxial and coagulation,
   ("SOAP/SMFM/ASRA 2025: pain-management framework for pregnant patients with opioid use disorder, covering prenatal optimisation, labour analgesia, post-delivery analgesia and medication management for OUD (buprenorphine, methadone).", "39504271"),
   ("After anaesthesia, breastfeeding patients can continue feeding without discarding milk.", "41532178"),
   ("European minimum standards for obstetric analgesia and anaesthesia departments define safety-critical practice standards.", "33074944"),
+ ]),
+ ("Postpartum haemorrhage", [
+  ("WOMAN trial (20,060 women): tranexamic acid 1 g IV, with a second 1 g if bleeding continued after 30 min or restarted within 24 h, reduced death from bleeding (1.5% vs 1.9%, RR 0.81), especially when given within 3 h of birth (RR 0.69). It did not reduce hysterectomy, and thromboembolic events did not differ; give it as soon as possible after bleeding starts.", "28456509"),
+  ("E-MOTIVE (80 hospitals, 210,132 vaginal births): a calibrated blood-collection drape plus a first-response bundle (uterine massage, oxytocics, tranexamic acid, IV fluids, examination, escalation) cut severe PPH ≥1000 mL, laparotomy for bleeding or death from bleeding from 4.3% to 1.6% (RR 0.40).", "37158447"),
+  ("With the drape and bundle, PPH detection rose from 51.1% to 93.1% and bundle use from 19.4% to 91.2%.", "37158447"),
+  ("Caesarean birth (international Delphi 2024): detect PPH intraoperatively by quantitative blood loss plus haemodynamic monitoring, and trigger the first response at ≥500 mL with continued bleeding or haemodynamic instability, whichever comes first, with immediate uterotonics and tranexamic acid.", "38719306"),
+  ("After caesarean, detect PPH mainly by frequent haemodynamic monitoring and signs of internal bleeding, supplemented by cumulative quantitative or visual blood loss.", "38719306"),
+  ("SOGC Guideline No. 431 (2022) covers prevention, recognition and treatment of postpartum haemorrhage and haemorrhagic shock, graded with GRADE, for the whole team including anaesthesiologists.", "36567097"),
+ ]),
+ ("Pre-eclampsia and eclampsia", [
+  ("Pre-eclampsia complicates 2–8% of pregnancies; blood pressure above 160/110 mmHg defines severe features, and HELLP involves platelets <100 × 10⁹/L with liver enzymes more than twice normal.", "39764814"),
+  ("Treat blood pressure ≥160/110 mmHg that persists 15 min later with IV labetalol or hydralazine or oral immediate-release nifedipine.", "39764814"),
+  ("Magnesium sulfate halved the risk of eclampsia (MAGPIE); prophylaxis starts at labour, induction or before caesarean and continues 12–24 h postpartum. Without IV access: 10 g IM (5 g in each buttock), then 5 g every 4 h.", "39764814"),
+  ("Eclampsia: magnesium loading 4 or 6 g IV over 15–20 min, then 1 or 2 g/h; 2 g/h gives more stable therapeutic levels, and women with BMI ≥35 kg/m² more often reach them with 6 g then 2 g/h.", "39330315"),
+  ("Continue maintenance only if tendon reflexes are present, respiratory rate is >12/min and urine output exceeds 100 mL in 4 h; use 1 g/h if creatinine >1.2 mg/dL or oliguria. Antidote: 10 mL of 10% calcium gluconate IV over 5 min.", "39330315"),
+  ("Magnesium levels: therapeutic 4–7 mEq/L; loss of tendon reflexes at 8–10 mEq/L; respiratory depression at 15 mEq/L; high risk of cardiac arrest at ≥20 mEq/L.", "39330315"),
+  ("Antihypertensive doses: labetalol 10–20 mg IV over 2 min, then 20–80 mg every 20–30 min to 300 mg/24 h; hydralazine 5–10 mg IV, avoided if heart rate >100/min; immediate-release nifedipine 10 mg repeated every 20 min, maximum 180 mg/day.", "39330315"),
+  ("In stable, non-bleeding women, transfuse platelets if <50,000/μL before caesarean or <20,000/μL for vaginal delivery.", "39330315"),
+  ("Start labour epidural early when not contraindicated. Clinically significant desaturation during airway management occurred twice as often with hypertensive disorders of pregnancy, compounded by BMI.", "39764814"),
+  ("Without a labour epidural, spinal is the technique of choice for caesarean in pre-eclampsia, with milder spinal hypotension than in normotensive women. In eclampsia, an audit suggests spinal is safe with GCS >14 and fewer than two seizures.", "39764814"),
+  ("For general anaesthesia, lower systolic pressure to <160 mmHg before induction; blunt the intubation response with magnesium 30 mg/kg IV after induction (45 mg/kg if magnesium-naïve), or with esmolol, labetalol, nitroglycerine, opioids, dexmedetomidine or lidocaine.", "39764814"),
+ ]),
+ ("General anaesthesia for caesarean and the obstetric airway", [
+  ("OAA/DAS 2015: before induction, agree with the obstetric team whether to wake or proceed if intubation fails. Overriding reasons to proceed are maternal compromise unresponsive to resuscitation and acute irreversible fetal compromise; periglottic swelling or ongoing obstruction despite optimised SAD or facemask means waking.", "26449292"),
+  ("Cricoid pressure: 10 N before, rising to 30 N after loss of consciousness; reduce or remove it if laryngoscopy or ventilation is difficult, and release it to insert a SAD.", "26449292"),
+  ("Propofol is now preferred to thiopental, and NAP5 linked obstetric awareness to thiopental doses <4 mg/kg. Rocuronium 1.0–1.2 mg/kg with sugammadex backup is an alternative to suxamethonium, which raises oxygen consumption and may cause earlier desaturation.", "26449292"),
+  ("A third intubation attempt should only be made by an experienced anaesthetist; the preferred rescue is a second-generation SAD with gastric drain. In 'can't intubate, can't oxygenate', follow DAS front-of-neck access, and if that fails start the cardiac arrest protocol including delivery.", "26449292"),
+  ("Gastric emptying is delayed in labour (more with systemic opioids) and only partly restored by epidural analgesia. On ultrasound, antral area >608 mm² semirecumbent, >719 mm² right lateral or >960 mm² right lateral semirecumbent suggests a full stomach (>1.5 mL/kg).", "41258806"),
+ ]),
+ ("Amniotic fluid embolism", [
+  ("SMFM 2016: consider AFE in sudden cardiorespiratory collapse during labour or soon after delivery; it remains a clinical diagnosis with no confirmatory laboratory test (GRADE 1C).", "26987420"),
+  ("Give immediate high-quality CPR; after arrest, deliver immediately if the fetus is ≥23 weeks (GRADE 2C). Support oxygenation and ventilation, use vasopressors and inotropes as needed, avoid excessive fluid, and assess clotting early with massive transfusion protocols for bleeding.", "26987420"),
+  ("SMFM 2021 published a checklist for the initial management of AFE as a cognitive aid.", "33417901"),
+  ("Meta-analysis (two case-control studies, 272 patients): platelet transfusion (aOR 0.23) and fibrinogen (aOR 0.44) were more common in survivors, while tranexamic acid, FFP, factor VIIa and hysterectomy showed no association with survival.", "41461384"),
+ ]),
+ ("Maternal sepsis (SMFM 2023)", [
+  ("Consider sepsis in pregnant or postpartum patients with unexplained end-organ damage and suspected infection, regardless of fever (GRADE 1C), and treat sepsis and septic shock as emergencies.", "37236495"),
+  ("Measure lactate (1B), take cultures before antibiotics if this causes no substantial delay, and give empiric broad-spectrum antimicrobials ideally within 1 h for septic shock or likely sepsis (1C).", "37236495"),
+  ("Give 1–2 L balanced crystalloid IV within the first 3 h for hypotension or hypoperfusion (1C); balanced crystalloid is first-line (1B), starches and gelatin should not be used (1A), and dynamic preload measures guide further fluid.", "37236495"),
+  ("Norepinephrine is the first-line vasopressor (1C); suggest IV corticosteroids if vasopressors are still needed (2B); give pharmacological VTE prophylaxis in septic shock (1B); start insulin at glucose >180 mg/dL (2C).", "37236495"),
+  ("With a suspected or confirmed uterine source, deliver or evacuate the uterus promptly regardless of gestational age (1C).", "37236495"),
  ]),
 ])

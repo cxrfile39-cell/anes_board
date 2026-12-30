@@ -1,6 +1,6 @@
 # 麻醉重點筆記
 
-更新：2026-12-30　內容 213 條、來源 126 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
+更新：2026-12-30　內容 265 條、來源 156 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -173,7 +173,7 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 
 ## 小兒麻醉 Paediatric anaesthesiology
 
-*Fasting, neonatal airway, neurotoxicity, PICU guidelines*
+*Fasting, airway, neurotoxicity, PICU, congenital heart disease, laryngospasm, PONV and pain assessment*
 
 ### Fasting (ESAIC 2022)
 
@@ -202,30 +202,109 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 - TAXI-CAB (2022): evidence-based recommendations and expert consensus on plasma and platelet transfusion in critically ill children. [[49]](#r49)
 - Paediatric traumatic haemorrhagic shock consensus: 21 statements on blood products, prehospital transfusion, haemostatic adjuncts, tourniquets, prehospital airway and blood pressure, and viscoelastic testing. [[50]](#r50)
 
+### Congenital heart disease for noncardiac surgery
+
+- Moderate to severe CHD affects about 6 per 1,000 live-born term infants; high-risk lesions include single ventricle, Williams–Beuren syndrome, pulmonary hypertension, cardiomyopathies and ventricular assist devices. [[51]](#r51)
+- Perioperative cardiac arrest is more frequent in CHD, with highest risk in single ventricle physiology (especially before cavopulmonary anastomosis), severe or suprasystemic pulmonary hypertension, complex lesions and cardiomyopathy with reduced function. [[52]](#r52)
+- The superior cavopulmonary connection (bidirectional Glenn), usually at 3–6 months, increases effective pulmonary blood flow and reduces ventricular volume load as an intermediate stage before Fontan. [[53]](#r53)
+- AHA/ACC recommend that elective surgery for patients with Fontan circulation be performed in an adult congenital heart disease centre when possible. [[54]](#r54)
+- About 50% of newborns with Down syndrome have congenital heart disease. [[55]](#r55)
+
+### Unanticipated difficult airway in children
+
+- UK APA guidelines (Delphi of 27 consultant anaesthetists) give three algorithms for the unanticipated difficult airway in children aged 1–8 years in non-specialist settings. [[56]](#r56)
+- AIDAA 2025 (ages 1–12 years): after a failed first attempt, call for help and keep SpO2 >95%; a more experienced operator may retry after reoptimising position and devices, with a second-generation SGA or facemask as rescue in a circular algorithm. [[57]](#r57)
+- If ventilation fails with SGA or facemask, declare complete ventilation failure and prepare an emergency surgical airway, chosen by age and availability of trained surgical help; give parents an 'Airway Alert Card' afterwards. [[57]](#r57)
+
+### Laryngospasm and respiratory adverse events
+
+- Laryngospasm is an exaggerated protective glottic closure reflex; if unrelieved it can cause pulmonary oedema, dysrhythmias, cardiac arrest and death. [[58]](#r58)
+- In 276,832 paediatric procedural sedations laryngospasm occurred in 3.3 per 1,000; risk rose with younger age, higher ASA class, URI (aOR 3.94), airway procedures (aOR 3.73) and propofol combined with ketamine or dexmedetomidine rather than propofol alone. [[59]](#r59)
+- After laryngospasm, 19.7% desaturated below 70% for more than 30 s, 5.3% were intubated, 1.1% aspirated and 0.2% had cardiac arrest. [[59]](#r59)
+- Lidocaine prevents laryngospasm in children (RR 0.46), both intravenously and topically. [[60]](#r60)
+- Magnesium (13 RCTs, 953 children) reduced laryngospasm overall (OR 0.48); the effect was seen with local but not intravenous magnesium. [[61]](#r61)
+- In children with URTI, LMA and tracheal tube did not differ in laryngospasm, apnoea or desaturation, but LMA reduced cough. [[62]](#r62)
+- Reading a simple laryngospasm algorithm 5 min before a simulation improved trainees' technical and non-technical scores. [[63]](#r63)
+
+### PONV and pain assessment
+
+- MPOG paediatric PONV risk factors: age ≥3 years, volatile ≥30 min, PONV history, long-acting opioids, female ≥12 years and high-risk procedure; PONV-04 asks for 1 agent for 1 factor, 2 for 2, and 3 for 3 or more. [[64]](#r64)
+- In 14,747 cases, guideline-directed prophylaxis reduced PONV mainly in children with 1–2 risk factors; adding a third agent did not further reduce risk. [[64]](#r64)
+- In 3,772 children, adherence to the fourth PONV consensus was 32.5%, and non-adherence was associated with more PONV at 24 h (4.4% vs 2.7%). [[65]](#r65)
+- FLACC is supported for postoperative pain assessment in children aged 0–10 years in PACU, PICU and wards, although test–retest data are lacking. [[66]](#r66)
+- Children with cognitive impairment: NCCPC-PV (ICC 0.76) and FLACC (ICC 0.87) have the strongest evidence for validity and reliability. [[67]](#r67)
+- Chronic postsurgical pain (>3 months) affects 28.2% of children after mostly major surgery, and 31% after spinal fusion. [[68]](#r68)
+
 <a id="ob"></a>
 
 ## 產科麻醉 Obstetric anaesthesiology
 
-*Neuraxial and coagulation, enhanced recovery after caesarean, opioid use disorder*
+*Neuraxial and coagulation, ERAC, postpartum haemorrhage, pre-eclampsia, obstetric airway, AFE, sepsis*
 
 ### Neuraxial procedures and coagulation
 
-- SOAP 2021: with a platelet count ≥70 × 10⁹/L, spinal epidural haematoma risk is likely very low in gestational thrombocytopenia, ITP and hypertensive disorders of pregnancy, absent other risk factors. [[51]](#r51)
-- Up to 12% of obstetric patients have thrombocytopenia; take a bleeding history and establish the cause before admission for delivery. [[51]](#r51)
-- Spinal/epidural haematoma likely occurs in 1:10 000 to 1:200 000 neuraxial procedures; a 2025 Delphi gives thresholds for 11 platelet and coagulation disorders. [[52]](#r52)
+- SOAP 2021: with a platelet count ≥70 × 10⁹/L, spinal epidural haematoma risk is likely very low in gestational thrombocytopenia, ITP and hypertensive disorders of pregnancy, absent other risk factors. [[69]](#r69)
+- Up to 12% of obstetric patients have thrombocytopenia; take a bleeding history and establish the cause before admission for delivery. [[69]](#r69)
+- Spinal/epidural haematoma likely occurs in 1:10 000 to 1:200 000 neuraxial procedures; a 2025 Delphi gives thresholds for 11 platelet and coagulation disorders. [[70]](#r70)
 
 ### Enhanced recovery after caesarean (ERAS Society 2026)
 
 - Antenatal/preoperative (6 interventions): patient education, staff education, optimising comorbidities such as anaemia, obesity, hypertension and diabetes, and chlorhexidine skin preparation. [[10]](#r10)
 - Intraoperative (10 categories) include antiemetic prophylaxis, prevention of spinal hypotension, normothermia, euvolaemia, optimal uterotonic use and multimodal analgesia. [[11]](#r11)
 - Postoperative (13 interventions) include early drinking, feeding, mobilisation and catheter removal, scheduled acetaminophen and NSAIDs, oral rescue opioids, VTE prophylaxis and anaemia treatment. [[12]](#r12)
-- SOAP's 2021 ERAC consensus focuses on the anaesthesia-related components of the pathway, with the level of evidence for each recommendation. [[53]](#r53)
+- SOAP's 2021 ERAC consensus focuses on the anaesthesia-related components of the pathway, with the level of evidence for each recommendation. [[71]](#r71)
 
 ### Analgesia, breastfeeding and standards
 
-- SOAP/SMFM/ASRA 2025: pain-management framework for pregnant patients with opioid use disorder, covering prenatal optimisation, labour analgesia, post-delivery analgesia and medication management for OUD (buprenorphine, methadone). [[54]](#r54)
+- SOAP/SMFM/ASRA 2025: pain-management framework for pregnant patients with opioid use disorder, covering prenatal optimisation, labour analgesia, post-delivery analgesia and medication management for OUD (buprenorphine, methadone). [[72]](#r72)
 - After anaesthesia, breastfeeding patients can continue feeding without discarding milk. [[9]](#r9)
-- European minimum standards for obstetric analgesia and anaesthesia departments define safety-critical practice standards. [[55]](#r55)
+- European minimum standards for obstetric analgesia and anaesthesia departments define safety-critical practice standards. [[73]](#r73)
+
+### Postpartum haemorrhage
+
+- WOMAN trial (20,060 women): tranexamic acid 1 g IV, with a second 1 g if bleeding continued after 30 min or restarted within 24 h, reduced death from bleeding (1.5% vs 1.9%, RR 0.81), especially when given within 3 h of birth (RR 0.69). [[74]](#r74) It did not reduce hysterectomy, and thromboembolic events did not differ; give it as soon as possible after bleeding starts. [[74]](#r74)
+- E-MOTIVE (80 hospitals, 210,132 vaginal births): a calibrated blood-collection drape plus a first-response bundle (uterine massage, oxytocics, tranexamic acid, IV fluids, examination, escalation) cut severe PPH ≥1000 mL, laparotomy for bleeding or death from bleeding from 4.3% to 1.6% (RR 0.40). [[75]](#r75)
+- With the drape and bundle, PPH detection rose from 51.1% to 93.1% and bundle use from 19.4% to 91.2%. [[75]](#r75)
+- Caesarean birth (international Delphi 2024): detect PPH intraoperatively by quantitative blood loss plus haemodynamic monitoring, and trigger the first response at ≥500 mL with continued bleeding or haemodynamic instability, whichever comes first, with immediate uterotonics and tranexamic acid. [[76]](#r76)
+- After caesarean, detect PPH mainly by frequent haemodynamic monitoring and signs of internal bleeding, supplemented by cumulative quantitative or visual blood loss. [[76]](#r76)
+- SOGC Guideline No. 431 (2022) covers prevention, recognition and treatment of postpartum haemorrhage and haemorrhagic shock, graded with GRADE, for the whole team including anaesthesiologists. [[77]](#r77)
+
+### Pre-eclampsia and eclampsia
+
+- Pre-eclampsia complicates 2–8% of pregnancies; blood pressure above 160/110 mmHg defines severe features, and HELLP involves platelets &lt;100 × 10⁹/L with liver enzymes more than twice normal. [[78]](#r78)
+- Treat blood pressure ≥160/110 mmHg that persists 15 min later with IV labetalol or hydralazine or oral immediate-release nifedipine. [[78]](#r78)
+- Magnesium sulfate halved the risk of eclampsia (MAGPIE); prophylaxis starts at labour, induction or before caesarean and continues 12–24 h postpartum. [[78]](#r78) Without IV access: 10 g IM (5 g in each buttock), then 5 g every 4 h. [[78]](#r78)
+- Eclampsia: magnesium loading 4 or 6 g IV over 15–20 min, then 1 or 2 g/h; 2 g/h gives more stable therapeutic levels, and women with BMI ≥35 kg/m² more often reach them with 6 g then 2 g/h. [[79]](#r79)
+- Continue maintenance only if tendon reflexes are present, respiratory rate is >12/min and urine output exceeds 100 mL in 4 h; use 1 g/h if creatinine >1.2 mg/dL or oliguria. [[79]](#r79) Antidote: 10 mL of 10% calcium gluconate IV over 5 min. [[79]](#r79)
+- Magnesium levels: therapeutic 4–7 mEq/L; loss of tendon reflexes at 8–10 mEq/L; respiratory depression at 15 mEq/L; high risk of cardiac arrest at ≥20 mEq/L. [[79]](#r79)
+- Antihypertensive doses: labetalol 10–20 mg IV over 2 min, then 20–80 mg every 20–30 min to 300 mg/24 h; hydralazine 5–10 mg IV, avoided if heart rate >100/min; immediate-release nifedipine 10 mg repeated every 20 min, maximum 180 mg/day. [[79]](#r79)
+- In stable, non-bleeding women, transfuse platelets if &lt;50,000/μL before caesarean or &lt;20,000/μL for vaginal delivery. [[79]](#r79)
+- Start labour epidural early when not contraindicated. [[78]](#r78) Clinically significant desaturation during airway management occurred twice as often with hypertensive disorders of pregnancy, compounded by BMI. [[78]](#r78)
+- Without a labour epidural, spinal is the technique of choice for caesarean in pre-eclampsia, with milder spinal hypotension than in normotensive women. [[78]](#r78) In eclampsia, an audit suggests spinal is safe with GCS >14 and fewer than two seizures. [[78]](#r78)
+- For general anaesthesia, lower systolic pressure to &lt;160 mmHg before induction; blunt the intubation response with magnesium 30 mg/kg IV after induction (45 mg/kg if magnesium-naïve), or with esmolol, labetalol, nitroglycerine, opioids, dexmedetomidine or lidocaine. [[78]](#r78)
+
+### General anaesthesia for caesarean and the obstetric airway
+
+- OAA/DAS 2015: before induction, agree with the obstetric team whether to wake or proceed if intubation fails. [[80]](#r80) Overriding reasons to proceed are maternal compromise unresponsive to resuscitation and acute irreversible fetal compromise; periglottic swelling or ongoing obstruction despite optimised SAD or facemask means waking. [[80]](#r80)
+- Cricoid pressure: 10 N before, rising to 30 N after loss of consciousness; reduce or remove it if laryngoscopy or ventilation is difficult, and release it to insert a SAD. [[80]](#r80)
+- Propofol is now preferred to thiopental, and NAP5 linked obstetric awareness to thiopental doses &lt;4 mg/kg. [[80]](#r80) Rocuronium 1.0–1.2 mg/kg with sugammadex backup is an alternative to suxamethonium, which raises oxygen consumption and may cause earlier desaturation. [[80]](#r80)
+- A third intubation attempt should only be made by an experienced anaesthetist; the preferred rescue is a second-generation SAD with gastric drain. [[80]](#r80) In 'can't intubate, can't oxygenate', follow DAS front-of-neck access, and if that fails start the cardiac arrest protocol including delivery. [[80]](#r80)
+- Gastric emptying is delayed in labour (more with systemic opioids) and only partly restored by epidural analgesia. [[81]](#r81) On ultrasound, antral area >608 mm² semirecumbent, >719 mm² right lateral or >960 mm² right lateral semirecumbent suggests a full stomach (>1.5 mL/kg). [[81]](#r81)
+
+### Amniotic fluid embolism
+
+- SMFM 2016: consider AFE in sudden cardiorespiratory collapse during labour or soon after delivery; it remains a clinical diagnosis with no confirmatory laboratory test (GRADE 1C). [[82]](#r82)
+- Give immediate high-quality CPR; after arrest, deliver immediately if the fetus is ≥23 weeks (GRADE 2C). [[82]](#r82) Support oxygenation and ventilation, use vasopressors and inotropes as needed, avoid excessive fluid, and assess clotting early with massive transfusion protocols for bleeding. [[82]](#r82)
+- SMFM 2021 published a checklist for the initial management of AFE as a cognitive aid. [[83]](#r83)
+- Meta-analysis (two case-control studies, 272 patients): platelet transfusion (aOR 0.23) and fibrinogen (aOR 0.44) were more common in survivors, while tranexamic acid, FFP, factor VIIa and hysterectomy showed no association with survival. [[84]](#r84)
+
+### Maternal sepsis (SMFM 2023)
+
+- Consider sepsis in pregnant or postpartum patients with unexplained end-organ damage and suspected infection, regardless of fever (GRADE 1C), and treat sepsis and septic shock as emergencies. [[85]](#r85)
+- Measure lactate (1B), take cultures before antibiotics if this causes no substantial delay, and give empiric broad-spectrum antimicrobials ideally within 1 h for septic shock or likely sepsis (1C). [[85]](#r85)
+- Give 1–2 L balanced crystalloid IV within the first 3 h for hypotension or hypoperfusion (1C); balanced crystalloid is first-line (1B), starches and gelatin should not be used (1A), and dynamic preload measures guide further fluid. [[85]](#r85)
+- Norepinephrine is the first-line vasopressor (1C); suggest IV corticosteroids if vasopressors are still needed (2B); give pharmacological VTE prophylaxis in septic shock (1B); start insulin at glucose >180 mg/dL (2C). [[85]](#r85)
+- With a suspected or confirmed uterine source, deliver or evacuate the uterus promptly regardless of gestational age (1C). [[85]](#r85)
 
 <a id="ra"></a>
 
@@ -235,26 +314,26 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 
 ### Antithrombotic therapy (ASRA 5th edition, 2025)
 
-- ASRA's fifth edition reviews evidence published since 2018 on regional anaesthesia in patients receiving antithrombotic or thrombolytic therapy. [[5]](#r5)[[56]](#r56)
+- ASRA's fifth edition reviews evidence published since 2018 on regional anaesthesia in patients receiving antithrombotic or thrombolytic therapy. [[5]](#r5)[[86]](#r86)
 - 'Low dose' and 'high dose' replace 'prophylactic' and 'therapeutic' to align with ESAIC/ESRA. [[6]](#r6) Interruption timelines are individualised by renal function and thrombosis risk, and neuraxial techniques are classified separately from deep plexus and peripheral blocks. [[6]](#r6)
-- The update adds recommendations on ordering and interpreting drug-specific laboratory tests in selected patients. [[57]](#r57)
+- The update adds recommendations on ordering and interpreting drug-specific laboratory tests in selected patients. [[87]](#r87)
 - Exact hold intervals are not reproduced here; check the original guideline before each decision. [[5]](#r5)
 
 ### Local anaesthetic systemic toxicity
 
-- The third ASRA LAST advisory (2018) updates lipid emulsion mechanisms (rapid partitioning, direct inotropy, post-conditioning), frequency estimates, and the preventive role of ultrasound guidance. [[58]](#r58)
-- The advisory also addresses local infiltration anaesthesia and liposomal bupivacaine; reported LAST frequency is lower in single-institution and registry data, but events still occur. [[58]](#r58)
-- ASRA published a revised 2020 LAST checklist based on user feedback and simulation studies. [[59]](#r59)
+- The third ASRA LAST advisory (2018) updates lipid emulsion mechanisms (rapid partitioning, direct inotropy, post-conditioning), frequency estimates, and the preventive role of ultrasound guidance. [[88]](#r88)
+- The advisory also addresses local infiltration anaesthesia and liposomal bupivacaine; reported LAST frequency is lower in single-institution and registry data, but events still occur. [[88]](#r88)
+- ASRA published a revised 2020 LAST checklist based on user feedback and simulation studies. [[89]](#r89)
 
 ### Safety and infection control
 
-- ASRA infection-control guidance (2025) covers patient risk factors, sterile technique, equipment, healthcare setting, implanted devices and diagnosis of infectious complications. [[60]](#r60)
-- Italian SIAARTI guidelines (2025) address neuraxial blocks in anticoagulated patients, dual guidance for peripheral nerve blocks, sterile field preparation and post-procedural monitoring. [[61]](#r61)
+- ASRA infection-control guidance (2025) covers patient risk factors, sterile technique, equipment, healthcare setting, implanted devices and diagnosis of infectious complications. [[90]](#r90)
+- Italian SIAARTI guidelines (2025) address neuraxial blocks in anticoagulated patients, dual guidance for peripheral nerve blocks, sterile field preparation and post-procedural monitoring. [[91]](#r91)
 
 ### Nomenclature and evidence
 
-- ASRA–ESRA Delphi (2024): strong consensus on 38 upper and lower limb block names; recommended template = nerve name + anatomical location. [[62]](#r62)
-- Hip and knee arthroplasty: peripheral nerve blocks were associated with lower odds of cognitive dysfunction, respiratory failure, cardiac complications, surgical site infection, thromboembolism and transfusion, and are recommended unless contraindicated. [[63]](#r63)
+- ASRA–ESRA Delphi (2024): strong consensus on 38 upper and lower limb block names; recommended template = nerve name + anatomical location. [[92]](#r92)
+- Hip and knee arthroplasty: peripheral nerve blocks were associated with lower odds of cognitive dysfunction, respiratory failure, cardiac complications, surgical site infection, thromboembolism and transfusion, and are recommended unless contraindicated. [[93]](#r93)
 - ASA 2026: fascial plane blocks strongly recommended after open cardiothoracic, abdominal, retroperitoneal and pelvic surgery and mastectomy, and recommended after minimally invasive abdominal procedures. [[7]](#r7)
 - ASA 2026: conditional recommendation for fascial plane blocks after minimally invasive cardiothoracic surgery and open hernia repair. [[7]](#r7)
 
@@ -266,23 +345,23 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 
 ### Interventional procedures and antithrombotics
 
-- ASIPP 2026: interventional techniques scored on five domains (anatomical, procedural, bleeding, antithrombotic, medical); of 50 procedures, 19 were low, 7 moderate and 24 high risk. [[64]](#r64)
-- The only dissent concerned the risk category of transforaminal epidural injections. [[64]](#r64)
+- ASIPP 2026: interventional techniques scored on five domains (anatomical, procedural, bleeding, antithrombotic, medical); of 50 procedures, 19 were low, 7 moderate and 24 high risk. [[94]](#r94)
+- The only dissent concerned the risk category of transforaminal epidural injections. [[94]](#r94)
 
 ### Sacroiliac joint pain (2025 multispecialty guideline)
 
-- 21 questions with complete committee consensus, endorsed by 21 organisations. [[65]](#r65)
-- Three societies dissented on patient selection: they preferred ≥75% relief from two blocks, rather than ≥50% relief from a single block, before lateral branch radiofrequency ablation. [[65]](#r65)
+- 21 questions with complete committee consensus, endorsed by 21 organisations. [[95]](#r95)
+- Three societies dissented on patient selection: they preferred ≥75% relief from two blocks, rather than ≥50% relief from a single block, before lateral branch radiofrequency ablation. [[95]](#r95)
 
 ### Corticosteroids in chronic pain injections (2026)
 
-- Imaging guidance improves the safety of stellate ganglion blocks, lower-extremity peripheral nerve blocks and some trigger-point sites. [[66]](#r66)
-- Non-particulate steroid added to local anaesthetic helps in cluster headache but not in other headaches; steroid may add benefit in TAP and ilioinguinal/iliohypogastric blocks for post-herniorrhaphy pain; benefit in trigger-point injections is minimal. [[66]](#r66)
+- Imaging guidance improves the safety of stellate ganglion blocks, lower-extremity peripheral nerve blocks and some trigger-point sites. [[96]](#r96)
+- Non-particulate steroid added to local anaesthetic helps in cluster headache but not in other headaches; steroid may add benefit in TAP and ilioinguinal/iliohypogastric blocks for post-herniorrhaphy pain; benefit in trigger-point injections is minimal. [[96]](#r96)
 
 ### Cancer pain and opioid use disorder
 
-- PACC (2025) gives evidence- and consensus-based recommendations for intrathecal drug delivery in cancer pain. [[67]](#r67)
-- Pregnant patients with opioid use disorder: SOAP/SMFM/ASRA framework for labour and post-delivery analgesia alongside buprenorphine or methadone management. [[54]](#r54)
+- PACC (2025) gives evidence- and consensus-based recommendations for intrathecal drug delivery in cancer pain. [[97]](#r97)
+- Pregnant patients with opioid use disorder: SOAP/SMFM/ASRA framework for labour and post-delivery analgesia alongside buprenorphine or methadone management. [[72]](#r72)
 
 <a id="icu"></a>
 
@@ -292,39 +371,39 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 
 ### Shock and haemodynamic monitoring (ESICM 2025)
 
-- Monitor skin perfusion with capillary refill time, complemented by skin temperature and mottling. [[68]](#r68)
-- With a central line, measure ScvO2 and the venous-arterial CO2 difference serially. [[68]](#r68) In persistent shock, assess fluid responsiveness before giving more fluid, preferring dynamic over static preload markers. [[68]](#r68)
-- Monitor cardiac output or stroke volume if there is no response to initial therapy; use an arterial catheter in refractory shock or on vasopressors. [[68]](#r68)
+- Monitor skin perfusion with capillary refill time, complemented by skin temperature and mottling. [[98]](#r98)
+- With a central line, measure ScvO2 and the venous-arterial CO2 difference serially. [[98]](#r98) In persistent shock, assess fluid responsiveness before giving more fluid, preferring dynamic over static preload markers. [[98]](#r98)
+- Monitor cardiac output or stroke volume if there is no response to initial therapy; use an arterial catheter in refractory shock or on vasopressors. [[98]](#r98)
 
 ### Fluid therapy (ESICM 2024–2025)
 
-- Crystalloids rather than albumin for volume expansion in general, in sepsis and perioperatively; isotonic saline rather than albumin in TBI; albumin rather than crystalloids in cirrhosis (all conditional). [[69]](#r69)
-- Balanced crystalloids rather than isotonic saline in critically ill patients in general and in sepsis (conditional, low certainty). [[69]](#r69)
-- Sepsis: up to 30 mL/kg crystalloid in the initial phase with frequent reassessment. [[70]](#r70) Haemorrhagic shock after trauma: restrictive fluid strategy. [[70]](#r70) Left-sided cardiogenic shock: fluid is not the primary treatment. [[70]](#r70)
-- After the acute phase: de-escalate fluids and use protocolised diuretic fluid removal; do not routinely use ultrafiltration without another indication for RRT. [[71]](#r71)
+- Crystalloids rather than albumin for volume expansion in general, in sepsis and perioperatively; isotonic saline rather than albumin in TBI; albumin rather than crystalloids in cirrhosis (all conditional). [[99]](#r99)
+- Balanced crystalloids rather than isotonic saline in critically ill patients in general and in sepsis (conditional, low certainty). [[99]](#r99)
+- Sepsis: up to 30 mL/kg crystalloid in the initial phase with frequent reassessment. [[100]](#r100) Haemorrhagic shock after trauma: restrictive fluid strategy. [[100]](#r100) Left-sided cardiogenic shock: fluid is not the primary treatment. [[100]](#r100)
+- After the acute phase: de-escalate fluids and use protocolised diuretic fluid removal; do not routinely use ultrafiltration without another indication for RRT. [[101]](#r101)
 
 ### Sepsis and corticosteroids
 
 - Surviving Sepsis Campaign 2026 adult guidelines were published in Critical Care Medicine. [[14]](#r14)
-- SCCM 2024: corticosteroids conditionally recommended for septic shock and for critically ill patients with ARDS, strongly recommended for hospitalised severe CAP, and not as high-dose/short-course therapy for septic shock. [[72]](#r72)
+- SCCM 2024: corticosteroids conditionally recommended for septic shock and for critically ill patients with ARDS, strongly recommended for hospitalised severe CAP, and not as high-dose/short-course therapy for septic shock. [[102]](#r102)
 
 ### ARDS and non-invasive respiratory support
 
-- ATS 2024 suggests corticosteroids, VV-ECMO in selected severe ARDS, neuromuscular blockers in early severe ARDS, and higher PEEP without recruitment manoeuvres in moderate–severe ARDS; it recommends against prolonged recruitment manoeuvres. [[73]](#r73)
-- ESICM 2023 ARDS guideline: 21 recommendations on definition, phenotyping, HFNO, NIV, tidal volume, PEEP and recruitment, prone position, neuromuscular blockade and ECLS. [[74]](#r74)
-- ATS 2026: HFNC strongly recommended (NIV or CPAP conditionally) for acute hypoxaemic respiratory failure; NIV strongly recommended for acute hypercapnic failure, with HFNC only for mild acidaemia (pH >7.25). [[75]](#r75)
-- HFNC or NIV for preoxygenation before intubation (strong); after extubation, HFNC for low-risk and NIV for high-risk patients. [[75]](#r75)
+- ATS 2024 suggests corticosteroids, VV-ECMO in selected severe ARDS, neuromuscular blockers in early severe ARDS, and higher PEEP without recruitment manoeuvres in moderate–severe ARDS; it recommends against prolonged recruitment manoeuvres. [[103]](#r103)
+- ESICM 2023 ARDS guideline: 21 recommendations on definition, phenotyping, HFNO, NIV, tidal volume, PEEP and recruitment, prone position, neuromuscular blockade and ECLS. [[104]](#r104)
+- ATS 2026: HFNC strongly recommended (NIV or CPAP conditionally) for acute hypoxaemic respiratory failure; NIV strongly recommended for acute hypercapnic failure, with HFNC only for mild acidaemia (pH >7.25). [[105]](#r105)
+- HFNC or NIV for preoxygenation before intubation (strong); after extubation, HFNC for low-risk and NIV for high-risk patients. [[105]](#r105)
 
 ### Sedation, airway and resuscitation
 
 - SCCM 2025 PADIS focused update: dexmedetomidine over propofol for sedation, enhanced mobilisation, and melatonin (conditional); no recommendation on benzodiazepines for anxiety or antipsychotics for delirium. [[8]](#r8)
-- SCCM 2023 RSI guideline for critically ill adults: one strong recommendation, seven conditional suggestions and two best-practice statements. [[76]](#r76)
-- AHA 2025 adult ALS includes guidance on double sequential defibrillation and head-up CPR. [[77]](#r77)
-- ESICM–ESPNIC 2025: 46 consensus statements on quantitative lung ultrasound in adult, paediatric and neonatal ICU. [[78]](#r78)
+- SCCM 2023 RSI guideline for critically ill adults: one strong recommendation, seven conditional suggestions and two best-practice statements. [[106]](#r106)
+- AHA 2025 adult ALS includes guidance on double sequential defibrillation and head-up CPR. [[107]](#r107)
+- ESICM–ESPNIC 2025: 46 consensus statements on quantitative lung ultrasound in adult, paediatric and neonatal ICU. [[108]](#r108)
 
 ### Very old patients
 
-- ESICM 2025: 48 statements and 2 checklists on goals of care, admission and treatment decisions, and post-discharge management for very old ICU patients. [[79]](#r79)
+- ESICM 2025: 48 statements and 2 checklists on goals of care, admission and treatment decisions, and post-discharge management for very old ICU patients. [[109]](#r109)
 
 <a id="tx"></a>
 
@@ -334,18 +413,18 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 
 ### Liver transplantation
 
-- ILTS ERAS4OLT (2022): systematic reviews of 32 enhanced-recovery elements and consensus statements for deceased and living donor liver transplantation. [[80]](#r80)
-- ERAS for liver transplantation: screen and treat malnutrition, omit routine nasogastric tubes and abdominal drains, consider early extubation, and use early oral intake, mobilisation and multimodal analgesia. [[81]](#r81)
-- ILTS/LICAGE 2026: cardiovascular assessment of candidates — 7 strong and 6 conditional recommendations. [[82]](#r82)
-- ILTS 2026 portopulmonary hypertension update: POPH can improve or resolve after transplantation, prompting reconsideration of transplantation in selected patients. [[83]](#r83)
+- ILTS ERAS4OLT (2022): systematic reviews of 32 enhanced-recovery elements and consensus statements for deceased and living donor liver transplantation. [[110]](#r110)
+- ERAS for liver transplantation: screen and treat malnutrition, omit routine nasogastric tubes and abdominal drains, consider early extubation, and use early oral intake, mobilisation and multimodal analgesia. [[111]](#r111)
+- ILTS/LICAGE 2026: cardiovascular assessment of candidates — 7 strong and 6 conditional recommendations. [[112]](#r112)
+- ILTS 2026 portopulmonary hypertension update: POPH can improve or resolve after transplantation, prompting reconsideration of transplantation in selected patients. [[113]](#r113)
 
 ### Living donors
 
-- ILTS–iLDLT 2025: 28 recommendations on preoperative donor safety, including donor age, BMI, hepatic steatosis and medical contraindications. [[84]](#r84)
+- ILTS–iLDLT 2025: 28 recommendations on preoperative donor safety, including donor age, BMI, hepatic steatosis and medical contraindications. [[114]](#r114)
 
 ### Fluids in cirrhosis
 
-- ESICM suggests albumin rather than crystalloids for volume expansion in cirrhosis. [[69]](#r69)
+- ESICM suggests albumin rather than crystalloids for volume expansion in cirrhosis. [[99]](#r99)
 
 <a id="amb"></a>
 
@@ -355,14 +434,14 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 
 ### SAMBA position statements
 
-- SAMBA 2024 updated perioperative glucose management in ambulatory surgery to cover new hypoglycaemic agents, insulin pumps and continuous glucose monitors. [[85]](#r85)
-- Cataract surgery: mostly topical or regional anaesthesia with minimal or no sedation, and extremely low risk. [[86]](#r86)
-- Class B facilities (sedation only): SAMBA supports having succinylcholine available for laryngospasm rescue, because the harm from untreated laryngospasm outweighs the unlikely risk of triggering MH. [[87]](#r87)
+- SAMBA 2024 updated perioperative glucose management in ambulatory surgery to cover new hypoglycaemic agents, insulin pumps and continuous glucose monitors. [[115]](#r115)
+- Cataract surgery: mostly topical or regional anaesthesia with minimal or no sedation, and extremely low risk. [[116]](#r116)
+- Class B facilities (sedation only): SAMBA supports having succinylcholine available for laryngospasm rescue, because the harm from untreated laryngospasm outweighs the unlikely risk of triggering MH. [[117]](#r117)
 
 ### Endoscopy sedation (ESGE/ESGENA 2026)
 
-- Consent for endoscopy should include sedation; high-risk patients need pre-assessment, a specific sedation regimen and enhanced monitoring; procedure complexity determines the level of care. [[88]](#r88)
-- The guideline includes a specific suggestion on sedation for patients taking GLP-1 receptor agonists. [[88]](#r88)
+- Consent for endoscopy should include sedation; high-risk patients need pre-assessment, a specific sedation regimen and enhanced monitoring; procedure complexity determines the level of care. [[118]](#r118)
+- The guideline includes a specific suggestion on sedation for patients taking GLP-1 receptor agonists. [[118]](#r118)
 
 ### Fasting and new drugs
 
@@ -377,22 +456,22 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 
 ### European bleeding guideline, 6th edition (2023)
 
-- Intubate without delay for airway obstruction, GCS ≤8, hypoventilation or hypoxaemia (1B), and avoid hypoxaemia (1A). [[89]](#r89)
-- Until bleeding is controlled and without brain injury: restricted volume replacement targeting SBP 80–90 mmHg (MAP 50–60) (1B). [[89]](#r89) Severe TBI (GCS ≤8): maintain MAP ≥80 mmHg (1C). [[89]](#r89)
-- Add noradrenaline if restricted fluids fail to reach target pressure; give dobutamine for myocardial dysfunction (1C). [[89]](#r89) Start with 0.9% saline or balanced crystalloid (1B). [[89]](#r89)
-- Target Hb 70–90 g/L if red cells are needed (1C), and actively warm to normothermia (1C). [[89]](#r89)
-- Tranexamic acid as soon as possible and within 3 h of injury: 1 g over 10 min, then 1 g over 8 h (1A); do not wait for viscoelastic results (1B). [[89]](#r89)
-- Expected massive haemorrhage: either fibrinogen concentrate/cryoprecipitate with red cells, or FFP:RBC ≥1:2 (1C), plus a high platelet:RBC ratio (2B). [[89]](#r89)
-- Give fibrinogen if Clauss fibrinogen ≤1.5 g/L or viscoelastic signs of deficit (1C), starting with 3–4 g. [[89]](#r89)
-- Keep platelets >50 × 10⁹/L with ongoing bleeding and >100 × 10⁹/L in TBI (2C). [[89]](#r89) Monitor ionised calcium and correct hypocalcaemia with calcium chloride (1C). [[89]](#r89)
-- Measure anti-Xa agent levels (drug-calibrated) or dabigatran by diluted thrombin time (2C); avoid routine platelet transfusion for patients on antiplatelet agents (1C). [[89]](#r89)
-- Thromboprophylaxis: intermittent pneumatic compression early, then combined pharmacological prophylaxis within 24 h of bleeding control (1C). [[89]](#r89)
+- Intubate without delay for airway obstruction, GCS ≤8, hypoventilation or hypoxaemia (1B), and avoid hypoxaemia (1A). [[119]](#r119)
+- Until bleeding is controlled and without brain injury: restricted volume replacement targeting SBP 80–90 mmHg (MAP 50–60) (1B). [[119]](#r119) Severe TBI (GCS ≤8): maintain MAP ≥80 mmHg (1C). [[119]](#r119)
+- Add noradrenaline if restricted fluids fail to reach target pressure; give dobutamine for myocardial dysfunction (1C). [[119]](#r119) Start with 0.9% saline or balanced crystalloid (1B). [[119]](#r119)
+- Target Hb 70–90 g/L if red cells are needed (1C), and actively warm to normothermia (1C). [[119]](#r119)
+- Tranexamic acid as soon as possible and within 3 h of injury: 1 g over 10 min, then 1 g over 8 h (1A); do not wait for viscoelastic results (1B). [[119]](#r119)
+- Expected massive haemorrhage: either fibrinogen concentrate/cryoprecipitate with red cells, or FFP:RBC ≥1:2 (1C), plus a high platelet:RBC ratio (2B). [[119]](#r119)
+- Give fibrinogen if Clauss fibrinogen ≤1.5 g/L or viscoelastic signs of deficit (1C), starting with 3–4 g. [[119]](#r119)
+- Keep platelets >50 × 10⁹/L with ongoing bleeding and >100 × 10⁹/L in TBI (2C). [[119]](#r119) Monitor ionised calcium and correct hypocalcaemia with calcium chloride (1C). [[119]](#r119)
+- Measure anti-Xa agent levels (drug-calibrated) or dabigatran by diluted thrombin time (2C); avoid routine platelet transfusion for patients on antiplatelet agents (1C). [[119]](#r119)
+- Thromboprophylaxis: intermittent pneumatic compression early, then combined pharmacological prophylaxis within 24 h of bleeding control (1C). [[119]](#r119)
 
 ### Prehospital and procedures
 
-- Italian multisociety consensus (2025) on prehospital blood product administration for life-threatening haemorrhage. [[90]](#r90)
-- Needle decompression fails to reach the pleural space in about one-third of cases on imaging studies; a 7 cm needle may suit right-sided tension pneumothorax at the 5th intercostal space midaxillary line or 2nd intercostal space midclavicular line. [[91]](#r91)
-- ESICM 2025 suggests a restrictive fluid strategy for haemorrhagic shock after blunt and penetrating trauma. [[70]](#r70)
+- Italian multisociety consensus (2025) on prehospital blood product administration for life-threatening haemorrhage. [[120]](#r120)
+- Needle decompression fails to reach the pleural space in about one-third of cases on imaging studies; a 7 cm needle may suit right-sided tension pneumothorax at the 5th intercostal space midaxillary line or 2nd intercostal space midclavicular line. [[121]](#r121)
+- ESICM 2025 suggests a restrictive fluid strategy for haemorrhagic shock after blunt and penetrating trauma. [[100]](#r100)
 
 <a id="geri"></a>
 
@@ -408,14 +487,14 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 
 ### Older trauma and ICU patients
 
-- WSES 2023: older trauma patients need frailty, drug-history and nutritional assessment with early trauma-team activation, and multimodal analgesia to limit opioid side effects. [[92]](#r92)
-- Give LMWH or UFH thromboprophylaxis as soon as possible in moderate- to high-risk older trauma patients, adjusted for renal function, weight and bleeding risk, and involve palliative care early. [[92]](#r92)
-- Delphi consensus (2025) on TBI in older adults: 44 statements on assessment, surgery, intensive care, discharge and rehabilitation. [[93]](#r93)
-- ESICM recommendations for very old ICU patients emphasise goals of care and shared decisions about admission and treatment. [[79]](#r79)
+- WSES 2023: older trauma patients need frailty, drug-history and nutritional assessment with early trauma-team activation, and multimodal analgesia to limit opioid side effects. [[122]](#r122)
+- Give LMWH or UFH thromboprophylaxis as soon as possible in moderate- to high-risk older trauma patients, adjusted for renal function, weight and bleeding risk, and involve palliative care early. [[122]](#r122)
+- Delphi consensus (2025) on TBI in older adults: 44 statements on assessment, surgery, intensive care, discharge and rehabilitation. [[123]](#r123)
+- ESICM recommendations for very old ICU patients emphasise goals of care and shared decisions about admission and treatment. [[109]](#r109)
 
 ### Hip and knee surgery
 
-- Peripheral nerve blocks for hip and knee arthroplasty are associated with less postoperative cognitive dysfunction. [[63]](#r63)
+- Peripheral nerve blocks for hip and knee arthroplasty are associated with less postoperative cognitive dysfunction. [[93]](#r93)
 - GDHT may be considered in hip fracture surgery (weak evidence). [[28]](#r28)
 
 <a id="renal"></a>
@@ -426,29 +505,29 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 
 ### Perioperative AKI (ADQI/POQI)
 
-- ADQI/POQI 2021: define PO-AKI as KDIGO AKI occurring within 7 days of an operation; KDIGO criteria present after day 7, with injury starting within the first 7 days, is postoperative acute kidney disease (PO-AKD). [[94]](#r94)
-- Perform a risk-based kidney health assessment before and after surgery, with method and frequency set by clinical judgement (grade D, strong). [[94]](#r94)
-- Stop ACE inhibitors and ARBs for at least 24 h before surgery, depending on the drug, to reduce perioperative hypotension and PO-AKI (grade D, weak); consider restarting them within 48 h in haemodynamically stable patients without PO-AKI. [[94]](#r94)
-- Intraoperatively: avoid restrictive or zero-balance fluid regimens in major elective surgery, use goal-directed haemodynamic therapy in high-risk patients (grade B, strong), keep MAP >65 mmHg, and use balanced crystalloids rather than 0.9% saline (grade C, strong). [[94]](#r94)
-- Postoperatively: treat hyperglycaemia to a target glucose &lt;180 mg/dL (&lt;10 mmol/L) (grade C, strong), and individualise ERAS elements such as NSAIDs and fluid balance to baseline PO-AKI risk. [[94]](#r94)
-- After PO-AKI, check kidney function within 1 month of discharge; every patient should have at least one kidney health assessment once the acute phase of AKI or AKD is over. [[94]](#r94)
-- Cardiac surgery-associated AKI (POQI/ERAS Cardiac 2023): 13 recommendations (4 preoperative, 4 intraoperative, 5 postoperative). [[95]](#r95) With no reliable treatment, the focus is presurgical kidney health, a cardiopulmonary bypass bundle, euvolaemia, EMR tools, point-of-care ultrasound and biomarkers, and goal-directed therapy that prioritises oxygen delivery over static physiological targets. [[95]](#r95)
-- Sepsis-associated AKI (ADQI 28, 2023): KDIGO AKI occurring within 7 days of sepsis onset by Sepsis-3 criteria. [[96]](#r96)
+- ADQI/POQI 2021: define PO-AKI as KDIGO AKI occurring within 7 days of an operation; KDIGO criteria present after day 7, with injury starting within the first 7 days, is postoperative acute kidney disease (PO-AKD). [[124]](#r124)
+- Perform a risk-based kidney health assessment before and after surgery, with method and frequency set by clinical judgement (grade D, strong). [[124]](#r124)
+- Stop ACE inhibitors and ARBs for at least 24 h before surgery, depending on the drug, to reduce perioperative hypotension and PO-AKI (grade D, weak); consider restarting them within 48 h in haemodynamically stable patients without PO-AKI. [[124]](#r124)
+- Intraoperatively: avoid restrictive or zero-balance fluid regimens in major elective surgery, use goal-directed haemodynamic therapy in high-risk patients (grade B, strong), keep MAP >65 mmHg, and use balanced crystalloids rather than 0.9% saline (grade C, strong). [[124]](#r124)
+- Postoperatively: treat hyperglycaemia to a target glucose &lt;180 mg/dL (&lt;10 mmol/L) (grade C, strong), and individualise ERAS elements such as NSAIDs and fluid balance to baseline PO-AKI risk. [[124]](#r124)
+- After PO-AKI, check kidney function within 1 month of discharge; every patient should have at least one kidney health assessment once the acute phase of AKI or AKD is over. [[124]](#r124)
+- Cardiac surgery-associated AKI (POQI/ERAS Cardiac 2023): 13 recommendations (4 preoperative, 4 intraoperative, 5 postoperative). [[125]](#r125) With no reliable treatment, the focus is presurgical kidney health, a cardiopulmonary bypass bundle, euvolaemia, EMR tools, point-of-care ultrasound and biomarkers, and goal-directed therapy that prioritises oxygen delivery over static physiological targets. [[125]](#r125)
+- Sepsis-associated AKI (ADQI 28, 2023): KDIGO AKI occurring within 7 days of sepsis onset by Sepsis-3 criteria. [[126]](#r126)
 
 ### Contrast media (ACR/NKF consensus)
 
-- The AKI risk of intravenous iodinated contrast has been overstated, mainly because older studies lacked controls to separate contrast-induced AKI (caused by contrast) from contrast-associated AKI (coincident with it). [[97]](#r97)
-- Prophylactic intravenous normal saline is indicated for patients with AKI or eGFR &lt;30 mL/min/1.73 m² not on maintenance dialysis; at eGFR 30–44 it may be considered in individual high-risk circumstances. [[97]](#r97)
-- Gadolinium: NSF risk from group II agents in advanced kidney disease is very low (zero events after 4931 administrations at eGFR &lt;30). [[98]](#r98) The harm of delaying or withholding group II/III agents may outweigh NSF risk, and starting or altering dialysis because of them is likely unnecessary. [[98]](#r98)
+- The AKI risk of intravenous iodinated contrast has been overstated, mainly because older studies lacked controls to separate contrast-induced AKI (caused by contrast) from contrast-associated AKI (coincident with it). [[127]](#r127)
+- Prophylactic intravenous normal saline is indicated for patients with AKI or eGFR &lt;30 mL/min/1.73 m² not on maintenance dialysis; at eGFR 30–44 it may be considered in individual high-risk circumstances. [[127]](#r127)
+- Gadolinium: NSF risk from group II agents in advanced kidney disease is very low (zero events after 4931 administrations at eGFR &lt;30). [[128]](#r128) The harm of delaying or withholding group II/III agents may outweigh NSF risk, and starting or altering dialysis because of them is likely unnecessary. [[128]](#r128)
 
 ### Kidney transplantation
 
-- ASA Committee on Transplant Anesthesia (2021): avoid starch solutions in kidney donors and recipients; no evidence supports routine albumin. [[99]](#r99)
-- Balanced crystalloids such as lactated Ringer's cause less acidosis and may cause less hyperkalaemia than 0.9% saline; central venous pressure is only weakly supported for assessing fluid status. [[99]](#r99)
-- Delayed graft function occurs in up to 40% of deceased donor kidney transplants and predicts poorer graft and overall survival. [[100]](#r100) Candidate perioperative measures are glycaemic control, patient blood management, specific blood pressure targets, fluid and electrolyte management and intraoperative diuretics. [[100]](#r100)
-- Review (2024): delayed graft function can occur if MAP falls below 70 mmHg, and several studies recommend MAP 80–110 mmHg. [[101]](#r101)
-- Succinylcholine can be given when serum potassium is &lt;5 mEq/L. [[101]](#r101) Clearance of the sugammadex–rocuronium complex is reduced in ESRD, but sugammadex appears safe and effective in renal transplant recipients. [[101]](#r101)
-- Common practices: 250 mL of 20% mannitol before reperfusion and furosemide 3–5 mg/kg 10–15 min before clamp release, although evidence for both is limited; keep perioperative glucose at 140–180 mg/dL. [[101]](#r101)
+- ASA Committee on Transplant Anesthesia (2021): avoid starch solutions in kidney donors and recipients; no evidence supports routine albumin. [[129]](#r129)
+- Balanced crystalloids such as lactated Ringer's cause less acidosis and may cause less hyperkalaemia than 0.9% saline; central venous pressure is only weakly supported for assessing fluid status. [[129]](#r129)
+- Delayed graft function occurs in up to 40% of deceased donor kidney transplants and predicts poorer graft and overall survival. [[130]](#r130) Candidate perioperative measures are glycaemic control, patient blood management, specific blood pressure targets, fluid and electrolyte management and intraoperative diuretics. [[130]](#r130)
+- Review (2024): delayed graft function can occur if MAP falls below 70 mmHg, and several studies recommend MAP 80–110 mmHg. [[131]](#r131)
+- Succinylcholine can be given when serum potassium is &lt;5 mEq/L. [[131]](#r131) Clearance of the sugammadex–rocuronium complex is reduced in ESRD, but sugammadex appears safe and effective in renal transplant recipients. [[131]](#r131)
+- Common practices: 250 mL of 20% mannitol before reperfusion and furosemide 3–5 mg/kg 10–15 min before clamp release, although evidence for both is limited; keep perioperative glucose at 140–180 mg/dL. [[131]](#r131)
 
 ### Hyperkalaemia
 
@@ -463,31 +542,31 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 | Other agents | IV sodium bicarbonate not used routinely; SZC for K+ ≥6.5 and considered for 6.0–6.4; calcium resonium no longer routine |
 | Monitoring | Serum K+ at least 1, 2, 4, 6 and 24 h after treating moderate or severe hyperkalaemia |
 
-Acute hyperkalaemia in adults [[102]](#r102)
+Acute hyperkalaemia in adults [[132]](#r132)
 
-- Emergency review (2026): IV calcium is primarily indicated with ECG changes or K+ ≥6.5 mmol/L; insulin–glucose carries a considerable risk of later hypoglycaemia, particularly in non-diabetic patients with low baseline glucose. [[103]](#r103)
-- Sodium polystyrene sulfonate is no longer recommended because of questionable efficacy and gastrointestinal adverse events; haemodialysis is the definitive option in refractory cases or end-stage renal disease. [[103]](#r103)
-- In a UK cohort of 1,284 emergency patients given insulin–dextrose, hypoglycaemia (&lt;4 mmol/L) occurred within 6 h in 19.4%, and repeated doses raised the risk (OR 2.94). [[104]](#r104)
-- Hourly capillary glucose for up to 6 h after insulin, plus SZC for moderate hyperkalaemia, reduced iatrogenic hypoglycaemia by 73% in a renal centre. [[105]](#r105)
+- Emergency review (2026): IV calcium is primarily indicated with ECG changes or K+ ≥6.5 mmol/L; insulin–glucose carries a considerable risk of later hypoglycaemia, particularly in non-diabetic patients with low baseline glucose. [[133]](#r133)
+- Sodium polystyrene sulfonate is no longer recommended because of questionable efficacy and gastrointestinal adverse events; haemodialysis is the definitive option in refractory cases or end-stage renal disease. [[133]](#r133)
+- In a UK cohort of 1,284 emergency patients given insulin–dextrose, hypoglycaemia (&lt;4 mmol/L) occurred within 6 h in 19.4%, and repeated doses raised the risk (OR 2.94). [[134]](#r134)
+- Hourly capillary glucose for up to 6 h after insulin, plus SZC for moderate hyperkalaemia, reduced iatrogenic hypoglycaemia by 73% in a renal centre. [[135]](#r135)
 
 ### Hyponatraemia
 
-- European guideline (ESICM/ESE/ERBP 2014): hyponatraemia is serum sodium &lt;135 mmol/L, the most common disorder of body fluid and electrolyte balance. [[106]](#r106)
-- Severe symptoms: European and US/Irish guidance both use bolus hypertonic saline to raise sodium by 5 mmol/L (European) or 4–6 mmol/L (US/Irish) within a few hours. [[107]](#r107)
-- Give 3% sodium chloride as a 100–150 mL intravenous bolus or continuous infusion with frequent biochemical monitoring; rapid intermittent bolus is preferred for symptomatic hyponatraemia. [[108]](#r108)
-- High risk of osmotic demyelination (sodium ≤105 mmol/L, alcohol use disorder, hypokalaemia, malnutrition, advanced liver disease): correct by no more than 8 mmol/L in any 24 h, with a minimum daily goal of 4–6 mmol/L. [[107]](#r107) Without these risk factors, 8–12 mmol/L on day 1 is more than necessary but unlikely to harm if the 48-h rise stays ≤18 mmol/L. [[107]](#r107)
-- Prevent or reverse overcorrection by replacing urinary water losses or stopping them with desmopressin. [[107]](#r107)
-- Mild asymptomatic hyponatraemia: adequate solute intake and initial fluid restriction of 500 mL/day. [[108]](#r108) Almost half of SIADH patients do not respond to fluid restriction; urea and tolvaptan are the most effective second-line therapies. [[108]](#r108)
-- Meta-analysis (43 studies, 2026): overcorrection of chronic hyponatraemia was associated with neurological complications (OR 4.23) but lower mortality (OR 0.67); certainty of evidence very low. [[109]](#r109)
+- European guideline (ESICM/ESE/ERBP 2014): hyponatraemia is serum sodium &lt;135 mmol/L, the most common disorder of body fluid and electrolyte balance. [[136]](#r136)
+- Severe symptoms: European and US/Irish guidance both use bolus hypertonic saline to raise sodium by 5 mmol/L (European) or 4–6 mmol/L (US/Irish) within a few hours. [[137]](#r137)
+- Give 3% sodium chloride as a 100–150 mL intravenous bolus or continuous infusion with frequent biochemical monitoring; rapid intermittent bolus is preferred for symptomatic hyponatraemia. [[138]](#r138)
+- High risk of osmotic demyelination (sodium ≤105 mmol/L, alcohol use disorder, hypokalaemia, malnutrition, advanced liver disease): correct by no more than 8 mmol/L in any 24 h, with a minimum daily goal of 4–6 mmol/L. [[137]](#r137) Without these risk factors, 8–12 mmol/L on day 1 is more than necessary but unlikely to harm if the 48-h rise stays ≤18 mmol/L. [[137]](#r137)
+- Prevent or reverse overcorrection by replacing urinary water losses or stopping them with desmopressin. [[137]](#r137)
+- Mild asymptomatic hyponatraemia: adequate solute intake and initial fluid restriction of 500 mL/day. [[138]](#r138) Almost half of SIADH patients do not respond to fluid restriction; urea and tolvaptan are the most effective second-line therapies. [[138]](#r138)
+- Meta-analysis (43 studies, 2026): overcorrection of chronic hyponatraemia was associated with neurological complications (OR 4.23) but lower mortality (OR 0.67); certainty of evidence very low. [[139]](#r139)
 
 ### Renal replacement therapy in the ICU (German–Austrian guideline 2026)
 
-- Start RRT immediately for life-threatening fluid, acid–base or electrolyte changes; otherwise use conservative measures with regular re-evaluation, and do not start RRT solely to enhance renal recovery. [[110]](#r110)
-- Continuous and intermittent RRT give similar survival; prefer continuous or prolonged modalities in haemodynamically unstable patients, and adapt RRT to maintain serum osmolality when intracranial pressure is raised. [[110]](#r110)
-- Regional citrate and systemic heparin anticoagulation give similar outcomes; prefer citrate when heparin is contraindicated or bleeding risk is high. [[110]](#r110) Shock or liver failure is not an absolute contraindication to citrate if lactate and ionised and total calcium are monitored. [[110]](#r110)
-- Citrate accumulation causes high anion gap metabolic acidosis with a raised total/ionised calcium ratio; switch to no or heparin anticoagulation with bicarbonate buffer. [[110]](#r110)
-- CRRT dose 20–25 mL/kg/h, typically prescribed as 25–30 mL/kg/h to cover interruptions; high-volume haemofiltration is not recommended in sepsis. [[110]](#r110)
-- Urine output guides stopping RRT; a spontaneous urine output of 300–600 mL/day without diuretics may indicate readiness. [[110]](#r110)
+- Start RRT immediately for life-threatening fluid, acid–base or electrolyte changes; otherwise use conservative measures with regular re-evaluation, and do not start RRT solely to enhance renal recovery. [[140]](#r140)
+- Continuous and intermittent RRT give similar survival; prefer continuous or prolonged modalities in haemodynamically unstable patients, and adapt RRT to maintain serum osmolality when intracranial pressure is raised. [[140]](#r140)
+- Regional citrate and systemic heparin anticoagulation give similar outcomes; prefer citrate when heparin is contraindicated or bleeding risk is high. [[140]](#r140) Shock or liver failure is not an absolute contraindication to citrate if lactate and ionised and total calcium are monitored. [[140]](#r140)
+- Citrate accumulation causes high anion gap metabolic acidosis with a raised total/ionised calcium ratio; switch to no or heparin anticoagulation with bicarbonate buffer. [[140]](#r140)
+- CRRT dose 20–25 mL/kg/h, typically prescribed as 25–30 mL/kg/h to cover interruptions; high-volume haemofiltration is not recommended in sepsis. [[140]](#r140)
+- Urine output guides stopping RRT; a spontaneous urine output of 300–600 mL/day without diuretics may indicate readiness. [[140]](#r140)
 
 <a id="spec"></a>
 
@@ -497,34 +576,34 @@ Acute hyperkalaemia in adults [[102]](#r102)
 
 ### Electroconvulsive therapy
 
-- ECT is performed under general anaesthesia with muscle relaxation to prevent injury from the tonic-clonic seizure; hypnotics ensure amnesia and unconsciousness during paralysis. [[111]](#r111)
-- All established hypnotics can be used, short-acting or reversible relaxants are preferred, and transient haemodynamic instability can occur; ECT can be inpatient or outpatient. [[112]](#r112)
-- No consensus on the optimal agents: ketamine showed an antidepressant effect but cardiovascular side effects and longer recovery; remifentanil did not affect seizure quality; dexmedetomidine pretreatment reduced the hyperdynamic response but prolonged recovery. [[113]](#r113)
-- BIS-guided anaesthesia or a delay between induction and stimulus improved seizure quality, presumably by avoiding high concentrations of anticonvulsant hypnotics. [[113]](#r113)
-- Network meta-analysis (33 RCTs, 1898 patients): no anaesthetic can be specifically recommended; ketamine ranked first for response and remission but with more adverse events, and no agent was better for cognition. [[114]](#r114)
-- Lower methohexital (median 0.82 vs 0.87 mg/kg) and succinylcholine (0.33 vs 0.53 mg/kg) doses were associated with more insufficient initial sedation and postictal agitation, with similar response and cognitive outcomes. [[115]](#r115)
-- According to the American Psychiatric Association, ECT has no absolute contraindications, although some conditions carry relatively high risk. [[116]](#r116)
+- ECT is performed under general anaesthesia with muscle relaxation to prevent injury from the tonic-clonic seizure; hypnotics ensure amnesia and unconsciousness during paralysis. [[141]](#r141)
+- All established hypnotics can be used, short-acting or reversible relaxants are preferred, and transient haemodynamic instability can occur; ECT can be inpatient or outpatient. [[142]](#r142)
+- No consensus on the optimal agents: ketamine showed an antidepressant effect but cardiovascular side effects and longer recovery; remifentanil did not affect seizure quality; dexmedetomidine pretreatment reduced the hyperdynamic response but prolonged recovery. [[143]](#r143)
+- BIS-guided anaesthesia or a delay between induction and stimulus improved seizure quality, presumably by avoiding high concentrations of anticonvulsant hypnotics. [[143]](#r143)
+- Network meta-analysis (33 RCTs, 1898 patients): no anaesthetic can be specifically recommended; ketamine ranked first for response and remission but with more adverse events, and no agent was better for cognition. [[144]](#r144)
+- Lower methohexital (median 0.82 vs 0.87 mg/kg) and succinylcholine (0.33 vs 0.53 mg/kg) doses were associated with more insufficient initial sedation and postictal agitation, with similar response and cognitive outcomes. [[145]](#r145)
+- According to the American Psychiatric Association, ECT has no absolute contraindications, although some conditions carry relatively high risk. [[146]](#r146)
 
 ### MRI safety
 
-- ASA practice advisory on anaesthetic care for magnetic resonance imaging: updated report, Anesthesiology 2015. [[117]](#r117)
-- ACR zones: Zone I public areas, Zone II screening, Zone III restricted control room, Zone IV magnet room (highest risk). [[118]](#r118) Staff working in Zones III and IV need MR safety training and screening. [[118]](#r118)
-- Devices are labelled MR Safe, MR Conditional or MR Unsafe (ASTM F2503); ferromagnetic objects become projectiles, and ferromagnetic detectors help screening. [[118]](#r118)
-- Thermal burns account for more than 70% of MRI complications, so patients should change into MR-safe clothing. [[118]](#r118) FDA limits whole-body SAR to 4.0 W/kg with normal thermoregulation and 1.5 W/kg in all other cases. [[118]](#r118)
-- Paediatric MRI: propofol infusion with or without dexmedetomidine appears ideal (spontaneous breathing, fast turnover), and intranasal dexmedetomidine is the most effective non-intravenous option. [[119]](#r119)
+- ASA practice advisory on anaesthetic care for magnetic resonance imaging: updated report, Anesthesiology 2015. [[147]](#r147)
+- ACR zones: Zone I public areas, Zone II screening, Zone III restricted control room, Zone IV magnet room (highest risk). [[148]](#r148) Staff working in Zones III and IV need MR safety training and screening. [[148]](#r148)
+- Devices are labelled MR Safe, MR Conditional or MR Unsafe (ASTM F2503); ferromagnetic objects become projectiles, and ferromagnetic detectors help screening. [[148]](#r148)
+- Thermal burns account for more than 70% of MRI complications, so patients should change into MR-safe clothing. [[148]](#r148) FDA limits whole-body SAR to 4.0 W/kg with normal thermoregulation and 1.5 W/kg in all other cases. [[148]](#r148)
+- Paediatric MRI: propofol infusion with or without dexmedetomidine appears ideal (spontaneous breathing, fast turnover), and intranasal dexmedetomidine is the most effective non-intravenous option. [[149]](#r149)
 
 ### Non-operating room anaesthesia (NORA)
 
-- NORA has higher morbidity and mortality than OR cases, with a higher proportion of death claims and complications from inadequate oxygenation, and adverse events more often preventable. [[120]](#r120)
-- Recurring systems problems: insufficient lighting, noise, cramped workspace, restricted patient access, old or unfamiliar equipment, unfamiliar teams and limited preoperative evaluation. [[120]](#r120)
-- ASA statement (amended 2023): reliable oxygen with a backup of at least a full E cylinder, suction, scavenging where volatile agents are used, enough outlets (isolated power or ground-fault interrupters in wet locations), adequate lighting with battery backup and enough space. [[121]](#r121)
-- Each location also needs a self-inflating bag able to deliver at least 90% oxygen, an emergency cart with defibrillator, capnography per ASA basic monitoring standards, and postanaesthesia care to ASA standards. [[121]](#r121)
-- APSF 2022 Stoelting Conference consensus: 42 recommendations in 7 domains (facility; equipment, medications and supplies; staff and teamwork; preprocedural; intraprocedural; postprocedural; continuous quality improvement). [[122]](#r122)[[123]](#r123)
-- These include immediately available succinylcholine or equivalent, lipid emulsion where local anaesthetic is used beyond skin infiltration, MRI-safe equipment, visible crisis manuals, at least two staff with ACLS/BLS/PALS certification, and periodic emergency simulations. [[123]](#r123)
+- NORA has higher morbidity and mortality than OR cases, with a higher proportion of death claims and complications from inadequate oxygenation, and adverse events more often preventable. [[150]](#r150)
+- Recurring systems problems: insufficient lighting, noise, cramped workspace, restricted patient access, old or unfamiliar equipment, unfamiliar teams and limited preoperative evaluation. [[150]](#r150)
+- ASA statement (amended 2023): reliable oxygen with a backup of at least a full E cylinder, suction, scavenging where volatile agents are used, enough outlets (isolated power or ground-fault interrupters in wet locations), adequate lighting with battery backup and enough space. [[151]](#r151)
+- Each location also needs a self-inflating bag able to deliver at least 90% oxygen, an emergency cart with defibrillator, capnography per ASA basic monitoring standards, and postanaesthesia care to ASA standards. [[151]](#r151)
+- APSF 2022 Stoelting Conference consensus: 42 recommendations in 7 domains (facility; equipment, medications and supplies; staff and teamwork; preprocedural; intraprocedural; postprocedural; continuous quality improvement). [[152]](#r152)[[153]](#r153)
+- These include immediately available succinylcholine or equivalent, lipid emulsion where local anaesthetic is used beyond skin infiltration, MRI-safe equipment, visible crisis manuals, at least two staff with ACLS/BLS/PALS certification, and periodic emergency simulations. [[153]](#r153)
 
 ### Deceased organ donor management
 
-- SCCM/ACCP/AOPO 2015 consensus on managing the potential organ donor covers 13 areas (death determination, DCD, authorisation, haemodynamics, hormone replacement and organ-specific care); it is ungraded because the evidence is mostly observational. [[124]](#r124)
+- SCCM/ACCP/AOPO 2015 consensus on managing the potential organ donor covers 13 areas (death determination, DCD, authorisation, haemodynamics, hormone replacement and organ-specific care); it is ungraded because the evidence is mostly observational. [[154]](#r154)
 
 | Target | SCCM/ACCP/AOPO 2015 | JHLT 2020 | Canada 2020 |
 |---|---|---|---|
@@ -533,13 +612,13 @@ Acute hyperkalaemia in adults [[102]](#r102)
 | Ventilation | Low-stretch strategy, recruit atelectasis | Vt 6–8 mL/kg IBW, PEEP 8–10 cmH2O | Vt 6–8 mL/kg IBW, PEEP 8 cmH2O |
 | Serum sodium | 130–150 mEq/L | 135–150 mEq/L | 135–155 mEq/L |
 
-Brain-dead donor targets compared in a 2026 review [[125]](#r125)
+Brain-dead donor targets compared in a 2026 review [[155]](#r155)
 
-- A multicentre RCT of 838 vasopressor-dependent brain-dead donors found levothyroxine did not increase hearts transplanted and caused more severe hypertension and tachycardia. [[125]](#r125)
-- Low-dose hydrocortisone (300 mg IV, then 100 mg every 8 h) was non-inferior to methylprednisolone 15 mg/kg for donor haemodynamics and organ yield, with lower insulin requirements. [[125]](#r125)
-- Controlled hypothermia (34–35 °C) from brain death declaration reduced delayed kidney graft function in a 370-donor RCT, without changing recovery of other organs. [[125]](#r125)
-- Vasopressin is not clearly superior to norepinephrine but is catecholamine-sparing when combined with it. [[125]](#r125)
-- Haemodynamic instability and elevated serum sodium in brain-dead donors are linked to poorer liver transplant outcomes. [[126]](#r126)
+- A multicentre RCT of 838 vasopressor-dependent brain-dead donors found levothyroxine did not increase hearts transplanted and caused more severe hypertension and tachycardia. [[155]](#r155)
+- Low-dose hydrocortisone (300 mg IV, then 100 mg every 8 h) was non-inferior to methylprednisolone 15 mg/kg for donor haemodynamics and organ yield, with lower insulin requirements. [[155]](#r155)
+- Controlled hypothermia (34–35 °C) from brain death declaration reduced delayed kidney graft function in a 370-donor RCT, without changing recovery of other organs. [[155]](#r155)
+- Vasopressin is not clearly superior to norepinephrine but is catecholamine-sparing when combined with it. [[155]](#r155)
+- Haemodynamic instability and elevated serum sodium in brain-dead donors are linked to poorer liver transplant outcomes. [[156]](#r156)
 
 <a id="refs"></a>
 
@@ -595,79 +674,109 @@ Brain-dead donor targets compared in a 2026 review [[125]](#r125)
 48. <a id="r48"></a>[2022 Society of Critical Care Medicine Clinical Practice Guidelines on Prevention and Management of Pain, Agitation, Neuromuscular Blockade, and Delirium in Critically Ill Pediatric Patients With Consideration of the ICU Environment and Early Mobility](<https://pubmed.ncbi.nlm.nih.gov/35119438/>). Smith et al. Pediatr Crit Care Med 2022;23:e74-e110 [doi:10.1097/PCC.0000000000002873](https://doi.org/10.1097/PCC.0000000000002873)（核對依據：摘要）
 49. <a id="r49"></a>[Executive Summary of Recommendations and Expert Consensus for Plasma and Platelet Transfusion Practice in Critically Ill Children: From the Transfusion and Anemia EXpertise Initiative-Control/Avoidance of Bleeding (TAXI-CAB)](<https://pubmed.ncbi.nlm.nih.gov/34989711/>). Nellis et al. Pediatr Crit Care Med 2022;23:34-51 [doi:10.1097/PCC.0000000000002851](https://doi.org/10.1097/PCC.0000000000002851)（核對依據：摘要）
 50. <a id="r50"></a>[Pediatric traumatic hemorrhagic shock consensus conference recommendations](<https://pubmed.ncbi.nlm.nih.gov/36245074/>). Russell et al. J Trauma Acute Care Surg 2023;94:S2-S10 [doi:10.1097/TA.0000000000003805](https://doi.org/10.1097/TA.0000000000003805)（核對依據：摘要）
-51. <a id="r51"></a>[The Society for Obstetric Anesthesia and Perinatology Interdisciplinary Consensus Statement on Neuraxial Procedures in Obstetric Patients With Thrombocytopenia](<https://pubmed.ncbi.nlm.nih.gov/33861047/>). Bauer et al. Anesth Analg 2021;132:1531-1544 [doi:10.1213/ANE.0000000000005355](https://doi.org/10.1213/ANE.0000000000005355)（核對依據：摘要）
-52. <a id="r52"></a>[Delphi consensus recommendations for neuraxial anesthesia in adults with platelet disorders and coagulation defects: communication from the ISTH SSC Subcommittee on von Willebrand Factor](<https://pubmed.ncbi.nlm.nih.gov/39952359/>). Peterson et al. J Thromb Haemost 2025;23:2039-2049 [doi:10.1016/j.jtha.2025.01.019](https://doi.org/10.1016/j.jtha.2025.01.019)（核對依據：摘要）
-53. <a id="r53"></a>[Society for Obstetric Anesthesia and Perinatology: Consensus Statement and Recommendations for Enhanced Recovery After Cesarean](<https://pubmed.ncbi.nlm.nih.gov/33177330/>). Bollag et al. Anesth Analg 2021;132:1362-1377 [doi:10.1213/ANE.0000000000005257](https://doi.org/10.1213/ANE.0000000000005257)（核對依據：摘要）
-54. <a id="r54"></a>[Consensus Statement on Pain Management for Pregnant Patients with Opioid-Use Disorder from the Society for Obstetric Anesthesia and Perinatology, Society for Maternal-Fetal Medicine, and American Society of Regional Anesthesia and Pain Medicine](<https://pubmed.ncbi.nlm.nih.gov/39504271/>). Lim et al. Anesth Analg 2025;140:1318-1346 [doi:10.1213/ANE.0000000000007237](https://doi.org/10.1213/ANE.0000000000007237)（核對依據：摘要）
-55. <a id="r55"></a>[European minimum standards for obstetric analgesia and anaesthesia departments: An experts' consensus](<https://pubmed.ncbi.nlm.nih.gov/33074944/>). Guasch et al. Eur J Anaesthesiol 2020;37:1115-1125 [doi:10.1097/EJA.0000000000001362](https://doi.org/10.1097/EJA.0000000000001362)（核對依據：摘要）
-56. <a id="r56"></a>[Regional Anesthesia in the Patient Receiving Antithrombotic or Thrombolytic Therapy: ASRA Evidence-Based Guidelines (fifth edition) — society announcement](<https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2025/01/31/regional-anesthesia-in-the-patient-receiving-antithrombotic-or-thrombolytic-therapy-american-society-of-regional-anesthesia-and-pain-medicine-evidence-based-guidelines-(fifth-edition)>). ASRA Pain Medicine, 2025-01-31（核對依據：網頁）
-57. <a id="r57"></a>[ASRA updates guidelines on regional anesthesia with anticoagulants (news report)](<https://www.anesthesiologynews.com/PrintArticle/76379>). Anesthesiology News（核對依據：網頁）
-58. <a id="r58"></a>[The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local Anesthetic Systemic Toxicity: Executive Summary 2017](<https://pubmed.ncbi.nlm.nih.gov/29356773/>). Neal et al. Reg Anesth Pain Med 2018;43:113-123 [doi:10.1097/AAP.0000000000000720](https://doi.org/10.1097/AAP.0000000000000720)（核對依據：摘要）
-59. <a id="r59"></a>[American Society of Regional Anesthesia and Pain Medicine Local Anesthetic Systemic Toxicity checklist: 2020 version](<https://pubmed.ncbi.nlm.nih.gov/33148630/>). Neal et al. Reg Anesth Pain Med 2021;46:81-82 [doi:10.1136/rapm-2020-101986](https://doi.org/10.1136/rapm-2020-101986)（核對依據：摘要）
-60. <a id="r60"></a>[ASRA Pain Medicine consensus practice infection control guidelines for regional anesthesia and pain medicine](<https://pubmed.ncbi.nlm.nih.gov/39837579/>). Provenzano et al. Reg Anesth Pain Med 2025 [doi:10.1136/rapm-2024-105651](https://doi.org/10.1136/rapm-2024-105651)（核對依據：摘要）
-61. <a id="r61"></a>[Enhancing Safety in Regional Anesthesia: Guidelines from the Italian Society of Anesthesia, Analgesia, Resuscitation and Intensive Care (SIAARTI)](<https://pubmed.ncbi.nlm.nih.gov/40361224/>). Torrano et al. J Anesth Analg Crit Care 2025;5:26 [doi:10.1186/s44158-025-00245-y](https://doi.org/10.1186/s44158-025-00245-y)（核對依據：摘要）
-62. <a id="r62"></a>[Standardizing nomenclature in regional anesthesia: an ASRA-ESRA Delphi consensus study of upper and lower limb nerve blocks](<https://pubmed.ncbi.nlm.nih.gov/38050174/>). El-Boghdadly et al. Reg Anesth Pain Med 2024;49:782-792 [doi:10.1136/rapm-2023-104884](https://doi.org/10.1136/rapm-2023-104884)（核對依據：摘要）
-63. <a id="r63"></a>[Peripheral nerve block anesthesia/analgesia for patients undergoing primary hip and knee arthroplasty: recommendations from the International Consensus on Anesthesia-Related Outcomes after Surgery (ICAROS) group based on a systematic review and meta-analysis of current literature](<https://pubmed.ncbi.nlm.nih.gov/34433647/>). Memtsoudis et al. Reg Anesth Pain Med 2021;46:971-985 [doi:10.1136/rapm-2021-102750](https://doi.org/10.1136/rapm-2021-102750)（核對依據：摘要）
-64. <a id="r64"></a>[Perioperative Management of Antiplatelet and Anticoagulant Therapy in Patients Undergoing Interventional Techniques: A Critical and Analytical Summary of the 2024 Guidelines of the American Society of Interventional Pain Physicians (ASIPP)](<https://pubmed.ncbi.nlm.nih.gov/42804307/>). Manchikanti et al. Pain Physician 2026;29:E591-E613（核對依據：摘要）
-65. <a id="r65"></a>[Consensus practice guidelines on sacroiliac joint complex pain from a multispecialty, international working group](<https://pubmed.ncbi.nlm.nih.gov/41318933/>). McCormick et al. Pain Med 2025;26:817-917 [doi:10.1093/pm/pnaf129](https://doi.org/10.1093/pm/pnaf129)（核對依據：摘要）
-66. <a id="r66"></a>[Use of corticosteroids for adult chronic pain interventions: sympathetic and peripheral nerve blocks, trigger point injections - guidelines from the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, the American Society of Interventional Pain Physicians, and the International Pain and Spine Intervention Society](<https://pubmed.ncbi.nlm.nih.gov/39019502/>). Benzon et al. Reg Anesth Pain Med 2026;51:642-659 [doi:10.1136/rapm-2024-105593](https://doi.org/10.1136/rapm-2024-105593)（核對依據：摘要）
-67. <a id="r67"></a>[The Polyanalgesic Consensus Conference (PACC)®: Updates on Clinical Pharmacology and Comorbidity Management in Intrathecal Drug Delivery for Cancer Pain](<https://pubmed.ncbi.nlm.nih.gov/39297833/>). Deer et al. Neuromodulation 2025;28:1029-1053 [doi:10.1016/j.neurom.2024.08.006](https://doi.org/10.1016/j.neurom.2024.08.006)（核對依據：摘要）
-68. <a id="r68"></a>[ESICM guidelines on circulatory shock and hemodynamic monitoring 2025](<https://pubmed.ncbi.nlm.nih.gov/41236566/>). Monnet et al. Intensive Care Med 2025;51:1971-2012 [doi:10.1007/s00134-025-08137-z](https://doi.org/10.1007/s00134-025-08137-z)（核對依據：摘要）
-69. <a id="r69"></a>[European Society of Intensive Care Medicine clinical practice guideline on fluid therapy in adult critically ill patients. Part 1: the choice of resuscitation fluids](<https://pubmed.ncbi.nlm.nih.gov/38771364/>). Arabi et al. Intensive Care Med 2024;50:813-831 [doi:10.1007/s00134-024-07369-9](https://doi.org/10.1007/s00134-024-07369-9)（核對依據：摘要）
-70. <a id="r70"></a>[European Society of Intensive Care Medicine (ESICM) 2025 clinical practice guideline on fluid therapy in adult critically ill patients: part 2-the volume of resuscitation fluids](<https://pubmed.ncbi.nlm.nih.gov/40163133/>). Mekontso Dessap et al. Intensive Care Med 2025;51:461-477 [doi:10.1007/s00134-025-07840-1](https://doi.org/10.1007/s00134-025-07840-1)（核對依據：摘要）
-71. <a id="r71"></a>[European Society of Intensive Care Medicine Clinical Practice Guideline on fluid therapy in adult critically ill patients: Part 3-fluid removal at de-escalation phase](<https://pubmed.ncbi.nlm.nih.gov/40828463/>). Ostermann et al. Intensive Care Med 2025;51:1749-1763 [doi:10.1007/s00134-025-08058-x](https://doi.org/10.1007/s00134-025-08058-x)（核對依據：摘要）
-72. <a id="r72"></a>[2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, Acute Respiratory Distress Syndrome, and Community-Acquired Pneumonia](<https://pubmed.ncbi.nlm.nih.gov/38240492/>). Chaudhuri et al. Crit Care Med 2024;52:e219-e233 [doi:10.1097/CCM.0000000000006172](https://doi.org/10.1097/CCM.0000000000006172)（核對依據：摘要）
-73. <a id="r73"></a>[An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/38032683/>). Qadir et al. Am J Respir Crit Care Med 2024;209:24-36 [doi:10.1164/rccm.202311-2011ST](https://doi.org/10.1164/rccm.202311-2011ST)（核對依據：摘要）
-74. <a id="r74"></a>[ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies](<https://pubmed.ncbi.nlm.nih.gov/37326646/>). Grasselli et al. Intensive Care Med 2023;49:727-759 [doi:10.1007/s00134-023-07050-7](https://doi.org/10.1007/s00134-023-07050-7)（核對依據：摘要）
-75. <a id="r75"></a>[Noninvasive respiratory support for adult patients with acute respiratory failure: an official American Thoracic Society Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/42371750/>). Goel et al. Am J Respir Crit Care Med 2026;212:2135-2158 [doi:10.1093/ajrccm/aamag302](https://doi.org/10.1093/ajrccm/aamag302)（核對依據：摘要）
-76. <a id="r76"></a>[Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient](<https://pubmed.ncbi.nlm.nih.gov/37707379/>). Acquisto et al. Crit Care Med 2023;51:1411-1430 [doi:10.1097/CCM.0000000000006000](https://doi.org/10.1097/CCM.0000000000006000)（核對依據：摘要）
-77. <a id="r77"></a>[Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](<https://pubmed.ncbi.nlm.nih.gov/41122884/>). Wigginton et al. Circulation 2025;152:S538-S577 [doi:10.1161/CIR.0000000000001376](https://doi.org/10.1161/CIR.0000000000001376)（核對依據：摘要）
-78. <a id="r78"></a>[ESICM-ESPNIC international expert consensus on quantitative lung ultrasound in intensive care](<https://pubmed.ncbi.nlm.nih.gov/40353867/>). Mongodi et al. Intensive Care Med 2025;51:1022-1049 [doi:10.1007/s00134-025-07932-y](https://doi.org/10.1007/s00134-025-07932-y)（核對依據：摘要）
-79. <a id="r79"></a>[ESICM consensus-based recommendations for the management of very old patients in intensive care](<https://pubmed.ncbi.nlm.nih.gov/39961851/>). Beil et al. Intensive Care Med 2025;51:287-301 [doi:10.1007/s00134-025-07794-4](https://doi.org/10.1007/s00134-025-07794-4)（核對依據：摘要）
-80. <a id="r80"></a>[Enhanced recovery for liver transplantation: recommendations from the 2022 International Liver Transplantation Society consensus conference](<https://pubmed.ncbi.nlm.nih.gov/36495912/>). Pollok et al. Lancet Gastroenterol Hepatol 2023;8:81-94 [doi:10.1016/S2468-1253(22)00268-0](https://doi.org/10.1016/S2468-1253(22)00268-0)（核對依據：摘要）
-81. <a id="r81"></a>[Guidelines for Perioperative Care for Liver Transplantation: Enhanced Recovery After Surgery (ERAS) Recommendations](<https://pubmed.ncbi.nlm.nih.gov/33966024/>). Brustia et al. Transplantation 2022;106:552-561 [doi:10.1097/TP.0000000000003808](https://doi.org/10.1097/TP.0000000000003808)（核對依據：摘要）
-82. <a id="r82"></a>[International Liver Transplantation Society/Liver Intensive Care Group of Europe guidelines for cardiovascular assessment before liver transplantation](<https://pubmed.ncbi.nlm.nih.gov/41109571/>). Weiss et al. Am J Transplant 2026;26:219-236 [doi:10.1016/j.ajt.2025.09.020](https://doi.org/10.1016/j.ajt.2025.09.020)（核對依據：摘要）
-83. <a id="r83"></a>[International Liver Transplantation Society practice guideline update on portopulmonary hypertension](<https://pubmed.ncbi.nlm.nih.gov/40094355/>). DuBrock et al. Liver Transpl 2026;32:296-314 [doi:10.1097/LVT.0000000000000600](https://doi.org/10.1097/LVT.0000000000000600)（核對依據：摘要）
-84. <a id="r84"></a>[Living liver donor safety: Preoperative aspects of living liver donation- Guidelines from the ILTS-iLDLT consensus conference](<https://pubmed.ncbi.nlm.nih.gov/41511461/>). Selzner et al. Liver Transpl 2026;32:1049-1065 [doi:10.1097/LVT.0000000000000798](https://doi.org/10.1097/LVT.0000000000000798)（核對依據：摘要）
-85. <a id="r85"></a>[Society for Ambulatory Anesthesia Updated Consensus Statement on Perioperative Blood Glucose Management in Adult Patients With Diabetes Mellitus Undergoing Ambulatory Surgery](<https://pubmed.ncbi.nlm.nih.gov/38517760/>). Rajan et al. Anesth Analg 2024;139:459-477 [doi:10.1213/ANE.0000000000006791](https://doi.org/10.1213/ANE.0000000000006791)（核對依據：摘要）
-86. <a id="r86"></a>[Preoperative Care for Cataract Surgery: The Society for Ambulatory Anesthesia Position Statement](<https://pubmed.ncbi.nlm.nih.gov/34784329/>). Sweitzer et al. Anesth Analg 2021;133:1431-1436 [doi:10.1213/ANE.0000000000005652](https://doi.org/10.1213/ANE.0000000000005652)（核對依據：摘要）
-87. <a id="r87"></a>[Succinylcholine for Emergency Airway Rescue in Class B Ambulatory Facilities: The Society for Ambulatory Anesthesia Position Statement](<https://pubmed.ncbi.nlm.nih.gov/27984222/>). Joshi et al. Anesth Analg 2017;124:1447-1449 [doi:10.1213/ANE.0000000000001682](https://doi.org/10.1213/ANE.0000000000001682)（核對依據：摘要）
-88. <a id="r88"></a>[Sedation for gastrointestinal endoscopy: European Society of Gastrointestinal Endoscopy (ESGE) and European Society of Gastroenterology and Endoscopy Nurses and Associates (ESGENA) Guideline](<https://pubmed.ncbi.nlm.nih.gov/42480549/>). Triantafyllou et al. Endoscopy 2026;58:1142-1179 [doi:10.1055/a-2898-6540](https://doi.org/10.1055/a-2898-6540)（核對依據：摘要）
-89. <a id="r89"></a>[The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition](<https://pubmed.ncbi.nlm.nih.gov/36859355/>). Rossaint et al. Crit Care 2023;27:80 [doi:10.1186/s13054-023-04327-7](https://doi.org/10.1186/s13054-023-04327-7)（核對依據：全文）
-90. <a id="r90"></a>[Blood product administration in the prehospital setting: a multisociety consensus statement](<https://pubmed.ncbi.nlm.nih.gov/40414968/>). Carenzo et al. J Anesth Analg Crit Care 2025;5:28 [doi:10.1186/s44158-025-00248-9](https://doi.org/10.1186/s44158-025-00248-9)（核對依據：摘要）
-91. <a id="r91"></a>[Meta-analysis of the optimal needle length and decompression site for tension pneumothorax and consensus recommendations on current ATLS and ETC guidelines](<https://pubmed.ncbi.nlm.nih.gov/40383767/>). Ahmad et al. World J Emerg Surg 2025;20:39 [doi:10.1186/s13017-025-00613-7](https://doi.org/10.1186/s13017-025-00613-7)（核對依據：摘要）
-92. <a id="r92"></a>[The 2023 WSES guidelines on the management of trauma in elderly and frail patients](<https://pubmed.ncbi.nlm.nih.gov/38816766/>). De Simone et al. World J Emerg Surg 2024;19:18 [doi:10.1186/s13017-024-00537-8](https://doi.org/10.1186/s13017-024-00537-8)（核對依據：摘要）
-93. <a id="r93"></a>[Consensus on the management of traumatic brain injury in older adults: Results from a Delphi study](<https://pubmed.ncbi.nlm.nih.gov/40718845/>). Lagares et al. Brain Spine 2025;5:104319 [doi:10.1016/j.bas.2025.104319](https://doi.org/10.1016/j.bas.2025.104319)（核對依據：摘要）
-94. <a id="r94"></a>[Postoperative acute kidney injury in adult non-cardiac surgery: joint consensus report of the Acute Disease Quality Initiative and PeriOperative Quality Initiative](<https://pubmed.ncbi.nlm.nih.gov/33976395/>). Prowle et al. Nat Rev Nephrol 2021;17:605-618 [doi:10.1038/s41581-021-00418-2](https://doi.org/10.1038/s41581-021-00418-2)（核對依據：全文）
-95. <a id="r95"></a>[Adult Cardiac Surgery-Associated Acute Kidney Injury: Joint Consensus Report](<https://pubmed.ncbi.nlm.nih.gov/37355415/>). Brown et al. J Cardiothorac Vasc Anesth 2023;37:1579-1590 [doi:10.1053/j.jvca.2023.05.032](https://doi.org/10.1053/j.jvca.2023.05.032)（核對依據：摘要）
-96. <a id="r96"></a>[Sepsis-associated acute kidney injury: consensus report of the 28th Acute Disease Quality Initiative workgroup](<https://pubmed.ncbi.nlm.nih.gov/36823168/>). Zarbock et al. Nat Rev Nephrol 2023;19:401-417 [doi:10.1038/s41581-023-00683-3](https://doi.org/10.1038/s41581-023-00683-3)（核對依據：摘要）
-97. <a id="r97"></a>[Use of Intravenous Iodinated Contrast Media in Patients with Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation](<https://pubmed.ncbi.nlm.nih.gov/31961246/>). Davenport et al. Radiology 2020;294:660-668 [doi:10.1148/radiol.2019192094](https://doi.org/10.1148/radiol.2019192094)（核對依據：摘要）
-98. <a id="r98"></a>[Use of Intravenous Gadolinium-based Contrast Media in Patients with Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation](<https://pubmed.ncbi.nlm.nih.gov/33170103/>). Weinreb et al. Radiology 2021;298:28-35 [doi:10.1148/radiol.2020202903](https://doi.org/10.1148/radiol.2020202903)（核對依據：摘要）
-99. <a id="r99"></a>[Fluid Management During Kidney Transplantation: A Consensus Statement of the Committee on Transplant Anesthesia of the American Society of Anesthesiologists](<https://pubmed.ncbi.nlm.nih.gov/33323765/>). Wagener et al. Transplantation 2021;105:1677-1684 [doi:10.1097/TP.0000000000003581](https://doi.org/10.1097/TP.0000000000003581)（核對依據：摘要）
-100. <a id="r100"></a>[Preventing delayed graft function after kidney transplantation: The emerging role of the perioperative period](<https://pubmed.ncbi.nlm.nih.gov/42531797/>). McGinn et al. Transplant Rev (Orlando) 2026;40:101043 [doi:10.1016/j.trre.2026.101043](https://doi.org/10.1016/j.trre.2026.101043)（核對依據：摘要）
-101. <a id="r101"></a>[Considerations regarding anesthesia for renal transplantation](<https://pubmed.ncbi.nlm.nih.gov/38311350/>). Kim et al. Anesth Pain Med (Seoul) 2024;19:5-11 [doi:10.17085/apm.23153](https://doi.org/10.17085/apm.23153)（核對依據：全文）
-102. <a id="r102"></a>[Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (updated July 2026)](<https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf>). UK Kidney Association, 2026-07（核對依據：網頁）
-103. <a id="r103"></a>[Acute hyperkalaemia in emergency care: evidence-based approaches](<https://pubmed.ncbi.nlm.nih.gov/41506858/>). Geldermann et al. Emerg Med J 2026;43:305-311 [doi:10.1136/emermed-2025-215469](https://doi.org/10.1136/emermed-2025-215469)（核對依據：摘要）
-104. <a id="r104"></a>[Clinical outcomes associated with the emergency treatment of hyperkalaemia with intravenous insulin-dextrose](<https://pubmed.ncbi.nlm.nih.gov/34625340/>). Humphrey et al. Eur J Intern Med 2022;95:87-92 [doi:10.1016/j.ejim.2021.09.018](https://doi.org/10.1016/j.ejim.2021.09.018)（核對依據：摘要）
-105. <a id="r105"></a>[Reducing the harm associated in treating hyperkalaemia with insulin and dextrose](<https://pubmed.ncbi.nlm.nih.gov/38871123/>). Abou Sherif et al. Clin Med (Lond) 2024;24:100222 [doi:10.1016/j.clinme.2024.100222](https://doi.org/10.1016/j.clinme.2024.100222)（核對依據：摘要）
-106. <a id="r106"></a>[Clinical practice guideline on diagnosis and treatment of hyponatraemia](<https://pubmed.ncbi.nlm.nih.gov/24569125/>). Spasovski et al. Eur J Endocrinol 2014;170:G1-47 [doi:10.1530/EJE-13-1020](https://doi.org/10.1530/EJE-13-1020)（核對依據：摘要）
-107. <a id="r107"></a>[Treatment Guidelines for Hyponatremia: Stay the Course](<https://pubmed.ncbi.nlm.nih.gov/37379081/>). Sterns et al. Clin J Am Soc Nephrol 2024;19:129-135 [doi:10.2215/CJN.0000000000000244](https://doi.org/10.2215/CJN.0000000000000244)（核對依據：全文）
-108. <a id="r108"></a>[Hyponatraemia-treatment standard 2024](<https://pubmed.ncbi.nlm.nih.gov/39009016/>). Spasovski et al. Nephrol Dial Transplant 2024;39:1583-1592 [doi:10.1093/ndt/gfae162](https://doi.org/10.1093/ndt/gfae162)（核對依據：摘要）
-109. <a id="r109"></a>[Outcomes with Sodium Overcorrection in Chronic Hyponatremia: A Systematic Review and Meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/41652262/>). Schneider et al. J Gen Intern Med 2026;41:2277-2288 [doi:10.1007/s11606-025-10155-y](https://doi.org/10.1007/s11606-025-10155-y)（核對依據：摘要）
-110. <a id="r110"></a>[Multidisciplinary guidelines on renal replacement therapy in intensive care medicine](<https://pubmed.ncbi.nlm.nih.gov/41535952/>). Meersch-Dini et al. Crit Care 2026;30:46 [doi:10.1186/s13054-025-05817-6](https://doi.org/10.1186/s13054-025-05817-6)（核對依據：全文）
-111. <a id="r111"></a>[Challenges and pitfalls in anesthesia for electroconvulsive therapy](<https://pubmed.ncbi.nlm.nih.gov/34030803/>). Soehle et al. Best Pract Res Clin Anaesthesiol 2021;35:181-189 [doi:10.1016/j.bpa.2020.12.012](https://doi.org/10.1016/j.bpa.2020.12.012)（核對依據：摘要）
-112. <a id="r112"></a>[(Anesthesia for electroconvulsive therapy)](<https://pubmed.ncbi.nlm.nih.gov/32833079/>). Ninke et al. Anaesthesist 2021;70:271-279 [doi:10.1007/s00101-020-00831-5](https://doi.org/10.1007/s00101-020-00831-5)（核對依據：摘要）
-113. <a id="r113"></a>[Anesthesia for electroconvulsive therapy](<https://pubmed.ncbi.nlm.nih.gov/29994943/>). Soehle et al. Curr Opin Anaesthesiol 2018;31:501-505 [doi:10.1097/ACO.0000000000000624](https://doi.org/10.1097/ACO.0000000000000624)（核對依據：摘要）
-114. <a id="r114"></a>[Comparative efficacy and tolerability of different anesthetics in electroconvulsive therapy for major depressive disorder: A systematic review and network meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/38271762/>). Ren et al. J Psychiatr Res 2024;171:116-125 [doi:10.1016/j.jpsychires.2024.01.031](https://doi.org/10.1016/j.jpsychires.2024.01.031)（核對依據：摘要）
-115. <a id="r115"></a>[Tolerability and Clinical Outcomes With Anesthesia Dose Reduction During Electroconvulsive Therapy](<https://pubmed.ncbi.nlm.nih.gov/40014343/>). Espinola et al. JAMA Netw Open 2025;8:e2462054 [doi:10.1001/jamanetworkopen.2024.62054](https://doi.org/10.1001/jamanetworkopen.2024.62054)（核對依據：摘要）
-116. <a id="r116"></a>[Anesthesia Management of Special Patient Populations Undergoing Electroconvulsive Therapy: A Review](<https://pubmed.ncbi.nlm.nih.gov/31130568/>). Wajima et al. J Nippon Med Sch 2019;86:70-80 [doi:10.1272/jnms.JNMS.2019_86-202](https://doi.org/10.1272/jnms.JNMS.2019_86-202)（核對依據：摘要）
-117. <a id="r117"></a>[Practice advisory on anesthetic care for magnetic resonance imaging: an updated report by the american society of anesthesiologists task force on anesthetic care for magnetic resonance imaging](<https://pubmed.ncbi.nlm.nih.gov/25383571/>). ASA Task Force on Anesthetic Care for Magnetic Resonance Imaging. Anesthesiology 2015;122:495-520 [doi:10.1097/ALN.0000000000000458](https://doi.org/10.1097/ALN.0000000000000458)（核對依據：書目（PubMed 無摘要，只引用其存在與題名））
-118. <a id="r118"></a>[A Review of Magnetic Resonance (MR) Safety: The Essentials to Patient Safety](<https://pubmed.ncbi.nlm.nih.gov/38021512/>). Shah et al. Cureus 2023;15:e47345 [doi:10.7759/cureus.47345](https://doi.org/10.7759/cureus.47345)（核對依據：全文）
-119. <a id="r119"></a>[Anesthesia for pediatric magnetic resonance imaging: a review of practices and current pathways](<https://pubmed.ncbi.nlm.nih.gov/36994750/>). Guimarães Ferreira Fonseca et al. Curr Opin Anaesthesiol 2023;36:428-434 [doi:10.1097/ACO.0000000000001267](https://doi.org/10.1097/ACO.0000000000001267)（核對依據：摘要）
-120. <a id="r120"></a>[Morbidity, mortality, and systems safety in non-operating room anaesthesia: a narrative review](<https://pubmed.ncbi.nlm.nih.gov/34452733/>). Herman et al. Br J Anaesth 2021;127:729-744 [doi:10.1016/j.bja.2021.07.007](https://doi.org/10.1016/j.bja.2021.07.007)（核對依據：摘要）
-121. <a id="r121"></a>[Statement on Nonoperating Room Anesthesia Services](<https://www.asahq.org/standards-and-practice-parameters/statement-on-nonoperating-room-anesthesia-services>). American Society of Anesthesiologists, last amended 2023-10（核對依據：網頁）
-122. <a id="r122"></a>[Consensus Recommendations for the Safe Conduct of Nonoperating Room Anesthesia: A Meeting Report From the 2022 Stoelting Conference of the Anesthesia Patient Safety Foundation](<https://pubmed.ncbi.nlm.nih.gov/37224074/>). Beard et al. Anesth Analg 2023;137:e8-e11 [doi:10.1213/ANE.0000000000006539](https://doi.org/10.1213/ANE.0000000000006539)（核對依據：書目（PubMed 無摘要，只引用其存在與題名））
-123. <a id="r123"></a>[Consensus Recommendations for the Safe Conduct of Nonoperating Room Anesthesia (2022 Stoelting Conference) — APSF Newsletter reprint](<https://www.apsf.org/article/consensus-recommendations-for-the-safe-conduct-of-nonoperating-room-anesthesia/>). APSF Newsletter 2023;38(3)（核對依據：網頁）
-124. <a id="r124"></a>[Management of the Potential Organ Donor in the ICU: Society of Critical Care Medicine/American College of Chest Physicians/Association of Organ Procurement Organizations Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/25978154/>). Kotloff et al. Crit Care Med 2015;43:1291-325 [doi:10.1097/CCM.0000000000000958](https://doi.org/10.1097/CCM.0000000000000958)（核對依據：摘要）
-125. <a id="r125"></a>[Contemporary evidence to inform management of deceased potential thoracic organ donors after brain death](<https://pubmed.ncbi.nlm.nih.gov/41583417/>). Ciardi et al. JHLT Open 2026;11:100474 [doi:10.1016/j.jhlto.2025.100474](https://doi.org/10.1016/j.jhlto.2025.100474)（核對依據：全文）
-126. <a id="r126"></a>[Critical care for deceased liver donors](<https://pubmed.ncbi.nlm.nih.gov/40523021/>). Arrigo et al. Curr Opin Anaesthesiol 2025;38:465-470 [doi:10.1097/ACO.0000000000001537](https://doi.org/10.1097/ACO.0000000000001537)（核對依據：摘要）
+51. <a id="r51"></a>[Anesthesia in Pediatric Patients With Congenital Heart Disease Undergoing Noncardiac Surgery: Defining the Risk](<https://pubmed.ncbi.nlm.nih.gov/31345716/>). Brown et al. J Cardiothorac Vasc Anesth 2020;34:470-478 [doi:10.1053/j.jvca.2019.06.015](https://doi.org/10.1053/j.jvca.2019.06.015)（核對依據：摘要）
+52. <a id="r52"></a>[Risk associated with anesthesia for noncardiac surgery in children with congenital heart disease](<https://pubmed.ncbi.nlm.nih.gov/30710405/>). Taylor et al. Paediatr Anaesth 2019;29:426-434 [doi:10.1111/pan.13595](https://doi.org/10.1111/pan.13595)（核對依據：摘要）
+53. <a id="r53"></a>[Superior Cavopulmonary Connection: Its Physiology, Limitations, and Anesthetic Implications](<https://pubmed.ncbi.nlm.nih.gov/32646291/>). Choi et al. Semin Cardiothorac Vasc Anesth 2020;24:337-348 [doi:10.1177/1089253220939361](https://doi.org/10.1177/1089253220939361)（核對依據：摘要）
+54. <a id="r54"></a>[Perioperative Management of the Fontan Patient for Cardiac and Noncardiac Surgery](<https://pubmed.ncbi.nlm.nih.gov/34023201/>). McNamara et al. J Cardiothorac Vasc Anesth 2022;36:275-285 [doi:10.1053/j.jvca.2021.04.021](https://doi.org/10.1053/j.jvca.2021.04.021)（核對依據：摘要）
+55. <a id="r55"></a>[Down syndrome and congenital heart disease: perioperative planning and management](<https://pubmed.ncbi.nlm.nih.gov/40478145/>). Delany et al. J Congenit Cardiol 2021;5:7 [doi:10.1186/s40949-021-00061-3](https://doi.org/10.1186/s40949-021-00061-3)（核對依據：摘要）
+56. <a id="r56"></a>[Development of a guideline for the management of the unanticipated difficult airway in pediatric practice](<https://pubmed.ncbi.nlm.nih.gov/25684039/>). Black et al. Paediatr Anaesth 2015;25:346-62 [doi:10.1111/pan.12615](https://doi.org/10.1111/pan.12615)（核對依據：摘要）
+57. <a id="r57"></a>[All India Difficult Airway Association 2025 guidelines for the management of unanticipated difficult airway in paediatrics under general anaesthesia](<https://pubmed.ncbi.nlm.nih.gov/41293146/>). Doctor et al. Indian J Anaesth 2025;69:1167-1186 [doi:10.4103/ija.ija_1096_25](https://doi.org/10.4103/ija.ija_1096_25)（核對依據：摘要）
+58. <a id="r58"></a>[Prevention and Treatment of Laryngospasm in the Pediatric Patient: A Literature Review](<https://pubmed.ncbi.nlm.nih.gov/31587728/>). Collins et al. AANA J 2019;87:145-151（核對依據：摘要）
+59. <a id="r59"></a>[Predictors of Laryngospasm During 276,832 Episodes of Pediatric Procedural Sedation](<https://pubmed.ncbi.nlm.nih.gov/35752522/>). Cosgrove et al. Ann Emerg Med 2022;80:485-496 [doi:10.1016/j.annemergmed.2022.05.002](https://doi.org/10.1016/j.annemergmed.2022.05.002)（核對依據：摘要）
+60. <a id="r60"></a>[The Efficacy of Lidocaine in Laryngospasm Prevention in Pediatric Surgery: a Network Meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/27586012/>). Qi et al. Sci Rep 2016;6:32308 [doi:10.1038/srep32308](https://doi.org/10.1038/srep32308)（核對依據：摘要）
+61. <a id="r61"></a>[The efficacy of magnesium sulphate in preventing laryngospasm in paediatric patients undergoing general anaesthesia: A systematic review and meta-analysis of randomised control trials](<https://pubmed.ncbi.nlm.nih.gov/39089452/>). Rasheed et al. Anaesth Crit Care Pain Med 2024;43:101413 [doi:10.1016/j.accpm.2024.101413](https://doi.org/10.1016/j.accpm.2024.101413)（核對依據：摘要）
+62. <a id="r62"></a>[Laryngeal Mask Airway Versus Other Airway Devices for Anesthesia in Children With an Upper Respiratory Tract Infection: A Systematic Review and Meta-analysis of Respiratory Complications](<https://pubmed.ncbi.nlm.nih.gov/30059398/>). de Carvalho et al. Anesth Analg 2018;127:941-950 [doi:10.1213/ANE.0000000000003674](https://doi.org/10.1213/ANE.0000000000003674)（核對依據：摘要）
+63. <a id="r63"></a>[Perioperative laryngospasm management in paediatrics: a high-fidelity simulation study](<https://pubmed.ncbi.nlm.nih.gov/35514945/>). Michelet et al. BMJ Simul Technol Enhanc Learn 2019;5:161-166 [doi:10.1136/bmjstel-2018-000364](https://doi.org/10.1136/bmjstel-2018-000364)（核對依據：摘要）
+64. <a id="r64"></a>[The Association of Guideline-Directed Prophylaxis with Postoperative Nausea and Vomiting in Pediatric Patients: A Single-Center, Retrospective Cohort Study](<https://pubmed.ncbi.nlm.nih.gov/37235529/>). Andrew et al. Anesth Analg 2024;139:144-154 [doi:10.1213/ANE.0000000000006543](https://doi.org/10.1213/ANE.0000000000006543)（核對依據：摘要）
+65. <a id="r65"></a>[Postoperative Nausea and Vomiting in Pediatrics: Incidence and Guideline Adherence-a Retrospective Cohort Study](<https://pubmed.ncbi.nlm.nih.gov/39774167/>). Portnoy et al. Anesth Analg 2025;141:77-85 [doi:10.1213/ANE.0000000000007291](https://doi.org/10.1213/ANE.0000000000007291)（核對依據：摘要）
+66. <a id="r66"></a>[A Systematic Review of the Measurement Properties of Face, Legs, Activity, Cry and Consolability Scale for Pediatric Pain Assessment](<https://pubmed.ncbi.nlm.nih.gov/37064956/>). Peng et al. J Pain Res 2023;16:1185-1196 [doi:10.2147/JPR.S397064](https://doi.org/10.2147/JPR.S397064)（核對依據：摘要）
+67. <a id="r67"></a>[Detection and assessment of postoperative pain in children with cognitive impairment: A systematic literature review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/35271756/>). Pizzinato et al. Eur J Pain 2022;26:965-979 [doi:10.1002/ejp.1936](https://doi.org/10.1002/ejp.1936)（核對依據：摘要）
+68. <a id="r68"></a>[Prevalence of and recommendation for measuring chronic postsurgical pain in children: an updated systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/39909546/>). Rosenbloom et al. Reg Anesth Pain Med 2025;50:132-143 [doi:10.1136/rapm-2024-105697](https://doi.org/10.1136/rapm-2024-105697)（核對依據：摘要）
+69. <a id="r69"></a>[The Society for Obstetric Anesthesia and Perinatology Interdisciplinary Consensus Statement on Neuraxial Procedures in Obstetric Patients With Thrombocytopenia](<https://pubmed.ncbi.nlm.nih.gov/33861047/>). Bauer et al. Anesth Analg 2021;132:1531-1544 [doi:10.1213/ANE.0000000000005355](https://doi.org/10.1213/ANE.0000000000005355)（核對依據：摘要）
+70. <a id="r70"></a>[Delphi consensus recommendations for neuraxial anesthesia in adults with platelet disorders and coagulation defects: communication from the ISTH SSC Subcommittee on von Willebrand Factor](<https://pubmed.ncbi.nlm.nih.gov/39952359/>). Peterson et al. J Thromb Haemost 2025;23:2039-2049 [doi:10.1016/j.jtha.2025.01.019](https://doi.org/10.1016/j.jtha.2025.01.019)（核對依據：摘要）
+71. <a id="r71"></a>[Society for Obstetric Anesthesia and Perinatology: Consensus Statement and Recommendations for Enhanced Recovery After Cesarean](<https://pubmed.ncbi.nlm.nih.gov/33177330/>). Bollag et al. Anesth Analg 2021;132:1362-1377 [doi:10.1213/ANE.0000000000005257](https://doi.org/10.1213/ANE.0000000000005257)（核對依據：摘要）
+72. <a id="r72"></a>[Consensus Statement on Pain Management for Pregnant Patients with Opioid-Use Disorder from the Society for Obstetric Anesthesia and Perinatology, Society for Maternal-Fetal Medicine, and American Society of Regional Anesthesia and Pain Medicine](<https://pubmed.ncbi.nlm.nih.gov/39504271/>). Lim et al. Anesth Analg 2025;140:1318-1346 [doi:10.1213/ANE.0000000000007237](https://doi.org/10.1213/ANE.0000000000007237)（核對依據：摘要）
+73. <a id="r73"></a>[European minimum standards for obstetric analgesia and anaesthesia departments: An experts' consensus](<https://pubmed.ncbi.nlm.nih.gov/33074944/>). Guasch et al. Eur J Anaesthesiol 2020;37:1115-1125 [doi:10.1097/EJA.0000000000001362](https://doi.org/10.1097/EJA.0000000000001362)（核對依據：摘要）
+74. <a id="r74"></a>[Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN): an international, randomised, double-blind, placebo-controlled trial](<https://pubmed.ncbi.nlm.nih.gov/28456509/>). WOMAN Trial Collaborators. Lancet 2017;389:2105-2116 [doi:10.1016/S0140-6736(17)30638-4](https://doi.org/10.1016/S0140-6736(17)30638-4)（核對依據：摘要）
+75. <a id="r75"></a>[Randomized Trial of Early Detection and Treatment of Postpartum Hemorrhage](<https://pubmed.ncbi.nlm.nih.gov/37158447/>). Gallos et al. N Engl J Med 2023;389:11-21 [doi:10.1056/NEJMoa2303966](https://doi.org/10.1056/NEJMoa2303966)（核對依據：摘要）
+76. <a id="r76"></a>[Strategies for optimising early detection and obstetric first response management of postpartum haemorrhage at caesarean birth: a modified Delphi-based international expert consensus](<https://pubmed.ncbi.nlm.nih.gov/38719306/>). Pingray et al. BMJ Open 2024;14:e079713 [doi:10.1136/bmjopen-2023-079713](https://doi.org/10.1136/bmjopen-2023-079713)（核對依據：摘要）
+77. <a id="r77"></a>[Guideline No. 431: Postpartum Hemorrhage and Hemorrhagic Shock](<https://pubmed.ncbi.nlm.nih.gov/36567097/>). Robinson et al. J Obstet Gynaecol Can 2022;44:1293-1310.e1 [doi:10.1016/j.jogc.2022.10.002](https://doi.org/10.1016/j.jogc.2022.10.002)（核對依據：摘要）
+78. <a id="r78"></a>[Preeclampsia and eclampsia: Enhanced detection and treatment for morbidity reduction](<https://pubmed.ncbi.nlm.nih.gov/39764814/>). Kovacheva et al. Best Pract Res Clin Anaesthesiol 2024;38:246-256 [doi:10.1016/j.bpa.2024.11.001](https://doi.org/10.1016/j.bpa.2024.11.001)（核對依據：全文）
+79. <a id="r79"></a>[Diagnosis and Treatment of Eclampsia](<https://pubmed.ncbi.nlm.nih.gov/39330315/>). Katsi et al. J Cardiovasc Dev Dis 2024;11:257 [doi:10.3390/jcdd11090257](https://doi.org/10.3390/jcdd11090257)（核對依據：全文）
+80. <a id="r80"></a>[Obstetric Anaesthetists' Association and Difficult Airway Society guidelines for the management of difficult and failed tracheal intubation in obstetrics](<https://pubmed.ncbi.nlm.nih.gov/26449292/>). Mushambi et al. Anaesthesia 2015;70:1286-306 [doi:10.1111/anae.13260](https://doi.org/10.1111/anae.13260)（核對依據：全文）
+81. <a id="r81"></a>[The pregnant and postpartum stomach](<https://pubmed.ncbi.nlm.nih.gov/41258806/>). Desai et al. Eur J Anaesthesiol 2026;43:103-118 [doi:10.1097/EJA.0000000000002320](https://doi.org/10.1097/EJA.0000000000002320)（核對依據：摘要）
+82. <a id="r82"></a>[Amniotic fluid embolism: diagnosis and management](<https://pubmed.ncbi.nlm.nih.gov/26987420/>). Society for Maternal-Fetal Medicine. Am J Obstet Gynecol 2016;215:B16-24 [doi:10.1016/j.ajog.2016.03.012](https://doi.org/10.1016/j.ajog.2016.03.012)（核對依據：摘要）
+83. <a id="r83"></a>[Society for Maternal-Fetal Medicine Special Statement: Checklist for initial management of amniotic fluid embolism](<https://pubmed.ncbi.nlm.nih.gov/33417901/>). SMFM Patient Safety and Quality Committee. Am J Obstet Gynecol 2021;224:B29-B32 [doi:10.1016/j.ajog.2021.01.001](https://doi.org/10.1016/j.ajog.2021.01.001)（核對依據：摘要）
+84. <a id="r84"></a>[Evidence-Based Management of Amniotic Fluid Embolism: A Systematic Review and Meta-Analysis of Clinical Interventions](<https://pubmed.ncbi.nlm.nih.gov/41461384/>). Yoshida et al. J Obstet Gynaecol Res 2026;52:e70153 [doi:10.1111/jog.70153](https://doi.org/10.1111/jog.70153)（核對依據：摘要）
+85. <a id="r85"></a>[Society for Maternal-Fetal Medicine Consult Series #67: Maternal sepsis](<https://pubmed.ncbi.nlm.nih.gov/37236495/>). Society for Maternal-Fetal Medicine. Am J Obstet Gynecol 2023;229:B2-B19 [doi:10.1016/j.ajog.2023.05.019](https://doi.org/10.1016/j.ajog.2023.05.019)（核對依據：摘要）
+86. <a id="r86"></a>[Regional Anesthesia in the Patient Receiving Antithrombotic or Thrombolytic Therapy: ASRA Evidence-Based Guidelines (fifth edition) — society announcement](<https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2025/01/31/regional-anesthesia-in-the-patient-receiving-antithrombotic-or-thrombolytic-therapy-american-society-of-regional-anesthesia-and-pain-medicine-evidence-based-guidelines-(fifth-edition)>). ASRA Pain Medicine, 2025-01-31（核對依據：網頁）
+87. <a id="r87"></a>[ASRA updates guidelines on regional anesthesia with anticoagulants (news report)](<https://www.anesthesiologynews.com/PrintArticle/76379>). Anesthesiology News（核對依據：網頁）
+88. <a id="r88"></a>[The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local Anesthetic Systemic Toxicity: Executive Summary 2017](<https://pubmed.ncbi.nlm.nih.gov/29356773/>). Neal et al. Reg Anesth Pain Med 2018;43:113-123 [doi:10.1097/AAP.0000000000000720](https://doi.org/10.1097/AAP.0000000000000720)（核對依據：摘要）
+89. <a id="r89"></a>[American Society of Regional Anesthesia and Pain Medicine Local Anesthetic Systemic Toxicity checklist: 2020 version](<https://pubmed.ncbi.nlm.nih.gov/33148630/>). Neal et al. Reg Anesth Pain Med 2021;46:81-82 [doi:10.1136/rapm-2020-101986](https://doi.org/10.1136/rapm-2020-101986)（核對依據：摘要）
+90. <a id="r90"></a>[ASRA Pain Medicine consensus practice infection control guidelines for regional anesthesia and pain medicine](<https://pubmed.ncbi.nlm.nih.gov/39837579/>). Provenzano et al. Reg Anesth Pain Med 2025 [doi:10.1136/rapm-2024-105651](https://doi.org/10.1136/rapm-2024-105651)（核對依據：摘要）
+91. <a id="r91"></a>[Enhancing Safety in Regional Anesthesia: Guidelines from the Italian Society of Anesthesia, Analgesia, Resuscitation and Intensive Care (SIAARTI)](<https://pubmed.ncbi.nlm.nih.gov/40361224/>). Torrano et al. J Anesth Analg Crit Care 2025;5:26 [doi:10.1186/s44158-025-00245-y](https://doi.org/10.1186/s44158-025-00245-y)（核對依據：摘要）
+92. <a id="r92"></a>[Standardizing nomenclature in regional anesthesia: an ASRA-ESRA Delphi consensus study of upper and lower limb nerve blocks](<https://pubmed.ncbi.nlm.nih.gov/38050174/>). El-Boghdadly et al. Reg Anesth Pain Med 2024;49:782-792 [doi:10.1136/rapm-2023-104884](https://doi.org/10.1136/rapm-2023-104884)（核對依據：摘要）
+93. <a id="r93"></a>[Peripheral nerve block anesthesia/analgesia for patients undergoing primary hip and knee arthroplasty: recommendations from the International Consensus on Anesthesia-Related Outcomes after Surgery (ICAROS) group based on a systematic review and meta-analysis of current literature](<https://pubmed.ncbi.nlm.nih.gov/34433647/>). Memtsoudis et al. Reg Anesth Pain Med 2021;46:971-985 [doi:10.1136/rapm-2021-102750](https://doi.org/10.1136/rapm-2021-102750)（核對依據：摘要）
+94. <a id="r94"></a>[Perioperative Management of Antiplatelet and Anticoagulant Therapy in Patients Undergoing Interventional Techniques: A Critical and Analytical Summary of the 2024 Guidelines of the American Society of Interventional Pain Physicians (ASIPP)](<https://pubmed.ncbi.nlm.nih.gov/42804307/>). Manchikanti et al. Pain Physician 2026;29:E591-E613（核對依據：摘要）
+95. <a id="r95"></a>[Consensus practice guidelines on sacroiliac joint complex pain from a multispecialty, international working group](<https://pubmed.ncbi.nlm.nih.gov/41318933/>). McCormick et al. Pain Med 2025;26:817-917 [doi:10.1093/pm/pnaf129](https://doi.org/10.1093/pm/pnaf129)（核對依據：摘要）
+96. <a id="r96"></a>[Use of corticosteroids for adult chronic pain interventions: sympathetic and peripheral nerve blocks, trigger point injections - guidelines from the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, the American Society of Interventional Pain Physicians, and the International Pain and Spine Intervention Society](<https://pubmed.ncbi.nlm.nih.gov/39019502/>). Benzon et al. Reg Anesth Pain Med 2026;51:642-659 [doi:10.1136/rapm-2024-105593](https://doi.org/10.1136/rapm-2024-105593)（核對依據：摘要）
+97. <a id="r97"></a>[The Polyanalgesic Consensus Conference (PACC)®: Updates on Clinical Pharmacology and Comorbidity Management in Intrathecal Drug Delivery for Cancer Pain](<https://pubmed.ncbi.nlm.nih.gov/39297833/>). Deer et al. Neuromodulation 2025;28:1029-1053 [doi:10.1016/j.neurom.2024.08.006](https://doi.org/10.1016/j.neurom.2024.08.006)（核對依據：摘要）
+98. <a id="r98"></a>[ESICM guidelines on circulatory shock and hemodynamic monitoring 2025](<https://pubmed.ncbi.nlm.nih.gov/41236566/>). Monnet et al. Intensive Care Med 2025;51:1971-2012 [doi:10.1007/s00134-025-08137-z](https://doi.org/10.1007/s00134-025-08137-z)（核對依據：摘要）
+99. <a id="r99"></a>[European Society of Intensive Care Medicine clinical practice guideline on fluid therapy in adult critically ill patients. Part 1: the choice of resuscitation fluids](<https://pubmed.ncbi.nlm.nih.gov/38771364/>). Arabi et al. Intensive Care Med 2024;50:813-831 [doi:10.1007/s00134-024-07369-9](https://doi.org/10.1007/s00134-024-07369-9)（核對依據：摘要）
+100. <a id="r100"></a>[European Society of Intensive Care Medicine (ESICM) 2025 clinical practice guideline on fluid therapy in adult critically ill patients: part 2-the volume of resuscitation fluids](<https://pubmed.ncbi.nlm.nih.gov/40163133/>). Mekontso Dessap et al. Intensive Care Med 2025;51:461-477 [doi:10.1007/s00134-025-07840-1](https://doi.org/10.1007/s00134-025-07840-1)（核對依據：摘要）
+101. <a id="r101"></a>[European Society of Intensive Care Medicine Clinical Practice Guideline on fluid therapy in adult critically ill patients: Part 3-fluid removal at de-escalation phase](<https://pubmed.ncbi.nlm.nih.gov/40828463/>). Ostermann et al. Intensive Care Med 2025;51:1749-1763 [doi:10.1007/s00134-025-08058-x](https://doi.org/10.1007/s00134-025-08058-x)（核對依據：摘要）
+102. <a id="r102"></a>[2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, Acute Respiratory Distress Syndrome, and Community-Acquired Pneumonia](<https://pubmed.ncbi.nlm.nih.gov/38240492/>). Chaudhuri et al. Crit Care Med 2024;52:e219-e233 [doi:10.1097/CCM.0000000000006172](https://doi.org/10.1097/CCM.0000000000006172)（核對依據：摘要）
+103. <a id="r103"></a>[An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/38032683/>). Qadir et al. Am J Respir Crit Care Med 2024;209:24-36 [doi:10.1164/rccm.202311-2011ST](https://doi.org/10.1164/rccm.202311-2011ST)（核對依據：摘要）
+104. <a id="r104"></a>[ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies](<https://pubmed.ncbi.nlm.nih.gov/37326646/>). Grasselli et al. Intensive Care Med 2023;49:727-759 [doi:10.1007/s00134-023-07050-7](https://doi.org/10.1007/s00134-023-07050-7)（核對依據：摘要）
+105. <a id="r105"></a>[Noninvasive respiratory support for adult patients with acute respiratory failure: an official American Thoracic Society Clinical Practice Guideline](<https://pubmed.ncbi.nlm.nih.gov/42371750/>). Goel et al. Am J Respir Crit Care Med 2026;212:2135-2158 [doi:10.1093/ajrccm/aamag302](https://doi.org/10.1093/ajrccm/aamag302)（核對依據：摘要）
+106. <a id="r106"></a>[Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient](<https://pubmed.ncbi.nlm.nih.gov/37707379/>). Acquisto et al. Crit Care Med 2023;51:1411-1430 [doi:10.1097/CCM.0000000000006000](https://doi.org/10.1097/CCM.0000000000006000)（核對依據：摘要）
+107. <a id="r107"></a>[Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](<https://pubmed.ncbi.nlm.nih.gov/41122884/>). Wigginton et al. Circulation 2025;152:S538-S577 [doi:10.1161/CIR.0000000000001376](https://doi.org/10.1161/CIR.0000000000001376)（核對依據：摘要）
+108. <a id="r108"></a>[ESICM-ESPNIC international expert consensus on quantitative lung ultrasound in intensive care](<https://pubmed.ncbi.nlm.nih.gov/40353867/>). Mongodi et al. Intensive Care Med 2025;51:1022-1049 [doi:10.1007/s00134-025-07932-y](https://doi.org/10.1007/s00134-025-07932-y)（核對依據：摘要）
+109. <a id="r109"></a>[ESICM consensus-based recommendations for the management of very old patients in intensive care](<https://pubmed.ncbi.nlm.nih.gov/39961851/>). Beil et al. Intensive Care Med 2025;51:287-301 [doi:10.1007/s00134-025-07794-4](https://doi.org/10.1007/s00134-025-07794-4)（核對依據：摘要）
+110. <a id="r110"></a>[Enhanced recovery for liver transplantation: recommendations from the 2022 International Liver Transplantation Society consensus conference](<https://pubmed.ncbi.nlm.nih.gov/36495912/>). Pollok et al. Lancet Gastroenterol Hepatol 2023;8:81-94 [doi:10.1016/S2468-1253(22)00268-0](https://doi.org/10.1016/S2468-1253(22)00268-0)（核對依據：摘要）
+111. <a id="r111"></a>[Guidelines for Perioperative Care for Liver Transplantation: Enhanced Recovery After Surgery (ERAS) Recommendations](<https://pubmed.ncbi.nlm.nih.gov/33966024/>). Brustia et al. Transplantation 2022;106:552-561 [doi:10.1097/TP.0000000000003808](https://doi.org/10.1097/TP.0000000000003808)（核對依據：摘要）
+112. <a id="r112"></a>[International Liver Transplantation Society/Liver Intensive Care Group of Europe guidelines for cardiovascular assessment before liver transplantation](<https://pubmed.ncbi.nlm.nih.gov/41109571/>). Weiss et al. Am J Transplant 2026;26:219-236 [doi:10.1016/j.ajt.2025.09.020](https://doi.org/10.1016/j.ajt.2025.09.020)（核對依據：摘要）
+113. <a id="r113"></a>[International Liver Transplantation Society practice guideline update on portopulmonary hypertension](<https://pubmed.ncbi.nlm.nih.gov/40094355/>). DuBrock et al. Liver Transpl 2026;32:296-314 [doi:10.1097/LVT.0000000000000600](https://doi.org/10.1097/LVT.0000000000000600)（核對依據：摘要）
+114. <a id="r114"></a>[Living liver donor safety: Preoperative aspects of living liver donation- Guidelines from the ILTS-iLDLT consensus conference](<https://pubmed.ncbi.nlm.nih.gov/41511461/>). Selzner et al. Liver Transpl 2026;32:1049-1065 [doi:10.1097/LVT.0000000000000798](https://doi.org/10.1097/LVT.0000000000000798)（核對依據：摘要）
+115. <a id="r115"></a>[Society for Ambulatory Anesthesia Updated Consensus Statement on Perioperative Blood Glucose Management in Adult Patients With Diabetes Mellitus Undergoing Ambulatory Surgery](<https://pubmed.ncbi.nlm.nih.gov/38517760/>). Rajan et al. Anesth Analg 2024;139:459-477 [doi:10.1213/ANE.0000000000006791](https://doi.org/10.1213/ANE.0000000000006791)（核對依據：摘要）
+116. <a id="r116"></a>[Preoperative Care for Cataract Surgery: The Society for Ambulatory Anesthesia Position Statement](<https://pubmed.ncbi.nlm.nih.gov/34784329/>). Sweitzer et al. Anesth Analg 2021;133:1431-1436 [doi:10.1213/ANE.0000000000005652](https://doi.org/10.1213/ANE.0000000000005652)（核對依據：摘要）
+117. <a id="r117"></a>[Succinylcholine for Emergency Airway Rescue in Class B Ambulatory Facilities: The Society for Ambulatory Anesthesia Position Statement](<https://pubmed.ncbi.nlm.nih.gov/27984222/>). Joshi et al. Anesth Analg 2017;124:1447-1449 [doi:10.1213/ANE.0000000000001682](https://doi.org/10.1213/ANE.0000000000001682)（核對依據：摘要）
+118. <a id="r118"></a>[Sedation for gastrointestinal endoscopy: European Society of Gastrointestinal Endoscopy (ESGE) and European Society of Gastroenterology and Endoscopy Nurses and Associates (ESGENA) Guideline](<https://pubmed.ncbi.nlm.nih.gov/42480549/>). Triantafyllou et al. Endoscopy 2026;58:1142-1179 [doi:10.1055/a-2898-6540](https://doi.org/10.1055/a-2898-6540)（核對依據：摘要）
+119. <a id="r119"></a>[The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition](<https://pubmed.ncbi.nlm.nih.gov/36859355/>). Rossaint et al. Crit Care 2023;27:80 [doi:10.1186/s13054-023-04327-7](https://doi.org/10.1186/s13054-023-04327-7)（核對依據：全文）
+120. <a id="r120"></a>[Blood product administration in the prehospital setting: a multisociety consensus statement](<https://pubmed.ncbi.nlm.nih.gov/40414968/>). Carenzo et al. J Anesth Analg Crit Care 2025;5:28 [doi:10.1186/s44158-025-00248-9](https://doi.org/10.1186/s44158-025-00248-9)（核對依據：摘要）
+121. <a id="r121"></a>[Meta-analysis of the optimal needle length and decompression site for tension pneumothorax and consensus recommendations on current ATLS and ETC guidelines](<https://pubmed.ncbi.nlm.nih.gov/40383767/>). Ahmad et al. World J Emerg Surg 2025;20:39 [doi:10.1186/s13017-025-00613-7](https://doi.org/10.1186/s13017-025-00613-7)（核對依據：摘要）
+122. <a id="r122"></a>[The 2023 WSES guidelines on the management of trauma in elderly and frail patients](<https://pubmed.ncbi.nlm.nih.gov/38816766/>). De Simone et al. World J Emerg Surg 2024;19:18 [doi:10.1186/s13017-024-00537-8](https://doi.org/10.1186/s13017-024-00537-8)（核對依據：摘要）
+123. <a id="r123"></a>[Consensus on the management of traumatic brain injury in older adults: Results from a Delphi study](<https://pubmed.ncbi.nlm.nih.gov/40718845/>). Lagares et al. Brain Spine 2025;5:104319 [doi:10.1016/j.bas.2025.104319](https://doi.org/10.1016/j.bas.2025.104319)（核對依據：摘要）
+124. <a id="r124"></a>[Postoperative acute kidney injury in adult non-cardiac surgery: joint consensus report of the Acute Disease Quality Initiative and PeriOperative Quality Initiative](<https://pubmed.ncbi.nlm.nih.gov/33976395/>). Prowle et al. Nat Rev Nephrol 2021;17:605-618 [doi:10.1038/s41581-021-00418-2](https://doi.org/10.1038/s41581-021-00418-2)（核對依據：全文）
+125. <a id="r125"></a>[Adult Cardiac Surgery-Associated Acute Kidney Injury: Joint Consensus Report](<https://pubmed.ncbi.nlm.nih.gov/37355415/>). Brown et al. J Cardiothorac Vasc Anesth 2023;37:1579-1590 [doi:10.1053/j.jvca.2023.05.032](https://doi.org/10.1053/j.jvca.2023.05.032)（核對依據：摘要）
+126. <a id="r126"></a>[Sepsis-associated acute kidney injury: consensus report of the 28th Acute Disease Quality Initiative workgroup](<https://pubmed.ncbi.nlm.nih.gov/36823168/>). Zarbock et al. Nat Rev Nephrol 2023;19:401-417 [doi:10.1038/s41581-023-00683-3](https://doi.org/10.1038/s41581-023-00683-3)（核對依據：摘要）
+127. <a id="r127"></a>[Use of Intravenous Iodinated Contrast Media in Patients with Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation](<https://pubmed.ncbi.nlm.nih.gov/31961246/>). Davenport et al. Radiology 2020;294:660-668 [doi:10.1148/radiol.2019192094](https://doi.org/10.1148/radiol.2019192094)（核對依據：摘要）
+128. <a id="r128"></a>[Use of Intravenous Gadolinium-based Contrast Media in Patients with Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation](<https://pubmed.ncbi.nlm.nih.gov/33170103/>). Weinreb et al. Radiology 2021;298:28-35 [doi:10.1148/radiol.2020202903](https://doi.org/10.1148/radiol.2020202903)（核對依據：摘要）
+129. <a id="r129"></a>[Fluid Management During Kidney Transplantation: A Consensus Statement of the Committee on Transplant Anesthesia of the American Society of Anesthesiologists](<https://pubmed.ncbi.nlm.nih.gov/33323765/>). Wagener et al. Transplantation 2021;105:1677-1684 [doi:10.1097/TP.0000000000003581](https://doi.org/10.1097/TP.0000000000003581)（核對依據：摘要）
+130. <a id="r130"></a>[Preventing delayed graft function after kidney transplantation: The emerging role of the perioperative period](<https://pubmed.ncbi.nlm.nih.gov/42531797/>). McGinn et al. Transplant Rev (Orlando) 2026;40:101043 [doi:10.1016/j.trre.2026.101043](https://doi.org/10.1016/j.trre.2026.101043)（核對依據：摘要）
+131. <a id="r131"></a>[Considerations regarding anesthesia for renal transplantation](<https://pubmed.ncbi.nlm.nih.gov/38311350/>). Kim et al. Anesth Pain Med (Seoul) 2024;19:5-11 [doi:10.17085/apm.23153](https://doi.org/10.17085/apm.23153)（核對依據：全文）
+132. <a id="r132"></a>[Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults (updated July 2026)](<https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf>). UK Kidney Association, 2026-07（核對依據：網頁）
+133. <a id="r133"></a>[Acute hyperkalaemia in emergency care: evidence-based approaches](<https://pubmed.ncbi.nlm.nih.gov/41506858/>). Geldermann et al. Emerg Med J 2026;43:305-311 [doi:10.1136/emermed-2025-215469](https://doi.org/10.1136/emermed-2025-215469)（核對依據：摘要）
+134. <a id="r134"></a>[Clinical outcomes associated with the emergency treatment of hyperkalaemia with intravenous insulin-dextrose](<https://pubmed.ncbi.nlm.nih.gov/34625340/>). Humphrey et al. Eur J Intern Med 2022;95:87-92 [doi:10.1016/j.ejim.2021.09.018](https://doi.org/10.1016/j.ejim.2021.09.018)（核對依據：摘要）
+135. <a id="r135"></a>[Reducing the harm associated in treating hyperkalaemia with insulin and dextrose](<https://pubmed.ncbi.nlm.nih.gov/38871123/>). Abou Sherif et al. Clin Med (Lond) 2024;24:100222 [doi:10.1016/j.clinme.2024.100222](https://doi.org/10.1016/j.clinme.2024.100222)（核對依據：摘要）
+136. <a id="r136"></a>[Clinical practice guideline on diagnosis and treatment of hyponatraemia](<https://pubmed.ncbi.nlm.nih.gov/24569125/>). Spasovski et al. Eur J Endocrinol 2014;170:G1-47 [doi:10.1530/EJE-13-1020](https://doi.org/10.1530/EJE-13-1020)（核對依據：摘要）
+137. <a id="r137"></a>[Treatment Guidelines for Hyponatremia: Stay the Course](<https://pubmed.ncbi.nlm.nih.gov/37379081/>). Sterns et al. Clin J Am Soc Nephrol 2024;19:129-135 [doi:10.2215/CJN.0000000000000244](https://doi.org/10.2215/CJN.0000000000000244)（核對依據：全文）
+138. <a id="r138"></a>[Hyponatraemia-treatment standard 2024](<https://pubmed.ncbi.nlm.nih.gov/39009016/>). Spasovski et al. Nephrol Dial Transplant 2024;39:1583-1592 [doi:10.1093/ndt/gfae162](https://doi.org/10.1093/ndt/gfae162)（核對依據：摘要）
+139. <a id="r139"></a>[Outcomes with Sodium Overcorrection in Chronic Hyponatremia: A Systematic Review and Meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/41652262/>). Schneider et al. J Gen Intern Med 2026;41:2277-2288 [doi:10.1007/s11606-025-10155-y](https://doi.org/10.1007/s11606-025-10155-y)（核對依據：摘要）
+140. <a id="r140"></a>[Multidisciplinary guidelines on renal replacement therapy in intensive care medicine](<https://pubmed.ncbi.nlm.nih.gov/41535952/>). Meersch-Dini et al. Crit Care 2026;30:46 [doi:10.1186/s13054-025-05817-6](https://doi.org/10.1186/s13054-025-05817-6)（核對依據：全文）
+141. <a id="r141"></a>[Challenges and pitfalls in anesthesia for electroconvulsive therapy](<https://pubmed.ncbi.nlm.nih.gov/34030803/>). Soehle et al. Best Pract Res Clin Anaesthesiol 2021;35:181-189 [doi:10.1016/j.bpa.2020.12.012](https://doi.org/10.1016/j.bpa.2020.12.012)（核對依據：摘要）
+142. <a id="r142"></a>[(Anesthesia for electroconvulsive therapy)](<https://pubmed.ncbi.nlm.nih.gov/32833079/>). Ninke et al. Anaesthesist 2021;70:271-279 [doi:10.1007/s00101-020-00831-5](https://doi.org/10.1007/s00101-020-00831-5)（核對依據：摘要）
+143. <a id="r143"></a>[Anesthesia for electroconvulsive therapy](<https://pubmed.ncbi.nlm.nih.gov/29994943/>). Soehle et al. Curr Opin Anaesthesiol 2018;31:501-505 [doi:10.1097/ACO.0000000000000624](https://doi.org/10.1097/ACO.0000000000000624)（核對依據：摘要）
+144. <a id="r144"></a>[Comparative efficacy and tolerability of different anesthetics in electroconvulsive therapy for major depressive disorder: A systematic review and network meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/38271762/>). Ren et al. J Psychiatr Res 2024;171:116-125 [doi:10.1016/j.jpsychires.2024.01.031](https://doi.org/10.1016/j.jpsychires.2024.01.031)（核對依據：摘要）
+145. <a id="r145"></a>[Tolerability and Clinical Outcomes With Anesthesia Dose Reduction During Electroconvulsive Therapy](<https://pubmed.ncbi.nlm.nih.gov/40014343/>). Espinola et al. JAMA Netw Open 2025;8:e2462054 [doi:10.1001/jamanetworkopen.2024.62054](https://doi.org/10.1001/jamanetworkopen.2024.62054)（核對依據：摘要）
+146. <a id="r146"></a>[Anesthesia Management of Special Patient Populations Undergoing Electroconvulsive Therapy: A Review](<https://pubmed.ncbi.nlm.nih.gov/31130568/>). Wajima et al. J Nippon Med Sch 2019;86:70-80 [doi:10.1272/jnms.JNMS.2019_86-202](https://doi.org/10.1272/jnms.JNMS.2019_86-202)（核對依據：摘要）
+147. <a id="r147"></a>[Practice advisory on anesthetic care for magnetic resonance imaging: an updated report by the american society of anesthesiologists task force on anesthetic care for magnetic resonance imaging](<https://pubmed.ncbi.nlm.nih.gov/25383571/>). ASA Task Force on Anesthetic Care for Magnetic Resonance Imaging. Anesthesiology 2015;122:495-520 [doi:10.1097/ALN.0000000000000458](https://doi.org/10.1097/ALN.0000000000000458)（核對依據：書目（PubMed 無摘要，只引用其存在與題名））
+148. <a id="r148"></a>[A Review of Magnetic Resonance (MR) Safety: The Essentials to Patient Safety](<https://pubmed.ncbi.nlm.nih.gov/38021512/>). Shah et al. Cureus 2023;15:e47345 [doi:10.7759/cureus.47345](https://doi.org/10.7759/cureus.47345)（核對依據：全文）
+149. <a id="r149"></a>[Anesthesia for pediatric magnetic resonance imaging: a review of practices and current pathways](<https://pubmed.ncbi.nlm.nih.gov/36994750/>). Guimarães Ferreira Fonseca et al. Curr Opin Anaesthesiol 2023;36:428-434 [doi:10.1097/ACO.0000000000001267](https://doi.org/10.1097/ACO.0000000000001267)（核對依據：摘要）
+150. <a id="r150"></a>[Morbidity, mortality, and systems safety in non-operating room anaesthesia: a narrative review](<https://pubmed.ncbi.nlm.nih.gov/34452733/>). Herman et al. Br J Anaesth 2021;127:729-744 [doi:10.1016/j.bja.2021.07.007](https://doi.org/10.1016/j.bja.2021.07.007)（核對依據：摘要）
+151. <a id="r151"></a>[Statement on Nonoperating Room Anesthesia Services](<https://www.asahq.org/standards-and-practice-parameters/statement-on-nonoperating-room-anesthesia-services>). American Society of Anesthesiologists, last amended 2023-10（核對依據：網頁）
+152. <a id="r152"></a>[Consensus Recommendations for the Safe Conduct of Nonoperating Room Anesthesia: A Meeting Report From the 2022 Stoelting Conference of the Anesthesia Patient Safety Foundation](<https://pubmed.ncbi.nlm.nih.gov/37224074/>). Beard et al. Anesth Analg 2023;137:e8-e11 [doi:10.1213/ANE.0000000000006539](https://doi.org/10.1213/ANE.0000000000006539)（核對依據：書目（PubMed 無摘要，只引用其存在與題名））
+153. <a id="r153"></a>[Consensus Recommendations for the Safe Conduct of Nonoperating Room Anesthesia (2022 Stoelting Conference) — APSF Newsletter reprint](<https://www.apsf.org/article/consensus-recommendations-for-the-safe-conduct-of-nonoperating-room-anesthesia/>). APSF Newsletter 2023;38(3)（核對依據：網頁）
+154. <a id="r154"></a>[Management of the Potential Organ Donor in the ICU: Society of Critical Care Medicine/American College of Chest Physicians/Association of Organ Procurement Organizations Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/25978154/>). Kotloff et al. Crit Care Med 2015;43:1291-325 [doi:10.1097/CCM.0000000000000958](https://doi.org/10.1097/CCM.0000000000000958)（核對依據：摘要）
+155. <a id="r155"></a>[Contemporary evidence to inform management of deceased potential thoracic organ donors after brain death](<https://pubmed.ncbi.nlm.nih.gov/41583417/>). Ciardi et al. JHLT Open 2026;11:100474 [doi:10.1016/j.jhlto.2025.100474](https://doi.org/10.1016/j.jhlto.2025.100474)（核對依據：全文）
+156. <a id="r156"></a>[Critical care for deceased liver donors](<https://pubmed.ncbi.nlm.nih.gov/40523021/>). Arrigo et al. Curr Opin Anaesthesiol 2025;38:465-470 [doi:10.1097/ACO.0000000000001537](https://doi.org/10.1097/ACO.0000000000001537)（核對依據：摘要）
