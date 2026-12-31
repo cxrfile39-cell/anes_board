@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>麻醉國際會議時間地點表</title>
+<meta name="theme-color" content="#0d5c6e">
+<link rel="icon" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<style>
+  :root{--c1:#0d5c6e;--c1-soft:#e2f0f2;--c2:#e8792e;--c2-soft:#fdeee2;--bg:#f4f7f8;--card:#fff;--on:#fff;--ink:#1b2a30;--muted:#5b6d74;--line:#dde6e8;}
+  @media (prefers-color-scheme: dark){:root{--c1:#4fb8c9;--c1-soft:#16343b;--c2:#f29a55;--c2-soft:#3a2a1e;--bg:#10171a;--card:#182226;--on:#0c1a1e;--ink:#e5eef0;--muted:#97a9ae;--line:#2a383d;}}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  header{background:linear-gradient(135deg,#0d5c6e 0%,#08404d 100%);color:#fff;padding:20px 16px 16px;border-bottom:4px solid var(--c2)}
+  .wrap{max-width:980px;margin:0 auto}
+  h1{margin:0;font-size:1.4rem}
+  h1 .hl{color:#f6a868}
+  .sub{color:rgba(255,255,255,.8);font-size:.88rem;margin-top:4px}
+  .nav{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+  .nav a{color:#fff;text-decoration:none;font-size:.82rem;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 12px}
+  .nav a:hover{background:rgba(255,255,255,.12)}
+  main{padding:16px 16px 60px}
+  .panel{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--c1);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+  .panel h2{font-size:.92rem;margin:0 0 8px;color:var(--c1);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+  button{font:inherit;font-size:.8rem;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:7px;padding:4px 10px;cursor:pointer}
+  .btns{display:flex;gap:6px}
+  .btns .all{background:var(--c1);border-color:var(--c1);color:var(--on)}
+  .btns .none{background:var(--card);border-color:var(--c2);color:var(--c2)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{display:inline-flex;align-items:center;gap:5px;font-size:.82rem;border:1px solid var(--line);border-radius:999px;padding:3px 11px;cursor:pointer;user-select:none;background:var(--bg)}
+  .chip input{display:none}
+  .chip.on{background:var(--c1);border-color:var(--c1);color:var(--on)}
+  .opts{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:.84rem;color:var(--muted)}
+  .opts label{display:inline-flex;gap:5px;align-items:center;cursor:pointer}
+  .month{font-weight:700;color:var(--c2);margin:18px 2px 8px;font-size:.95rem;border-bottom:1px dashed var(--line);padding-bottom:4px}
+  .m{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c1);border-radius:10px;padding:11px 13px;margin-bottom:9px}
+  .m.past{opacity:.55;border-left-color:var(--muted)}
+  .m.now{border-left-color:var(--c2);box-shadow:0 0 0 2px var(--c2-soft)}
+  .m .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+  .m .nm{font-weight:700;font-size:.98rem}
+  .m .nm a{color:inherit;text-decoration:none}
+  .m .nm a:hover{color:var(--c2)}
+  .cd{flex:none;font-size:.75rem;font-weight:700;border-radius:999px;padding:2px 9px;background:var(--c1-soft);color:var(--c1);white-space:nowrap}
+  .m.now .cd{background:var(--c2);color:#fff}
+  .meta{font-size:.84rem;color:var(--muted);margin-top:3px}
+  .meta b{color:var(--ink);font-weight:600}
+  .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+  .tag{font-size:.7rem;border-radius:5px;padding:1px 7px;background:var(--c1-soft);color:var(--c1)}
+  .tag.sec{background:var(--c2-soft);color:var(--c2)}
+  .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .acts a,.acts button{font-size:.76rem;text-decoration:none;border:1px solid var(--line);border-radius:7px;padding:3px 9px;color:var(--ink);background:var(--bg)}
+  .acts a:hover,.acts button:hover{border-color:var(--c2);color:var(--c2)}
+  .empty{color:var(--muted);text-align:center;padding:30px 0}
+  .tbd .m{border-left-style:dashed}
+  footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);margin-top:26px;padding-top:12px}
+  footer p{margin:4px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>📅 麻醉<span class="hl">國際會議</span>時間地點表</h1>
+    <div class="sub">各次專科年會一覽・依日期排列・可加入行事曆</div>
+    <div class="nav"><a href="./">← 文獻週報</a><a href="handbook/">📖 重點筆記</a></div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="panel">
+    <h2><span>次專科篩選</span><span class="btns"><button type="button" class="all" id="selAll">全選</button><button type="button" class="none" id="selNone">全不選</button></span></h2>
+    <div class="chips" id="chips"></div>
+    <div class="opts">
+      <label><input type="checkbox" id="showPast"> 顯示已結束的會議</label>
+      <label><input type="checkbox" id="showTbd" checked> 顯示日期待公布</label>
+      <span id="count"></span>
+    </div>
+  </section>
+  <div id="list"></div>
+  <footer>
+    <p id="upd"></p>
+    <p>資料來源：各主辦學會官網；標「次級來源」者為會議彙整網站所列、官網尚未查到，請以官網公告為準。日期地點可能變動，報名與訂房前務必再到官網確認。</p>
+    <p>更新方式：每月 1 日與 15 日自動到各學會官網重新查核並補上新公布的會議。</p>
+    <p>製作者：JH CHIU MD × Claude Opus 5.5</p>
+  </footer>
+</main>
+<script>
+const CATS=[["general","一般麻醉"],["cardiothoracic","心胸麻醉"],["neuro","神經麻醉"],["pediatric","小兒麻醉"],["obstetric","產科麻醉"],["regional","區域麻醉"],["pain","疼痛醫學"],["critical","重症醫學"],["transplant","移植麻醉"],["ambulatory","門診麻醉"],["trauma","創傷麻醉"],["geriatric","老年麻醉"]];
+const CATNAME=Object.fromEntries(CATS);
+const KEY="anes-meet-filter";
+let DATA=null, state={cats:CATS.map(c=>c[0]),past:false,tbd:true};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s&&Array.isArray(s.cats)) state=Object.assign(state,s);}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+const $=id=>document.getElementById(id);
+function esc(s){return String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function d(s){const [y,m,dd]=s.split("-").map(Number);return new Date(y,m-1,dd);}
+function today(){const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate());}
+function fmtRange(m){const a=d(m.start),b=d(m.end||m.start);const W="日一二三四五六";
+  const f=x=>`${x.getMonth()+1}/${x.getDate()}（${W[x.getDay()]}）`;
+  return m.start===m.end||!m.end?`${a.getFullYear()} 年 ${f(a)}`:`${a.getFullYear()} 年 ${f(a)} – ${b.getFullYear()!==a.getFullYear()?b.getFullYear()+" 年 ":""}${f(b)}`;}
+function status(m){const t=today(),a=d(m.start),b=d(m.end||m.start);
+  if(t>b) return ["past","已結束"]; if(t>=a) return ["now","進行中"];
+  const n=Math.round((a-t)/864e5); return ["", n===0?"今天開始":n<=60?`還有 ${n} 天`:`還有 ${Math.round(n/30.4)} 個月`];}
+function ymd(s,add){const x=d(s);x.setDate(x.getDate()+(add||0));return `${x.getFullYear()}${String(x.getMonth()+1).padStart(2,"0")}${String(x.getDate()).padStart(2,"0")}`;}
+function place(m){return [m.venue,m.city,m.country].filter(Boolean).join(", ");}
+function gcal(m){const p=new URLSearchParams({action:"TEMPLATE",text:m.name,dates:`${ymd(m.start)}/${ymd(m.end||m.start,1)}`,details:`${m.org}\n${m.url}`,location:place(m)});return "https://calendar.google.com/calendar/render?"+p;}
+function ics(m){const e=s=>String(s).replace(/([,;\\])/g,"\\$1").replace(/\n/g,"\\n");
+  const body=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//anes_board//meetings//ZH","BEGIN:VEVENT",`UID:${m.id}@anes_board`,`DTSTAMP:${ymd(DATA.updated)}T000000Z`,`DTSTART;VALUE=DATE:${ymd(m.start)}`,`DTEND;VALUE=DATE:${ymd(m.end||m.start,1)}`,`SUMMARY:${e(m.name)}`,`LOCATION:${e(place(m))}`,`DESCRIPTION:${e(m.org+"\n"+m.url)}`,`URL:${m.url}`,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([body],{type:"text/calendar"}));a.download=m.id+".ics";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);}
+function card(m,tbd){
+  const [cls,cd]=tbd?["","待公布"]:status(m);
+  const allCats=m.cats.length>=CATS.length;
+  const tags=(allCats?['<span class="tag">全次專科</span>']:m.cats.map(c=>`<span class="tag">${CATNAME[c]||c}</span>`)).join("")+(m.src==="secondary"?'<span class="tag sec">次級來源・待官網確認</span>':"");
+  const when=tbd?esc(m.when||"日期待公布"):fmtRange(m);
+  const acts=tbd?`<a href="${esc(m.url)}" target="_blank" rel="noopener">🔗 官網</a>`:
+    `<a href="${esc(m.url)}" target="_blank" rel="noopener">🔗 官網</a><a href="${gcal(m)}" target="_blank" rel="noopener">📆 Google 日曆</a><button type="button" data-ics="${esc(m.id)}">⬇ 下載 .ics</button>`;
+  return `<div class="m ${cls}"><div class="top"><div class="nm"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a></div><span class="cd">${cd}</span></div>
+    <div class="meta">🗓 <b>${when}</b></div>
+    ${place(m)?`<div class="meta">📍 ${esc(place(m))}</div>`:""}
+    <div class="meta">🏛 ${esc(m.org)}${m.note?`・${esc(m.note)}`:""}</div>
+    <div class="tags">${tags}</div><div class="acts">${acts}</div></div>`;}
+function render(){
+  document.querySelectorAll(".chip").forEach(ch=>{const on=state.cats.includes(ch.dataset.c);ch.classList.toggle("on",on);ch.querySelector("input").checked=on;});
+  $("showPast").checked=state.past; $("showTbd").checked=state.tbd;
+  const t=today(), sel=new Set(state.cats);
+  const pick=DATA.meetings.filter(m=>m.cats.some(c=>sel.has(c)));
+  const dated=pick.filter(m=>m.start).filter(m=>state.past||d(m.end||m.start)>=t).sort((a,b)=>a.start.localeCompare(b.start)||a.name.localeCompare(b.name));
+  const tbd=state.tbd?pick.filter(m=>!m.start):[];
+  let html="",cur="";
+  for(const m of dated){const k=m.start.slice(0,7); if(k!==cur){cur=k;const [y,mo]=k.split("-");html+=`<div class="month">${y} 年 ${Number(mo)} 月</div>`;} html+=card(m,false);}
+  if(tbd.length){html+=`<div class="month">日期待公布</div><div class="tbd">${tbd.map(m=>card(m,true)).join("")}</div>`;}
+  $("list").innerHTML=html||'<div class="empty">沒有符合條件的會議，請勾選其他次專科。</div>';
+  $("count").textContent=`共 ${dated.length} 場${tbd.length?`＋待公布 ${tbd.length} 場`:""}`;
+}
+function init(){
+  $("chips").innerHTML=CATS.map(([k,n])=>`<label class="chip" data-c="${k}"><input type="checkbox">${n}</label>`).join("");
+  $("chips").addEventListener("click",e=>{const ch=e.target.closest(".chip");if(!ch)return;e.preventDefault();const c=ch.dataset.c;
+    state.cats=state.cats.includes(c)?state.cats.filter(x=>x!==c):state.cats.concat(c);save();render();});
+  $("selAll").onclick=()=>{state.cats=CATS.map(c=>c[0]);save();render();};
+  $("selNone").onclick=()=>{state.cats=[];save();render();};
+  $("showPast").onchange=e=>{state.past=e.target.checked;save();render();};
+  $("showTbd").onchange=e=>{state.tbd=e.target.checked;save();render();};
+  $("list").addEventListener("click",e=>{const b=e.target.closest("[data-ics]");if(!b)return;const m=DATA.meetings.find(x=>x.id===b.dataset.ics);if(m)ics(m);});
+  fetch("data/meetings.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{DATA=j;$("upd").textContent=`最後查核：${j.updated}　${j.note||""}`;render();})
+    .catch(()=>{$("list").innerHTML='<div class="empty">會議資料載入失敗，請稍後重新整理。</div>';});
+}
+init();
+</script>
+<script data-goatcounter="https://cxrfile2.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
